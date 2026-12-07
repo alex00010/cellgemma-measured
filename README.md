@@ -2,6 +2,8 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24933554.svg)](https://doi.org/10.5281/zenodo.24933554)
 
+Preprint describing this work: *Measuring the setup, not the score: prompt format, rank-dominated magnitudes and evaluation-data ceilings in google/cellgemma-e4b*, [doi:10.5281/zenodo.24943842](https://doi.org/10.5281/zenodo.24943842).
+
 What `google/cellgemma-e4b` actually does, with one measurement per claim and **not a single one
 that needs a GPU to check**. A local copy of the model (revision `6212145e`), the scripts, the
 findings, and the data each number is verified against.
