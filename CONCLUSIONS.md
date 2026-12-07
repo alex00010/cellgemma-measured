@@ -39,6 +39,10 @@ compound from 0.035 to 0.467
 ([`the-prompt-without-the-wrapper.md`](findings/the-prompt-without-the-wrapper.md)). Four of our own
 retractions have this single cause.
 
+*Qualification (7 Dec):* a 4-bit batch with the wrapper scores 90.5 %, so precision is unlikely to be
+the cause; but at 40 runs on both sides the gap at that threshold is about 8 points, not 17
+([`format-vs-precision.md`](findings/format-vs-precision.md)).
+
 **5. For the direction of one gene, the model matches its own file and does not beat it.** 86.4 %
 for the emitted sign against 88.0 % for the `mean_delta_global` that ships with the `k562` decoder;
 where the two disagree, 31 to 22, p = 0.27. The negative control over the same genes — the same test

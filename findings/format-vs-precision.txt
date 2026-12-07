@@ -1,0 +1,12 @@
+B1 bf16, wrapper       runs  40 | only "+" 0
+    named in >=  3:  87.5 % over 1432 genes | 40 runs:  87.5 % [87.5, 87.5]
+    named in >=  5:  87.8 % over 991 genes | 40 runs:  87.8 % [87.8, 87.8]
+    named in >= 10:  86.4 % over 551 genes | 40 runs:  86.4 % [86.4, 86.4]
+B2 4-bit, NO wrapper   runs 112 | only "+" 61
+    named in >=  3:  59.9 % over 4587 genes | 40 runs:  65.6 % [59.5, 70.8]
+    named in >=  5:  63.2 % over 3181 genes | 40 runs:  71.1 % [64.1, 77.5]
+    named in >= 10:  69.0 % over 1718 genes | 40 runs:  78.6 % [63.9, 84.3]
+B3 4-bit, wrapper      runs  64 | only "+" 0
+    named in >=  3:  84.8 % over 4962 genes | 40 runs:  86.6 % [85.1, 88.0]
+    named in >=  5:  87.7 % over 3767 genes | 40 runs:  89.0 % [87.6, 90.1]
+    named in >= 10:  90.5 % over 2508 genes | 40 runs:  91.5 % [90.5, 92.8]
