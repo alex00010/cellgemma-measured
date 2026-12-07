@@ -58,10 +58,11 @@ moves to the table above.
    Practical consequence: compare fractions, never ranks.
 3. **The reproducibility ceiling of the data the model is scored against.** In 184 perturbations of
    real human neurons, the correlation between two halves of the same cells is **+0.002**: there is
-   no specific signal to score against. In K562 there is (**+0.819**). Nobody measures the ceiling;
-   everyone scores against it without knowing where it is. This is what explains why Chai, Hauser,
-   LiangClub and DrCiroSmith see that it does not win and **radutanasa sees it win 92 of 100**: it
-   depends on the dataset, not only on the model.
+   no specific signal to score against. In K562 there is (**+0.819**). The ceiling is rarely reported next
+   to the score (rciccone does, on Norman, in discussion #26 of the model page). It is a **candidate**
+   explanation for why some works see the model lose and radutanasa sees it win, and nothing more:
+   no ceiling has been measured on their evaluation data. It does not explain Hauser's brain result,
+   where Tian is only in the fitting pool and the held-out scores use responsive targets.
 4. **The public gold standard cannot tell a model from a constant.** On `cellgemma-bench`'s 20
    pairs, always answering **"up"** scores 13/20 and CellGemma 11/20; in the globin block the
    constant scores 6/8, and by construction only the 2 GATA1 pairs have resolution. It is a direct
