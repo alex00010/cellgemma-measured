@@ -1,5 +1,7 @@
 # CellGemma, measured
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24933554.svg)](https://doi.org/10.5281/zenodo.24933554)
+
 What `google/cellgemma-e4b` actually does, with one measurement per claim and **not a single one
 that needs a GPU to check**. A local copy of the model (revision `6212145e`), the scripts, the
 findings, and the data each number is verified against.
@@ -53,9 +55,10 @@ carrying the SHA-256 seal of the data, and sixteen retractions of our own.
 history starts on **7 Dec 2026**, so it does **not** prove the files in `preregistrations/` were
 written before the data. What *is* verifiable is what each one seals: the chemistry one carries the
 **SHA-256 of the compound list** and its script **aborts** if the seal does not match, and the
-preregistered analyses validate themselves against synthetic data (`--smoke`). A third-party
-timestamp (OSF) is still pending; until then the *date* of a preregistration is our word, and the
-*seal* is not.
+preregistered analyses validate themselves against synthetic data (`--smoke`). The Zenodo
+archive of v1.0.0 ([10.5281/zenodo.24933555](https://doi.org/10.5281/zenodo.24933555), 7 Dec 2026)
+gives a third-party date for the files as they stood that day. It says nothing about earlier dates:
+the *date* a preregistration was written is still our word, and the *seal* is not.
 
 **What this is not:** not a model, not an improvement on CellGemma, and not a verdict on whether
 the approach has a future. It is what revision `6212145e` does when you measure it.

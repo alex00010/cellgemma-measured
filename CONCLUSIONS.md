@@ -121,8 +121,9 @@ with no test at all. When judging other people's work the bar is your own, or hi
 - **The dates of the preregistrations.** This repository's git history starts on 7 Dec 2026, so it
   does not prove that `preregistrations/` was written before the data. What is verifiable is each
   seal: the chemistry list carries the SHA-256 of its 24 CIDs and the script aborts if it does not
-  match, and the preregistered analyses validate themselves on synthetic data (`--smoke`). A
-  third-party timestamp is pending; until then the date is our word and the seal is not.
+  match, and the preregistered analyses validate themselves on synthetic data (`--smoke`). The
+  Zenodo archive (10.5281/zenodo.24933555) dates the files from 7 Dec 2026 only; the earlier dates
+  are still our word.
 - **The clash with Hauser on reproducibility**, 0.467 here against 0.124 in
   `cellgemma-microglia-eval`. The two metrics differ, but not by a factor of four. Three candidate
   causes — the wrapper, the temperature, what counts as a DEG — are not separated, and ours is the
