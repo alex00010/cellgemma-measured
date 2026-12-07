@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite the preprint."
+title: "CellGemma, measured"
+version: 1.2.1
+date-released: 2026-12-07
+license: MIT
+repository-code: "https://github.com/alex00010/cellgemma-measured"
+authors:
+  - name: "alex00010"
+preferred-citation:
+  type: article
+  status: preprint
+  title: "Measuring the setup, not the score: prompt format, rank-dominated magnitudes and evaluation-data ceilings in google/cellgemma-e4b"
+  authors:
+    - name: "alex00010"
+  doi: "10.5281/zenodo.24943842"
+  year: 2026
+  month: 12

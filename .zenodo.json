@@ -1,10 +1,31 @@
 {
   "title": "CellGemma, measured",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "description": "Measurements of google/cellgemma-e4b (revision 6212145e): the findings, the script that checks each one, the preregistrations and the claims that fell apart when measured again.",
-  "creators": [{ "name": "alex00010" }],
+  "creators": [
+    {
+      "name": "alex00010"
+    }
+  ],
   "license": "MIT",
   "upload_type": "software",
-  "keywords": ["CellGemma", "single-cell", "perturbation prediction", "reproducibility", "evaluation"],
-  "related_identifiers": [{ "identifier": "https://huggingface.co/google/cellgemma-e4b/discussions/30", "relation": "isDocumentedBy", "scheme": "url" }]
+  "keywords": [
+    "CellGemma",
+    "single-cell",
+    "perturbation prediction",
+    "reproducibility",
+    "evaluation"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://huggingface.co/google/cellgemma-e4b/discussions/30",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.5281/zenodo.24943842",
+      "relation": "isSupplementTo",
+      "scheme": "doi"
+    }
+  ]
 }
