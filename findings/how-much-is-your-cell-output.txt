@@ -6,14 +6,14 @@ producto puro  r*b         0.5%   1.2%  98.3%   rango ~0, basal ~0, interaccion 
 solo el rango            100.0%   0.0%  -0.0%   rango 1, basal 0, interaccion 0
 solo el basal              0.0% 100.0%   0.0%   rango 0, basal 1, interaccion 0
 
-decodificador tahoe · 22 corridas · rejilla de posiciones x 256 basales por corrida
+decodificador tahoe Â· 22 corridas Â· rejilla de posiciones x 256 basales por corrida
 escala: |delta| mediano en la rejilla = 0.0300
-recorrido del efecto del puesto (primero->ultimo): 0.4018 · del basal (p10->p90, 0.01->0.62): 0.0229
+recorrido del efecto del puesto (primero->ultimo): 0.4018 Â· del basal (p10->p90, 0.01->0.62): 0.0229
 corte       corridas          rango          basal    interaccion
 ------------------------------------------------------------------
-todo              22     91.3± 2.4      1.5± 0.6      7.2± 1.8
-subidos           22     97.7± 0.8      0.1± 0.1      2.2± 0.6
-bajados           22     67.7±14.6     11.7± 7.7     20.6± 7.0
+todo              22     91.3Â± 2.4      1.5Â± 0.6      7.2Â± 1.8
+subidos           22     97.7Â± 0.8      0.1Â± 0.1      2.2Â± 0.6
+bajados           22     67.7Â±14.6     11.7Â± 7.7     20.6Â± 7.0
 
 CRITERIO (residuo = interaccion < 10%): SE CUMPLE (7.2% en el corte 'todo')
 
@@ -31,14 +31,14 @@ CONTROL, las 8 tareas del one-hot (tahoe, primera corrida, 512 posiciones):
        6  100.0%    0.0%    0.0%    0.337  constante absurda (delta ~ 41)
        7   90.5%    1.8%    7.7%    0.079  respuesta normal  <- la del README
 
-decodificador k562 · 20 corridas · rejilla de posiciones x 256 basales por corrida
+decodificador k562 Â· 20 corridas Â· rejilla de posiciones x 256 basales por corrida
 escala: |delta| mediano en la rejilla = 0.0367
-recorrido del efecto del puesto (primero->ultimo): 0.7972 · del basal (p10->p90, 0.00->2.60): 0.0361
+recorrido del efecto del puesto (primero->ultimo): 0.7972 Â· del basal (p10->p90, 0.00->2.60): 0.0361
 corte       corridas          rango          basal    interaccion
 ------------------------------------------------------------------
-todo              20     85.1± 2.7      0.8± 0.4     14.1± 2.6
-subidos           20     90.4± 2.1      1.2± 0.5      8.4± 2.4
-bajados           20     81.8± 4.3      4.5± 1.0     13.7± 3.6
+todo              20     85.1Â± 2.7      0.8Â± 0.4     14.1Â± 2.6
+subidos           20     90.4Â± 2.1      1.2Â± 0.5      8.4Â± 2.4
+bajados           20     81.8Â± 4.3      4.5Â± 1.0     13.7Â± 3.6
 
 CRITERIO (residuo = interaccion < 10%): NO SE CUMPLE (14.1% en el corte 'todo')
 

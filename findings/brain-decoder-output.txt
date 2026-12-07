@@ -1,44 +1,44 @@
 datos_ajenos_repos/scperturb_tian/TianKampmann2021_CRISPRi.h5ad
-columna de perturbacion: perturbation · normalizar log1p(CP10K): True
+columna de perturbacion: perturbation Â· normalizar log1p(CP10K): True
 
-185 grupos (184 perturbaciones + control 'control') · 33538 genes · 32300 celulas
-celulas control 437 · mediana de celulas por perturbacion 165
-norma L2 de delta: mediana 3.494 · min 2.719 · max 9.984
+185 grupos (184 perturbaciones + control 'control') Â· 33538 genes Â· 32300 celulas
+celulas control 437 Â· mediana de celulas por perturbacion 165
+norma L2 de delta: mediana 3.494 Â· min 2.719 Â· max 9.984
 
 ################  PRINCIPAL  genes en > 0,1 % de celulas  (19326 genes)
   -- todas las perturbaciones  [PRINCIPAL]
-     genes 19326 · media -0.0007 · sd 0.0131 · mediana |delta| 4.19e-03
+     genes 19326 Â· media -0.0007 Â· sd 0.0131 Â· mediana |delta| 4.19e-03
      MARCADORES NEURALES  percentil mediano  79.5   (15/16 cubiertos)
-     especificidad: eritroides de k562  38.0 (2/7) · genes de enfermedad visibles en neurona  78.5
+     especificidad: eritroides de k562  38.0 (2/7) Â· genes de enfermedad visibles en neurona  78.5
      AQP4=21 DLG4=87 GAD1=21 GRIN1=43 MAPT=97 MBP=47 NEFL=100 OLIG2=48 PLP1=23 RBFOX3=93 SLC17A7=42 SNAP25=99 SYN1=94 SYP=79 TUBB3=84
   -- solo las de |delta| > mediana  [secundario preregistrado, sin poder de decision]
-     genes 19326 · media -0.0011 · sd 0.0134 · mediana |delta| 4.22e-03
+     genes 19326 Â· media -0.0011 Â· sd 0.0134 Â· mediana |delta| 4.22e-03
      MARCADORES NEURALES  percentil mediano  73.4   (15/16 cubiertos)
-     especificidad: eritroides de k562  35.6 (2/7) · genes de enfermedad visibles en neurona  72.9
+     especificidad: eritroides de k562  35.6 (2/7) Â· genes de enfermedad visibles en neurona  72.9
      AQP4=21 DLG4=85 GAD1=14 GRIN1=43 MAPT=98 MBP=27 NEFL=100 OLIG2=46 PLP1=22 RBFOX3=96 SLC17A7=42 SNAP25=99 SYN1=94 SYP=73 TUBB3=89
 
 ################  sensibilidad  todos los detectados  (27045 genes)
   -- todas las perturbaciones  [PRINCIPAL]
-     genes 27045 · media -0.0005 · sd 0.0110 · mediana |delta| 1.72e-03
+     genes 27045 Â· media -0.0005 Â· sd 0.0110 Â· mediana |delta| 1.72e-03
      MARCADORES NEURALES  percentil mediano  74.1   (16/16 cubiertos)
-     especificidad: eritroides de k562  35.0 (6/7) · genes de enfermedad visibles en neurona  84.7
+     especificidad: eritroides de k562  35.0 (6/7) Â· genes de enfermedad visibles en neurona  84.7
      AQP4=43 DLG4=91 GAD1=43 GFAP=22 GRIN1=59 MAPT=98 MBP=62 NEFL=100 OLIG2=63 PLP1=44 RBFOX3=95 SLC17A7=58 SNAP25=100 SYN1=96 SYP=85 TUBB3=89
   -- solo las de |delta| > mediana  [secundario preregistrado, sin poder de decision]
-     genes 27045 · media -0.0008 · sd 0.0113 · mediana |delta| 1.75e-03
+     genes 27045 Â· media -0.0008 Â· sd 0.0113 Â· mediana |delta| 1.75e-03
      MARCADORES NEURALES  percentil mediano  71.1   (16/16 cubiertos)
-     especificidad: eritroides de k562  30.9 (6/7) · genes de enfermedad visibles en neurona  80.7
+     especificidad: eritroides de k562  30.9 (6/7) Â· genes de enfermedad visibles en neurona  80.7
      AQP4=43 DLG4=90 GAD1=36 GFAP=21 GRIN1=59 MAPT=98 MBP=48 NEFL=100 OLIG2=61 PLP1=44 RBFOX3=97 SLC17A7=58 SNAP25=100 SYN1=96 SYP=81 TUBB3=92
 
 ################  sensibilidad  genes en > 1 % de celulas  (14401 genes)
   -- todas las perturbaciones  [PRINCIPAL]
-     genes 14401 · media -0.0010 · sd 0.0151 · mediana |delta| 6.92e-03
+     genes 14401 Â· media -0.0010 Â· sd 0.0151 Â· mediana |delta| 6.92e-03
      MARCADORES NEURALES  percentil mediano  82.6   (11/16 cubiertos)
-     especificidad: eritroides de k562  41.8 (1/7) · genes de enfermedad visibles en neurona  71.2
+     especificidad: eritroides de k562  41.8 (1/7) Â· genes de enfermedad visibles en neurona  71.2
      DLG4=83 GRIN1=26 MAPT=96 MBP=30 NEFL=100 RBFOX3=90 SLC17A7=25 SNAP25=99 SYN1=92 SYP=72 TUBB3=79
   -- solo las de |delta| > mediana  [secundario preregistrado, sin poder de decision]
-     genes 14401 · media -0.0015 · sd 0.0154 · mediana |delta| 7.12e-03
+     genes 14401 Â· media -0.0015 Â· sd 0.0154 Â· mediana |delta| 7.12e-03
      MARCADORES NEURALES  percentil mediano  85.3   (11/16 cubiertos)
-     especificidad: eritroides de k562  45.8 (1/7) · genes de enfermedad visibles en neurona  63.7
+     especificidad: eritroides de k562  45.8 (1/7) Â· genes de enfermedad visibles en neurona  63.7
      DLG4=80 GRIN1=26 MAPT=97 MBP=13 NEFL=100 RBFOX3=94 SLC17A7=25 SNAP25=99 SYN1=92 SYP=64 TUBB3=85
 
 REFERENCIA (informes/tabla-neurologia.md, medido antes de que existieran estos datos):

@@ -1,0 +1,48 @@
+=== Run as the unit (first 200 genes of each run) ===
+B1 bf16, wrapper, k562  (40 runs, first 200 genes, median 180 genes per run)
+   emitted  85.3 %   prior  87.5 %   difference -2.19 pt  [95 % -3.34, -1.08]
+   the emitted sign wins in 14 of 38 runs  (sign p=0.143)
+B2 4-bit, no wrapper  (110 runs, first 200 genes, median 103 genes per run)
+   emitted  69.4 %   prior  78.8 %   difference -9.36 pt  [95 % -11.47, -7.29]
+   the emitted sign wins in 20 of 107 runs  (sign p=3.8e-11)
+B3 4-bit, wrapper, knockdowns  (64 runs, first 200 genes, median 188 genes per run)
+   emitted  90.4 %   prior  90.3 %   difference +0.15 pt  [95 % -0.28, +0.55]
+   the emitted sign wins in 33 of 59 runs  (sign p=0.435)
+
+=== Run as the unit (first all genes of each run) ===
+B1 bf16, wrapper, k562  (40 runs, first all genes, median 430 genes per run)
+   emitted  86.5 %   prior  88.0 %   difference -1.45 pt  [95 % -2.40, -0.54]
+   the emitted sign wins in 15 of 38 runs  (sign p=0.256)
+B2 4-bit, no wrapper  (110 runs, first all genes, median 124 genes per run)
+   emitted  66.4 %   prior  77.3 %   difference -10.89 pt  [95 % -13.22, -8.60]
+   the emitted sign wins in 19 of 107 runs  (sign p=8.48e-12)
+B3 4-bit, wrapper, knockdowns  (64 runs, first all genes, median 1270 genes per run)
+   emitted  87.9 %   prior  86.6 %   difference +1.29 pt  [95 % +0.68, +1.83]
+   the emitted sign wins in 54 of 64 runs  (sign p=2e-08)
+
+=== Split by whether the run closed on its own (ceiling reconstructed from tokens) ===
+B1 bf16, wrapper, k562: closed on its own 9 of 40
+   closed  (9 runs, first 200 genes, median 183 genes per run)
+   emitted  89.6 %   prior  90.1 %   difference -0.51 pt  [95 % -1.50, +0.59]
+   the emitted sign wins in 3 of 9 runs  (sign p=0.508)
+   truncated  (31 runs, first 200 genes, median 179 genes per run)
+   emitted  84.0 %   prior  86.7 %   difference -2.68 pt  [95 % -4.08, -1.31]
+   the emitted sign wins in 11 of 29 runs  (sign p=0.265)
+
+B2 4-bit, no wrapper: closed on its own 84 of 112
+   closed  (82 runs, first 200 genes, median 90 genes per run)
+   emitted  69.5 %   prior  78.4 %   difference -8.85 pt  [95 % -11.47, -6.33]
+   the emitted sign wins in 18 of 80 runs  (sign p=8.14e-07)
+   truncated  (28 runs, first 200 genes, median 183 genes per run)
+   emitted  69.1 %   prior  80.0 %   difference -10.86 pt  [95 % -14.64, -7.18]
+   the emitted sign wins in 2 of 27 runs  (sign p=5.65e-06)
+
+B3 4-bit, wrapper, knockdowns: closed on its own 15 of 64
+   closed  (15 runs, first 200 genes, median 188 genes per run)
+   emitted  93.1 %   prior  92.3 %   difference +0.79 pt  [95 % +0.22, +1.30]
+   the emitted sign wins in 11 of 15 runs  (sign p=0.118)
+   truncated  (49 runs, first 200 genes, median 189 genes per run)
+   emitted  89.6 %   prior  89.6 %   difference -0.04 pt  [95 % -0.55, +0.45]
+   the emitted sign wins in 22 of 44 runs  (sign p=1)
+
+-> results/sign_unit_is_the_run.json

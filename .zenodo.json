@@ -1,5 +1,6 @@
 {
   "title": "CellGemma, measured",
+  "version": "1.2.0",
   "description": "Measurements of google/cellgemma-e4b (revision 6212145e): the findings, the script that checks each one, the preregistrations and the claims that fell apart when measured again.",
   "creators": [{ "name": "alex00010" }],
   "license": "MIT",

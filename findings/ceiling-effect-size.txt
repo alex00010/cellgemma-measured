@@ -1,0 +1,29 @@
+TianKampmann2021_CRISPRi.h5ad: 184 perturbations, 19326 genes, 32300 cells
+   r_tot median +0.002
+   effect (RMS per gene): median 0.0251  p10 0.0222  p90 0.0288
+   split-half noise:      median 0.0251  p10 0.0221  p90 0.0290
+   effect/noise ratio:    median 0.998
+
+NormanWeissman2019_filtered.h5ad: 236 perturbations, 15959 genes, 111445 cells
+   r_tot median +0.819
+   effect (RMS per gene): median 0.0442  p10 0.0208  p90 0.0726
+   split-half noise:      median 0.0132  p10 0.0089  p90 0.0217
+   effect/noise ratio:    median 3.153
+
+=== Norman restricted to Tian-sized responses ===
+   Tian p90 of the effect = 0.0288
+   Norman perturbations at or below it: 54 of 236 -> r_tot median +0.567
+   at or below the Tian MEDIAN (0.0251): 38 -> r_tot median +0.533
+   weakest decile of Norman: r_tot median +0.522
+   strongest decile of Tian:  r_tot median +0.015
+
+=== Side by side, in bands of effect size (RMS per gene) ===
+             band | Tian n   r_tot   noise | Norman n   r_tot   noise
+   0.000-0.010   |      -       -       - |        -       -       -
+   0.010-0.020   |      2  -0.017  0.0201 |       21  +0.487  0.0094
+   0.020-0.040   |    181  +0.002  0.0252 |       84  +0.780  0.0110
+   0.040-0.080   |      1  +0.831  0.0224 |      113  +0.873  0.0148
+   0.080-0.160   |      -       -       - |       18  +0.854  0.0250
+   0.160-inf     |      -       -       - |        -       -       -
+
+-> results/ceiling_effect_size.json

@@ -1,7 +1,7 @@
-=== k562 · 20 corridas · 9822 genes emitidos (491 de media) ===
+=== k562 Â· 20 corridas Â· 9822 genes emitidos (491 de media) ===
 anotados en la celula             99.7%  (el resto no existe para esta celula)
-DENTRO de la ventana de 1.000     41.3% ± 6.9%  -> el 59% lo contesta de memoria
-Spearman emision vs ventana      +0.206 ± 0.102  (copia perfecta = +1,000)
+DENTRO de la ventana de 1.000     41.3% Â± 6.9%  -> el 59% lo contesta de memoria
+Spearman emision vs ventana      +0.206 Â± 0.102  (copia perfecta = +1,000)
 nulo de la media (barajando)     +0.001  IC95 -0.031 a +0.036
                                  -> la media observada queda FUERA del nulo
 
@@ -25,10 +25,10 @@ de que parte de la ventana saca los genes, por tramo de la lista emitida:
            201-400    1416                          392
            401-700     487                          440
 
-=== tahoe · 26 corridas · 12959 genes emitidos (498 de media) ===
+=== tahoe Â· 26 corridas Â· 12959 genes emitidos (498 de media) ===
 anotados en la celula             99.9%  (el resto no existe para esta celula)
-DENTRO de la ventana de 1.000     31.3% ± 10.4%  -> el 69% lo contesta de memoria
-Spearman emision vs ventana      +0.304 ± 0.127  (copia perfecta = +1,000)
+DENTRO de la ventana de 1.000     31.3% Â± 10.4%  -> el 69% lo contesta de memoria
+Spearman emision vs ventana      +0.304 Â± 0.127  (copia perfecta = +1,000)
 nulo de la media (barajando)     -0.001  IC95 -0.037 a +0.035
                                  -> la media observada queda FUERA del nulo
 

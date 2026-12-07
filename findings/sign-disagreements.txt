@@ -2,7 +2,7 @@
    su prior y la realidad COINCIDEN en 368, DISCREPAN en 98
 
 EN LOS GENES DONDE DISCREPAN, a quien sigue el modelo?
-   sigue a la REALIDAD en 44/98 (44.9%)  ·  a su PRIOR en 54 (55.1%)
+   sigue a la REALIDAD en 44/98 (44.9%)  Â·  a su PRIOR en 54 (55.1%)
    esperado por las proporciones: 51.6%   p=0.111
 
 Y donde COINCIDEN (control: ahi no se puede separar, tiene que salir alto):

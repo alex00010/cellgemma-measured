@@ -308,11 +308,38 @@ premature when written — what is firm is that **the model is not invariant to 
 Δ ≤ 0.012 Pearson, and a drug-blind MLP ties (0.637 vs 0.633). They may not be reading the molecule
 at all.
 
+## 7 Dec 2026, afternoon: the audit of the preprint's limitations (v1.2.0)
+
+Every limitation of the manuscript was listed -- the ones written down and the ones a hostile
+reviewer would raise -- and each was checked against runs and results already stored. Five analyses
+came out of it, five new findings, and one retraction:
+
+- **Retraction #17.** "The turn wrapper raises sign agreement from 69.2 % to 86.4 %" does not hold:
+  those batches also differed in which compounds were prompted and in how long the lists are. With
+  both held fixed, 74.7 % against 72.6 %. What the format does change -- the shape of the output and
+  the agreement between two replicates of one compound -- survives every control
+  (`format_or_compounds.py`).
+- **Weakened.** With the run as the unit the shipped prior beats the emitted sign by 2.19 points in
+  the wrapped compound batch; the model only wins in the globin knockdowns, by 1.29 points over the
+  whole list (`sign_unit_is_the_run.py`). And "agrees with real K562" means agreement with a mean
+  over 236 CRISPRa perturbations: for KLF1, the only perturbation whose own response is stored,
+  agreement drops from 82.6 % to 50.2 % (`reference_is_a_mean.py`).
+- **Strengthened.** The identity result replicates over 50 compounds, including 12 that differ by a
+  single substituent and 4 prompted with real drug names and aromatic SMILES
+  (`identity_other_batches.py`). The neuron ceiling is not just smaller effects: the typical Tian
+  response is the size of its own split-half noise (`ceiling_effect_size.py`).
+- **Numbers corrected in the preprint**: what was reported as "median 192 generated tokens" are gene
+  mentions (the median run generates 716 tokens), and the all-"+" count is 61 of 112 runs, not of 96
+  (96 came from the old alternation filter, which the paper does not use).
+
+The preprint was rewritten accordingly. Still not done, and still the cleanest test: the four B2
+compounds at 4 bits **with** the wrapper.
+
 ## From 5 Dec 2026 on: measuring instead of looking for an idea
 
 The repo changed direction. Instead of looking for a clinical application, it characterises what the
-model does, with one script per claim and no GPU. The current line, the six rules and the next steps
-are in [`RESEARCH-LINE.md`](RESEARCH-LINE.md); the measurements, in `findings/`; the sixteen
+model does, with one script per claim and no GPU. The current line, the seven rules and the next steps
+are in [`RESEARCH-LINE.md`](RESEARCH-LINE.md); the measurements, in `findings/`; the seventeen
 retracted headlines, in [`findings/what-fell-apart.md`](findings/what-fell-apart.md). The abstention
 wrapper that came out of this period is in [`IDEA-abstention.md`](IDEA-abstention.md), and
 `preflight.py` — the pre-check that says, gene by gene, whether CellGemma can see your gene in your

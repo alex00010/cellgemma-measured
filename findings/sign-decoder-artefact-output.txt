@@ -1,12 +1,12 @@
 corridas encontradas: 144  (carpetas: resultados/k562_4bit, resultados/k562_v2_partial)
 
 === SIGNO DEL TOKEN frente a SIGNO DEL DELTA DECODIFICADO (decodificador k562) ===
-  +GEN   20,004 tokens · al reves  12,846 ( 64.2 %) · de acuerdo  35.8 %
-  -GEN   10,306 tokens · al reves   4,290 ( 41.6 %) · de acuerdo  58.4 %
-  TOTAL  30,310 tokens · al reves 17,136 (56.5 %)
+  +GEN   20,004 tokens Â· al reves  12,846 ( 64.2 %) Â· de acuerdo  35.8 %
+  -GEN   10,306 tokens Â· al reves   4,290 ( 41.6 %) Â· de acuerdo  58.4 %
+  TOTAL  30,310 tokens Â· al reves 17,136 (56.5 %)
 
   lo que dice el repo ajeno: 50,8 % de los +GEN y 31,9 % de los -GEN al reves
-  ATXN2 en concreto: +GEN [2, 0] · -GEN [0, 0]  [de acuerdo, al reves]
+  ATXN2 en concreto: +GEN [2, 0] Â· -GEN [0, 0]  [de acuerdo, al reves]
 
   corridas con mas inversiones: run_17-AAG_6.json 100 % | run_17-AAG_4.json 100 % | run_DMSO_2.json 98 %
   corridas usables analizadas: 126

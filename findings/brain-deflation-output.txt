@@ -1,4 +1,4 @@
-19326 genes · 15/16 marcadores neurales
+19326 genes Â· 15/16 marcadores neurales
 
 1) EXPRESION frente a |DELTA|, marcador por marcador (percentiles)
    gen         |delta|  expresion

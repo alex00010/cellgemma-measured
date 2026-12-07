@@ -1,0 +1,78 @@
+=== Shape of the output (unfiltered by length) ===
+batch                           runs  only +  median genes
+B1 bf16 wrap, CID cpds            40       0           512
+sweep bf16 wrap, SAME cpds        13       0          2047
+v1 4-bit no wrap, SAME cpds       32      18           188
+B2 4-bit no wrap, SAME cpds      112      61           192
+B3 4-bit wrap, knockdowns         64       0          1536
+
+=== Sign agreement with the measured K562 direction, over the first K genes ===
+
+  K = 100
+    B1 bf16 wrap, CID cpds         th3  82.8% ( 344) | th5  82.3% ( 243) | th10  82.6% ( 132)
+    sweep bf16 wrap, SAME cpds     th3  73.7% ( 171) | th5  81.8% (  44) | th10    -  (   0)
+    v1 4-bit no wrap, SAME cpds    th3  74.2% ( 213) | th5  81.4% ( 113) | th10  84.6% (  13)
+    B2 4-bit no wrap, SAME cpds    th3  66.7% ( 696) | th5  68.3% ( 442) | th10  72.7% ( 231)
+    B3 4-bit wrap, knockdowns      th3  88.4% ( 499) | th5  90.9% ( 339) | th10  92.9% ( 184)
+
+  K = 200
+    B1 bf16 wrap, CID cpds         th3  84.2% ( 609) | th5  82.7% ( 428) | th10  85.1% ( 248)
+    sweep bf16 wrap, SAME cpds     th3  74.7% ( 359) | th5  85.2% ( 108) | th10    -  (   0)
+    v1 4-bit no wrap, SAME cpds    th3  73.4% ( 376) | th5  80.7% ( 202) | th10  92.3% (  26)
+    B2 4-bit no wrap, SAME cpds    th3  72.6% (1092) | th5  71.9% ( 730) | th10  75.1% ( 401)
+    B3 4-bit wrap, knockdowns      th3  88.6% ( 936) | th5  90.3% ( 639) | th10  92.7% ( 357)
+
+  K = 500
+    B1 bf16 wrap, CID cpds         th3  87.4% (1426) | th5  87.8% ( 984) | th10  86.5% ( 548)
+    sweep bf16 wrap, SAME cpds     th3  73.4% ( 828) | th5  77.6% ( 286) | th10  81.2% (  16)
+    v1 4-bit no wrap, SAME cpds    th3  73.8% ( 608) | th5  76.9% ( 325) | th10  92.7% (  55)
+    B2 4-bit no wrap, SAME cpds    th3  70.5% (1811) | th5  71.6% (1208) | th10  74.7% ( 657)
+    B3 4-bit wrap, knockdowns      th3  87.3% (2099) | th5  90.0% (1547) | th10  92.3% ( 917)
+
+  whole list
+    B1 bf16 wrap, CID cpds         th3  87.5% (1432) | th5  87.8% ( 991) | th10  86.4% ( 551)
+    sweep bf16 wrap, SAME cpds     th3  65.2% (2144) | th5  70.1% ( 686) | th10  74.6% (  63)
+    v1 4-bit no wrap, SAME cpds    th3  76.1% ( 812) | th5  76.3% ( 401) | th10  86.6% (  67)
+    B2 4-bit no wrap, SAME cpds    th3  60.1% (4579) | th5  63.4% (3163) | th10  69.2% (1713)
+    B3 4-bit wrap, knockdowns      th3  84.8% (4957) | th5  87.7% (3762) | th10  90.5% (2502)
+
+=== Same four compounds, with and without the wrapper (K = 200, threshold 3) ===
+   wrapper (bf16)                    74.7% over  359 genes   | 13 runs:  74.7 % [74.7, 74.7]
+   no wrapper (4-bit, v1)            73.4% over  376 genes   | 13 runs:  78.8 % [50.0, 90.4]
+   no wrapper (4-bit, B2)            72.6% over 1092 genes   | 13 runs:  73.9 % [53.1, 88.3]
+   wrapper, OTHER compounds (B1)     84.2% over  609 genes   | 13 runs:  84.4 % [79.6, 91.7]
+
+=== The other half of result 1: reproducibility between two runs of one compound ===
+   (Jaccard of the up-gene sets, same compound and same condition, as in run_reproducibility.py,
+    but restricted to the first K distinct genes so that the lists are the same length)
+
+   K = 100
+     B1 bf16 wrap, CID cpds         same 0.440 ( 210 pairs)   different 0.010
+     sweep bf16 wrap, SAME cpds     same 0.286 (  15 pairs)   different 0.031
+     v1 4-bit no wrap, SAME cpds    same 0.047 ( 112 pairs)   different 0.006
+     B2 4-bit no wrap, SAME cpds    same 0.056 (1514 pairs)   different 0.007
+
+   K = 200
+     B1 bf16 wrap, CID cpds         same 0.509 ( 210 pairs)   different 0.015
+     sweep bf16 wrap, SAME cpds     same 0.338 (  15 pairs)   different 0.031
+     v1 4-bit no wrap, SAME cpds    same 0.037 ( 112 pairs)   different 0.006
+     B2 4-bit no wrap, SAME cpds    same 0.050 (1514 pairs)   different 0.008
+
+   K = whole list
+     B1 bf16 wrap, CID cpds         same 0.467 ( 210 pairs)   different 0.029
+     sweep bf16 wrap, SAME cpds     same 0.235 (  15 pairs)   different 0.046
+     v1 4-bit no wrap, SAME cpds    same 0.033 ( 112 pairs)   different 0.006
+     B2 4-bit no wrap, SAME cpds    same 0.040 (1514 pairs)   different 0.008
+
+=== Where the agreement comes from: the shipped prior (K = 200, threshold 3) ===
+   batch                           genes  emit-real  emit-prior  prior-real
+   B1 bf16 wrap, CID cpds            608       84.2        89.8        85.2
+   sweep bf16 wrap, SAME cpds        356       75.0        82.0        82.9
+   v1 4-bit no wrap, SAME cpds       370       74.3        73.8        81.1
+   B2 4-bit no wrap, SAME cpds      1074       73.0        80.3        79.7
+   B3 4-bit wrap, knockdowns         936       88.6        93.4        88.6
+
+   Read it as: the ceiling for "emit-real" in each batch is "prior-real" over the
+   genes that batch names. The batches differ in that ceiling, not only in the format.
+
+-> results/format_or_compounds.json

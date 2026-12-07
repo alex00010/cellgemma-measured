@@ -1,18 +1,18 @@
-185 grupos · 19326 genes · 32300 celulas · semilla 0
+185 grupos Â· 19326 genes Â· 32300 celulas Â· semilla 0
 control: 219 + 218 celulas
 184 perturbaciones con >= 20 celulas (de 184)
 
 === CONTROL POSITIVO primero: hay algo medible? ===
-r_tot (reproducibilidad de la respuesta entera): mediana +0.002 · min -0.205 · max +0.831 · >0 en 100/184
+r_tot (reproducibilidad de la respuesta entera): mediana +0.002 Â· min -0.205 Â· max +0.831 Â· >0 en 100/184
   -> NO: r_tot mediano < 0,15, r_esp NO se interpreta
 
 === LO ESPECIFICO, quitando el cambio medio a los dos lados ===
-r_esp: mediana +0.009 · media +0.018 · >0 en 113/184 (signo p=0.00241)
-nulo cruzado (p con q != p, 49 parejas): mediana -0.003 · sd 0.060
+r_esp: mediana +0.009 Â· media +0.018 Â· >0 en 113/184 (signo p=0.00241)
+nulo cruzado (p con q != p, 49 parejas): mediana -0.003 Â· sd 0.060
 r_esp por Spearman: mediana +0.005 (1 de cada 4)
 
 === Y cuanto se parece cada perturbacion AL CAMBIO MEDIO ===
-r(d_p^A, m^B): mediana -0.008 · >0 en 77/184
+r(d_p^A, m^B): mediana -0.008 Â· >0 en 77/184
 
 === Dependencia del tamano (control 2) ===
   r_tot vs n celulas: Spearman +0.106

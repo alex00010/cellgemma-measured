@@ -6,7 +6,7 @@
   CONTROL: gen al azar       +0.0000   percentil mediano 61.3   (<0 en 40/102)
 
   solo las dianas EXPRESADAS en el control (basal > 0): 101
-    baja en 2/101 (signo p=1) · delta mediano +0.3248 · percentil mediano 100.0
+    baja en 2/101 (signo p=1) Â· delta mediano +0.3248 Â· percentil mediano 100.0
 
   dianas NO expresadas en el control: 1 (no se puede bajar lo que no esta)
 

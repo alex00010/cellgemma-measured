@@ -1,5 +1,5 @@
-60 corridas `normal` usables · 10 compuestos
-CONTROL POSITIVO · Jaccard mismo compuesto 0.639 (n=150) contra distinto 0.166 (n=1620) · diferencia +0.472
+60 corridas `normal` usables Â· 10 compuestos
+CONTROL POSITIVO Â· Jaccard mismo compuesto 0.639 (n=150) contra distinto 0.166 (n=1620) Â· diferencia +0.472
   -> por encima de 0,10: la medida tiene resolucion
 
 firmas de consenso (genes + en >= 4 de las replicas):
@@ -14,12 +14,12 @@ firmas de consenso (genes + en >= 4 de las replicas):
   CID    904031   304 genes  (6 replicas)
   CID    940768   159 genes  (6 replicas)
 
-45 pares · Tanimoto Morgan r=2, 2048 bits · Jaccard de firmas de consenso
+45 pares Â· Tanimoto Morgan r=2, 2048 bits Â· Jaccard de firmas de consenso
   Tanimoto:  mediana 0.131  min 0.063  max 0.253
   Jaccard:   mediana 0.190  min 0.009  max 0.622
 
 ESTADISTICO PRINCIPAL  Spearman(Tanimoto, Jaccard) = -0.068
-  nulo (10000 barajados): mediana -0.009 · IC95 -0.337 a +0.370 · p dos colas = 0.7347
+  nulo (10000 barajados): mediana -0.009 Â· IC95 -0.337 a +0.370 Â· p dos colas = 0.7347
   Spearman PARCIAL quitando el tamano de la firma = +0.019
   (Spearman(tamano, Jaccard) = +0.530)
 

@@ -1,0 +1,110 @@
+{
+ "semilla": 0,
+ "conjuntos": [
+  {
+   "fichero": "TianKampmann2021_CRISPRi.h5ad",
+   "perturbaciones": 184,
+   "r_tot_mediana": 0.001780650352898816,
+   "efecto_mediana": 0.0251186681007131,
+   "efecto_p10": 0.022178401092767003,
+   "efecto_p90": 0.028765018818459737,
+   "ruido_mediana": 0.025120258398757336,
+   "efecto_entre_ruido_mediana": 0.998380956881562
+  },
+  {
+   "fichero": "NormanWeissman2019_filtered.h5ad",
+   "perturbaciones": 236,
+   "r_tot_mediana": 0.8185086376093353,
+   "efecto_mediana": 0.0441594633647759,
+   "efecto_p10": 0.020836756261553797,
+   "efecto_p90": 0.07256752642313526,
+   "ruido_mediana": 0.013159884042023673,
+   "efecto_entre_ruido_mediana": 3.152769820686115
+  }
+ ],
+ "norman_con_efecto_de_tian": {
+  "tope_p90_tian": 0.028765018818459737,
+  "n": 54,
+  "r_tot_mediana": 0.5670679643477354,
+  "n_bajo_mediana_tian": 38,
+  "r_tot_mediana_bajo_mediana_tian": 0.5332976511594495
+ },
+ "bandas": [
+  {
+   "banda": [
+    0,
+    0.01
+   ],
+   "tian": null,
+   "norman": null
+  },
+  {
+   "banda": [
+    0.01,
+    0.02
+   ],
+   "tian": {
+    "n": 2,
+    "r_tot": -0.016721012711497986,
+    "ruido": 0.020144120706733912
+   },
+   "norman": {
+    "n": 21,
+    "r_tot": 0.48678109766638716,
+    "ruido": 0.009381363166525407
+   }
+  },
+  {
+   "banda": [
+    0.02,
+    0.04
+   ],
+   "tian": {
+    "n": 181,
+    "r_tot": 0.0017413177692539594,
+    "ruido": 0.02519564634012341
+   },
+   "norman": {
+    "n": 84,
+    "r_tot": 0.7795575661240408,
+    "ruido": 0.011046296836283739
+   }
+  },
+  {
+   "banda": [
+    0.04,
+    0.08
+   ],
+   "tian": {
+    "n": 1,
+    "r_tot": 0.8313591825976537,
+    "ruido": 0.022366444306544414
+   },
+   "norman": {
+    "n": 113,
+    "r_tot": 0.872573738382237,
+    "ruido": 0.014840775079139683
+   }
+  },
+  {
+   "banda": [
+    0.08,
+    0.16
+   ],
+   "tian": null,
+   "norman": {
+    "n": 18,
+    "r_tot": 0.8536352225205792,
+    "ruido": 0.025002190637303474
+   }
+  },
+  {
+   "banda": [
+    0.16,
+    1000000000.0
+   ],
+   "tian": null,
+   "norman": null
+  }
+ ]
+}

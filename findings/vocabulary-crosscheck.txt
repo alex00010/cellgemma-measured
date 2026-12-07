@@ -10,6 +10,6 @@ Referencia DENTRO de cada condicion (la medida si transfiere ahi):
   normal             mismo 0.5163 | distinto 0.1770 | diferencia +0.3393
   cell_swapped    mismo 0.3910 | distinto 0.1965 | diferencia +0.1945
 
-restringido a 147 genes comunes · consulta 60 de tahoe · galeria 40 de k562
+restringido a 147 genes comunes Â· consulta 60 de tahoe Â· galeria 40 de k562
   CRUZADA restringida: Success 0.590 (nulo 0.500, IC95 0.356-0.647) p=0.1183 MRR 0.398
   al reves (consulta k562, galeria tahoe): Success 0.633 (nulo 0.501, IC95 0.358-0.644) p=0.0402 MRR 0.451

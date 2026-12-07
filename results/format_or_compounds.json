@@ -1,0 +1,140 @@
+{
+ "reproducibilidad": {
+  "B1 bf16 wrap, CID cpds | K=100": {
+   "dentro": 0.439738430583501,
+   "fuera": 0.010101010101010102,
+   "pares": 210
+  },
+  "sweep bf16 wrap, SAME cpds | K=100": {
+   "dentro": 0.2857142857142857,
+   "fuera": 0.030612244897959183,
+   "pares": 15
+  },
+  "v1 4-bit no wrap, SAME cpds | K=100": {
+   "dentro": 0.04712041884816754,
+   "fuera": 0.005813953488372093,
+   "pares": 112
+  },
+  "B2 4-bit no wrap, SAME cpds | K=100": {
+   "dentro": 0.05555555555555555,
+   "fuera": 0.006802721088435374,
+   "pares": 1514
+  },
+  "B1 bf16 wrap, CID cpds | K=200": {
+   "dentro": 0.5094852515905147,
+   "fuera": 0.01507537688442211,
+   "pares": 210
+  },
+  "sweep bf16 wrap, SAME cpds | K=200": {
+   "dentro": 0.33783783783783783,
+   "fuera": 0.031088082901554404,
+   "pares": 15
+  },
+  "v1 4-bit no wrap, SAME cpds | K=200": {
+   "dentro": 0.037370425216839434,
+   "fuera": 0.005509683686479267,
+   "pares": 112
+  },
+  "B2 4-bit no wrap, SAME cpds | K=200": {
+   "dentro": 0.04952725002229953,
+   "fuera": 0.008130081300813009,
+   "pares": 1514
+  },
+  "B1 bf16 wrap, CID cpds | K=None": {
+   "dentro": 0.46655230359893574,
+   "fuera": 0.028513238289205704,
+   "pares": 210
+  },
+  "sweep bf16 wrap, SAME cpds | K=None": {
+   "dentro": 0.23497267759562843,
+   "fuera": 0.04590570719602978,
+   "pares": 15
+  },
+  "v1 4-bit no wrap, SAME cpds | K=None": {
+   "dentro": 0.03308102685696047,
+   "fuera": 0.006130358191426894,
+   "pares": 112
+  },
+  "B2 4-bit no wrap, SAME cpds | K=None": {
+   "dentro": 0.039607961208126014,
+   "fuera": 0.008241758241758242,
+   "pares": 1514
+  }
+ },
+ "lotes": {
+  "B1 bf16 wrap, CID cpds": {
+   "corridas": 40,
+   "solo_mas": 0
+  },
+  "sweep bf16 wrap, SAME cpds": {
+   "corridas": 13,
+   "solo_mas": 0
+  },
+  "v1 4-bit no wrap, SAME cpds": {
+   "corridas": 32,
+   "solo_mas": 18
+  },
+  "B2 4-bit no wrap, SAME cpds": {
+   "corridas": 112,
+   "solo_mas": 61
+  },
+  "B3 4-bit wrap, knockdowns": {
+   "corridas": 64,
+   "solo_mas": 0
+  }
+ },
+ "acuerdo_K200_umbral3": {
+  "B1 bf16 wrap, CID cpds": {
+   "genes": 609,
+   "emitido_vs_real": 84.23645320197045
+  },
+  "sweep bf16 wrap, SAME cpds": {
+   "genes": 359,
+   "emitido_vs_real": 74.65181058495821
+  },
+  "v1 4-bit no wrap, SAME cpds": {
+   "genes": 376,
+   "emitido_vs_real": 73.40425531914893
+  },
+  "B2 4-bit no wrap, SAME cpds": {
+   "genes": 1092,
+   "emitido_vs_real": 72.61904761904762
+  },
+  "B3 4-bit wrap, knockdowns": {
+   "genes": 936,
+   "emitido_vs_real": 88.56837606837607
+  }
+ },
+ "prior_K200_umbral3": {
+  "B1 bf16 wrap, CID cpds": {
+   "genes": 608,
+   "emit_real": 84.21052631578948,
+   "emit_prior": 89.80263157894737,
+   "prior_real": 85.19736842105263
+  },
+  "sweep bf16 wrap, SAME cpds": {
+   "genes": 356,
+   "emit_real": 75.0,
+   "emit_prior": 82.02247191011236,
+   "prior_real": 82.86516853932584
+  },
+  "v1 4-bit no wrap, SAME cpds": {
+   "genes": 370,
+   "emit_real": 74.32432432432432,
+   "emit_prior": 73.78378378378379,
+   "prior_real": 81.08108108108108
+  },
+  "B2 4-bit no wrap, SAME cpds": {
+   "genes": 1074,
+   "emit_real": 72.99813780260708,
+   "emit_prior": 80.26070763500931,
+   "prior_real": 79.70204841713222
+  },
+  "B3 4-bit wrap, knockdowns": {
+   "genes": 936,
+   "emit_real": 88.56837606837607,
+   "emit_prior": 93.37606837606837,
+   "prior_real": 88.56837606837607
+  }
+ }
+}

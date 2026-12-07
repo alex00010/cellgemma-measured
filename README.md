@@ -16,20 +16,27 @@ findings, and the data each number is verified against.
    times more** than the cell, and flips the sign. Read the list, not the numbers.
 2. **Turning the model on adds no direction over a file you can read without a GPU.** With a
    properly formed prompt the emitted sign is right **86.4 %** of the time against real K562; the
-   decoder's own `mean_delta_global`, with nothing switched on, is right **88.0 %**. Where they
-   disagree, 31–22: **p = 0.27, not significant.** It matches the file and does not improve on it.
+   decoder's own `mean_delta_global`, with nothing switched on, is right **88.0 %**. With the **run**
+   as the unit the file is not tied but ahead, by **2.19 pt** (95 % CI 1.08–3.34); the one batch
+   where the model wins is the globin knockdowns over the whole list, by 1.29 pt. And "right against
+   real K562" means right about a **mean over 236 CRISPRa perturbations**: for KLF1, the one
+   perturbation whose own response we hold, agreement drops from 82.6 % to **50.2 %**.
 3. **The benchmark it gets compared against cannot tell a model from a constant.** On the 20-pair
    gold standard, answering always "up" scores **13/20** and CellGemma **11/20** — and 13 against
    11 over the same pairs **is not a difference** (exact McNemar, bound p = 0.50). In the globin
    block the constant gets 6 of 8 rows for free by construction.
 4. **What does hold: the signature identifies the compound.** Success **0.903** (p = 0.0001 over
-   10,000 permutations) with no external label, and it survives six attacks. Two runs of the same
-   compound share **47 %** of their upregulated genes. Screening **by compound** fits; by chemical
-   structure (ρ = +0.008) and for a single gene, it does not.
-5. **Sixteen of our own headlines fell when we measured them again.** Each one is written down,
+   10,000 permutations) with no external label, and it survives six attacks. It replicates over
+   **50 compounds** in four batches: 0.993 with 24, 0.999 with 12 that differ by a single
+   substituent, 1.000 with real drug names and aromatic SMILES. Two runs of the same compound share
+   **47 %** of their upregulated genes. Screening **by compound** fits; by chemical structure
+   (ρ = +0.008) and for a single gene, it does not.
+5. **Seventeen of our own headlines fell when we measured them again.** Each one is written down,
    dated, with the control that knocked it over:
    [`findings/what-fell-apart.md`](findings/what-fell-apart.md). Four of them had the same single
-   cause: the prompt was not wrapped the way the model card requires.
+   cause: the prompt was not wrapped the way the model card requires — and the newest, #17, is the
+   claim that the wrapper *also* raised sign accuracy, which did not survive holding the compounds
+   and the list length fixed.
 
 ## Is this any use to you?
 
@@ -40,7 +47,7 @@ and GPU hours, already answered, with the script to redo each one with your gene
 |---|---|---|
 | Can the model see **my** gene in **my** cell? | Only if the gene falls inside the window of the 1,000 most expressed. If it does not, the model answers from memory | `preflight.py` — exits with code 1 if none make it, so you can use it as a **gate** before spending anything |
 | Can I trust the number it gives? | No. Rank in the list moves it 17–23× more than your cell does. Compare **fractions**, never ranks, and use only the head of the list | `variance_split.py`, `decoder_inputs.py`, `control_rank_baseline_confound.py` |
-| Does something simpler beat it? | It **matches** it: the model's own file, with no GPU, is right 88.0 % against the model's 86.4 % (p = 0.27) | `prior_vs_real.py`, `sign_by_batch.py` |
+| Does something simpler beat it? | **Slightly, yes**: the model's own file, with no GPU, is right 88.0 % against the model's 86.4 %, and with the run as the unit it is ahead by 2.19 pt (CI 1.08–3.34) | `prior_vs_real.py`, `sign_by_batch.py`, `sign_unit_is_the_run.py` |
 | Can I screen compounds? | **By compound, yes** (two runs share 47 % of the genes); **by chemical structure, no** (ρ = +0.008); **for a single gene, no** (ATXN2 sits at rank 1,402 and is never emitted) | `run_reproducibility.py`, `chemistry_without_literature.py`, `atxn2_screen.py` |
 
 **If you are about to read a paper or a benchmark on these models**, take two things with you: the
@@ -48,8 +55,8 @@ constant they are missing (always "up" scores 13/20) and the natural rival of an
 decoder's own mean change, which needs no model at all). Without those, a percentile says nothing.
 
 **If what interests you is the method**, this is a worked example of measuring a biology model
-without a GPU and without fooling yourself: 32 commands anyone can run in minutes, preregistrations
-carrying the SHA-256 seal of the data, and sixteen retractions of our own.
+without a GPU and without fooling yourself: 37 commands anyone can run in minutes, preregistrations
+carrying the SHA-256 seal of the data, and seventeen retractions of our own.
 
 **And what cannot be verified from outside, said before anyone has to ask:** this repo's git
 history starts on **7 Dec 2026**, so it does **not** prove the files in `preregistrations/` were
@@ -70,7 +77,7 @@ and next steps ([`RESEARCH-LINE.md`](RESEARCH-LINE.md)); how it got here, by dat
 
 ## The rules
 
-The first three are the foundation; the other three were added after tripping over something. In
+The first three are the foundation; the other four were added after tripping over something. In
 full, with the trip that paid for each, in [`RESEARCH-LINE.md`](RESEARCH-LINE.md).
 
 1. **Every claim, a script.** If it cannot be run, it does not go in.
@@ -83,12 +90,16 @@ full, with the trip that paid for each, in [`RESEARCH-LINE.md`](RESEARCH-LINE.md
    card requires. Four retractions here have that single cause.
 6. **Measure power before reporting the headline.** Below 80 % it is a hypothesis: logged as open,
    not cited until it replicates. Two positives died that way.
+7. **Comparing two batches means matching the perturbations and the length of the answers.**
+   Otherwise the number measures which genes were named. Retraction #17 cost this one: a 17-point
+   gap between prompt formats became 2 points once the compounds and the first-200-genes cut were
+   held fixed.
 
 ## What has been measured
 
-**Thirty-two claims**, one row each, with the script that checks it in minutes without a GPU and the
-finding carrying the full numbers, controls and limits. The same 32 are the 32 findings in
-`findings/` and the 32 commands checked below. The short version of what holds and what does not is
+**Thirty-seven claims**, one row each, with the script that checks it in minutes without a GPU and
+the finding carrying the full numbers, controls and limits. Each one has its finding in `findings/`
+and its command among the 37 checked below. The short version of what holds and what does not is
 in [`CONCLUSIONS.md`](CONCLUSIONS.md).
 
 ### How the apparatus is built
@@ -114,12 +125,16 @@ in [`CONCLUSIONS.md`](CONCLUSIONS.md).
 | **Norman's CRISPRa raises its own target in 355 of 361 cases** (p = 2.9e-93): the group-means pipeline is validated in both directions | `control_activation_target.py` · [finding](findings/control-activation-target.md) |
 | **The signature identifies the compound: Success 0.903** (p = 0.0001), MRR 0.804, no external label — the most positive result in the repo | `analysis_identity.py` · [finding](findings/compound-identity.md) |
 | **And it survives six attacks**: not length, not one compound, not the cut, not the aggregate, not drift — **and not direction**: without the sign it gives 0.908. It identifies by WHICH genes it names | `identity_robustness.py`, `control_identity_adjacency.py` · [finding](findings/identity-robustness.md) |
-| **⚠ The 112 runs in `k562_v2_112` were generated with a MALFORMED prompt.** Invoked properly the sign is right **86.4 %** instead of 71.0 %; everything measured on that batch alone carries this warning. At equal run counts the gap is smaller at the strictest threshold ([format vs precision](findings/format-vs-precision.md)) | `sign_by_batch.py` · [finding](findings/the-prompt-without-the-wrapper.md) |
+| **⚠ The 112 runs in `k562_v2_112` were generated with a MALFORMED prompt**, so their output has the wrong shape (61 of 112 emit only "+") and two replicates barely agree; everything measured on that batch alone carries this warning. **What the format does not change is the sign accuracy**: holding the compounds and the list length fixed, 74.7 % with the wrapper against 72.6 % without it, so the old "86.4 % instead of 71.0 %" is retraction #17 | `sign_by_batch.py`, `format_or_compounds.py` · [finding](findings/format-or-compounds.md), [earlier](findings/the-prompt-without-the-wrapper.md) |
 | And that 86 % holds with the control over the **same** genes: 86.2 % against real and 57.4 % against brain (29 points of specificity, 95 % CI 84–91 %) | `sign_robustness.py` · [finding](findings/sign-robustness.md) |
 | Its accuracy looks like its prior's accuracy: where emitted sign and prior disagree it goes with the prior 55.1 % against 44.9 % — **p = 0.111, so no resolution**, only the absence of any sign that it departs from the file | `emitted_sign_vs_real.py` · [finding](findings/emitted-sign-vs-real.md) |
 | **Switching the model on does not improve the direction already written down**: 86.4 % against the prior's 88.0 %, 31 to 22 where they differ (p = 0.27) | `prior_vs_real.py` · [finding](findings/prior-vs-emitted.md) |
+| **With the run as the unit the prior is ahead**: −2.19 pt for the emitted sign in the wrapped compound batch (CI −3.34 to −1.08) and −9.36 pt in the unwrapped one; **+1.29 pt for the model** in the globin knockdowns over the whole list (54 of 64 runs). Truncation explains none of it | `sign_unit_is_the_run.py` · [finding](findings/sign-unit-is-the-run.md) |
+| **"Agrees with real K562" is agreement with an average, not with a response**: for KLF1, 82.6 % against the 236-perturbation mean and **50.2 %** against KLF1's own measured direction, 28th of 31 reference perturbations | `reference_is_a_mean.py` · [finding](findings/reference-is-a-mean.md) |
+| **The identity result replicates over 50 compounds**: 0.993 with 24, 0.999 with 12 in near-identical pairs, 1.000 with real drug names and aromatic SMILES (all p = 0.0001) | `identity_other_batches.py` · [finding](findings/identity-other-batches.md) |
+| **The neuron ceiling is not just "smaller effects"**: the typical Tian response equals its own split-half noise (ratio 1.00 against 3.15 in Norman), and in the shared response-size band the medians are +0.002 against +0.780 | `ceiling_effect_size.py` · [finding](findings/ceiling-effect-size.md) |
 | **It does not read chemical structure: measured three times, headline withdrawn.** The +0.382 from 6 Dec had 54 % power and the preregistered replication (24 compounds, sealed list) gives ρ = +0.093, inside its null | `chemistry_without_literature.py` · [finding](findings/chemistry-without-literature.md), [the positive that did not hold](findings/chemistry-pairs.md) |
-| **Two runs of the same compound share 47 % of their upregulated genes** (0.467 against 0.029, p = 5e-04; that median **pools the two conditions** — within the 60 `normal` tahoe runs alone it is 0.639 against 0.166, same p, so the pooled figure is the conservative one). With the prompt wrong it was 0.035: it was the prompt | `run_reproducibility.py` · [finding](findings/reproducibility-with-the-wrapper.md) |
+| **Two runs of the same compound share 47 % of their upregulated genes** (0.467 against 0.029, p = 5e-04; that median **pools the two conditions** — within the 60 `normal` tahoe runs alone it is 0.639 against 0.166, same p, so the pooled figure is the conservative one). With the prompt wrong it was 0.035: it was the prompt, and **not** the compounds or the length of the list — matched on both it is 0.338 against 0.050 ([format or compounds](findings/format-or-compounds.md)) | `run_reproducibility.py`, `format_or_compounds.py` · [finding](findings/reproducibility-with-the-wrapper.md) |
 | **The compound is recovered with the cell swapped too**: 0.983 with tahoe's baseline, 0.853 with k562's | `identity_by_condition.py` · [finding](findings/identity-by-condition.md) |
 | **Across cell types what is shared is HOW MUCH a gene moves, not WHICH WAY**: 97.8 % sign agreement within a line, 41.4 % A549 against K562, a coin flip against a neuron | [finding](findings/are-the-decoders-alike.md) |
 | **Our code reconstructs one of the decoders with ρ = +0.935**: `mean_delta_global` is a per-gene average, not a trained black box | `validate_pipeline_norman.py` · [finding](findings/validate-pipeline-norman.md) |
@@ -197,7 +212,16 @@ that does stand:
     python -I scripts/control_rank_baseline_confound.py
     python -I scripts/mcnemar_bound_gold_standard.py
 
-**Checked on 7 Dec 2026: 32 of 32 pass**, with
+And the five of the audit of the preprint's limitations, same day. The first one retracts a
+headline of ours (#17); the next two weaken results that stood; the last two strengthen them:
+
+    python -I scripts/format_or_compounds.py
+    python -I scripts/sign_unit_is_the_run.py
+    python -I scripts/reference_is_a_mean.py third_party_data/scperturb_tian/NormanWeissman2019_filtered.h5ad
+    python -I scripts/ceiling_effect_size.py third_party_data/scperturb_tian/TianKampmann2021_CRISPRi.h5ad third_party_data/scperturb_tian/NormanWeissman2019_filtered.h5ad
+    python -I scripts/identity_other_batches.py
+
+**Checked on 7 Dec 2026: 37 of 37 pass**, with
 `.venv/Scripts/python.exe -I scripts/verify_the_readme.py`, which pulls the commands out of this
 very page and runs them exactly as written. The slowest takes 3 min 16 s; the rest take seconds.
 **Checking that it runs from scratch is part of the work**: a script that only works the way it was
@@ -212,7 +236,7 @@ launched one night is not reproducible.
 | `preregistrations/` | what was going to be measured and by what criterion, **written before the data** |
 | `results/` | the model's runs and the JSON of every analysis |
 | `notebooks/` | the notebooks and GPU scripts that generate new runs. Nothing else in the repo needs a GPU |
-| `scripts/` | every script: one per claim, plus the helpers. `verify_the_readme.py` runs the 32 commands this page promises and counts how many pass |
+| `scripts/` | every script: one per claim, plus the helpers. `verify_the_readme.py` runs the 37 commands this page promises and counts how many pass |
 | `third_party_data/` | other people's data and repos (Reactome, the gold standard from `ZhaojieC/cellgemma-bench`, scPerturb's neuron h5ad). **Nothing in here is executed**: the files are passed as arguments to our scripts |
 
 **A note on language.** The repo is in English. Two things are not: the field names inside the
@@ -240,7 +264,9 @@ With the criterion written down, in `RESEARCH-LINE.md`. As of 7 Dec 2026:
   (signed Jaccard over reconstructed DEGs against Jaccard of the upregulated genes in the text),
   but the gap is too large to leave unexplained, and **ours is the figure holding up the claim that
   screening by compound fits**. Three causes not yet separated: the turn wrapper, the temperature,
-  and what counts as a DEG. To measure: both definitions over the **same** runs.
+  and what counts as a DEG. **One cause is now ruled out**: the length of the list. Cut to the first
+  100 genes of each run, ours is 0.440 (`format_or_compounds.py`). To measure: both definitions over
+  the **same** runs.
 - Separating sampling from model in the coverage drop.
 - Fetal globin is **closed**: `globin_futility.py` gives 0 of 8 pairs within reach, so more
   replicates would change nothing.

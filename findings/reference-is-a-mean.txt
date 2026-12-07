@@ -1,0 +1,17 @@
+16 usable KLF1-knockdown runs of B3 | 2879 genes named in >= 3
+
+Norman: 105 single perturbations; KLF1 has 1960 cells, control 11855
+
+reference = global mean over 236 CRISPRa perturbations :  82.6 % over 2575 genes
+reference = measured KLF1 CRISPRa direction            :  50.2 % over 2575 genes
+reference = the same direction NEGATED (knockdown)      :  49.8 %
+
+Same emission against 30 OTHER single perturbations of Norman:
+   median  67.1 %   min  34.5 % (CSRNP1)   max  75.8 % (COL1A1)
+   the matched perturbation (KLF1) ranks 28 of 31 by agreement
+
+Reading: if the matched perturbation does not stand out, the emitted sign is not
+being validated against the response to what was prompted, only against a direction
+that most of this cell line shares.
+
+-> results/reference_is_a_mean.json

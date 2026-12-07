@@ -1,7 +1,7 @@
-237 grupos · 33694 genes · 111445 celulas
+237 grupos Â· 33694 genes Â· 111445 celulas
 CONTROL tomado: 'control' (11855 celulas)
 perturbaciones con pinta de doble (llevan '_' o '+'): 131
-nuestro vector: 15959 genes · |delta| mediano 3.42e-03 · sd 2.97e-02
+nuestro vector: 15959 genes Â· |delta| mediano 3.42e-03 Â· sd 2.97e-02
 control positivo (dos mitades de las 236 perturbaciones): Spearman +0.940
 
 SPEARMAN de NUESTRO vector de Norman contra cada uno:

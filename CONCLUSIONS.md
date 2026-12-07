@@ -31,17 +31,24 @@ genes of the baseline cell; outside it the model answers from its prior. Of a 79
 panel, 9 fall inside (`preflight.py`, [`neurology-table.md`](findings/neurology-table.md)), and
 `preflight.py` exits with code 1 so it can be used as a gate.
 
-**4. The prompt format changes the output, not just the numbers.** 112 of our k562 runs were sent
-without the turn wrapper the model card requires at its line 325. With it, the answer is an
-interleaved `+GENE -GENE` list at 50 % of each sign; without it, 61 of 96 runs emit only "+". Sign
-agreement with real K562 goes from 69.2 % to 86.4 %, and the Jaccard between two runs of one
-compound from 0.035 to 0.467
-([`the-prompt-without-the-wrapper.md`](findings/the-prompt-without-the-wrapper.md)). Four of our own
-retractions have this single cause.
+**4. The prompt format changes the shape of the output and whether two replicates agree — and that
+is all it changes.** 112 of our k562 runs were sent without the turn wrapper the model card requires
+at its line 325. With it, the answer is an interleaved `+GENE -GENE` list at 50 % of each sign;
+without it, 61 of 112 runs emit only "+" (and 18 of the 32 in the earlier batch), while none of our
+117 wrapped k562 runs does. Replicate agreement moves with it and survives every control: on the
+same four compounds and over the first 200 genes of each run, the median Jaccard between two runs of
+one compound is 0.338 with the wrapper against 0.050 and 0.037 without it
+([`format-or-compounds.md`](findings/format-or-compounds.md)). Four of our own retractions have this
+single cause.
 
-*Qualification (7 Dec):* a 4-bit batch with the wrapper scores 90.5 %, so precision is unlikely to be
-the cause; but at 40 runs on both sides the gap at that threshold is about 8 points, not 17
-([`format-vs-precision.md`](findings/format-vs-precision.md)).
+*Retraction (7 Dec, this is #17):* the sign-agreement half of this claim — "69.2 % without the
+wrapper against 86.4 % with it" — does **not** hold. Those batches also differ in which compounds
+were prompted and in how long the lists are. With the compounds held fixed and the lists cut to the
+same length, agreement is 74.7 % with the wrapper against 72.6 % and 73.4 % without it. Each batch's
+agreement with reality is close to what the shipped prior alone scores over the genes that batch
+names (79.7–88.6 %), so a cross-batch accuracy comparison mostly measures which genes were named
+([`format-or-compounds.md`](findings/format-or-compounds.md)). Quantisation and run count had
+already been ruled out ([`format-vs-precision.md`](findings/format-vs-precision.md)).
 
 **5. For the direction of one gene, the model matches its own file and does not beat it.** 86.4 %
 for the emitted sign against 88.0 % for the `mean_delta_global` that ships with the `k562` decoder;
@@ -51,6 +58,16 @@ against a brain vector — scores 56.5 %
 that prior is not a black box: it is a per-gene mean, reconstructed from the data at rho = +0.935
 ([`validate-pipeline-norman.md`](findings/validate-pipeline-norman.md)).
 
+*Sharpened (7 Dec):* with the **run** as the unit, which is this repository's own rule, the prior is
+not tied but better: −2.19 pt for the emitted sign in the wrapped compound batch (95 % CI −3.34 to
+−1.08) and −9.36 pt in the unwrapped one. The one place the model beats its own file is the globin
+knockdown batch read over the whole list: +1.29 pt, winning in 54 of 64 runs
+([`sign-unit-is-the-run.md`](findings/sign-unit-is-the-run.md)). And "agrees with real K562" means
+agreement with an average over 236 CRISPRa perturbations: for KLF1, the one perturbation whose own
+measured response we hold, agreement falls from 82.6 % against that average to **50.2 %** against
+KLF1's own direction, ranking 28th of 31 reference perturbations
+([`reference-is-a-mean.md`](findings/reference-is-a-mean.md)).
+
 **6. What it does use is the drug you describe.** Over 100 bf16 runs, 10 compounds × 10 replicates
 and no external label, the written signature identifies its own compound: Success 0.903, MRR 0.804,
 p = 0.0001 over 10,000 label permutations ([`compound-identity.md`](findings/compound-identity.md)).
@@ -58,7 +75,16 @@ It survives six attacks, including removing the sign (0.908), and holds with the
 swapped (0.983 with tahoe's, 0.853 with k562's)
 ([`identity-robustness.md`](findings/identity-robustness.md),
 [`identity-by-condition.md`](findings/identity-by-condition.md)). This is the repository's strongest
-positive result, and it is a lower bound: 10 compounds are not chemical space.
+positive result, and it is a lower bound.
+
+*Replicated (7 Dec):* it is not a property of those ten compounds or of how they were named. Success
+0.993 over the 24 compounds of the sealed chemistry list, 0.999 over 12 compounds that come in six
+pairs differing by a single substituent, and 1.000 over the four compounds prompted with their real
+drug name and aromatic SMILES instead of a CID and Kekulé SMILES — 50 compounds in all, every one at
+p = 0.0001 ([`identity-other-batches.md`](findings/identity-other-batches.md)). The pairs batch is
+the sharpest reading of the result: two almost identical molecules are told apart almost perfectly,
+while signature similarity does not track chemical similarity at all on those same runs. Being
+compound-specific is not reading structure.
 
 **7. Part of "it does not beat the mean change" belongs to the data, not to the model.** Splitting
 the same cells in two halves, the median correlation between the two estimates of one perturbation's
@@ -67,7 +93,11 @@ crossed null) and +0.819 across 236 CRISPRa perturbations in Norman's K562 (185 
 depth — 13,609 against 13,855 counts per cell, 1.02× — and it is not the number of cells, since
 matched 100–250-cell bands give +0.003 and +0.813. Meanwhile the knockdown itself works: the target
 gene falls in 170 of 181 perturbations in the neurons
-([`reproducibility-ceiling.md`](findings/reproducibility-ceiling.md)).
+([`reproducibility-ceiling.md`](findings/reproducibility-ceiling.md)). Nor is it that neurons simply
+respond less: the typical Tian response is the same size as the disagreement between two halves of
+its own cells (ratio 1.00, against 3.15 in Norman), and in the response-size band both datasets
+share the medians are +0.002 against +0.780
+([`ceiling-effect-size.md`](findings/ceiling-effect-size.md)).
 
 **8. The public yardstick does not resolve what it is used for.** On the 20 pairs of
 `ZhaojieC/cellgemma-bench`, answering always "up" scores 13/20 and CellGemma 11/20, which over the
@@ -89,8 +119,9 @@ pathways are legible, with "Neuronal System" third from last of 29 domains
 
 ## What fell
 
-Sixteen headlines of ours, each dated and with the control that knocked it over, in
-[`what-fell-apart.md`](findings/what-fell-apart.md). The four that cost most:
+Seventeen headlines of ours, each dated and with the control that knocked it over, in
+[`what-fell-apart.md`](findings/what-fell-apart.md). The newest is the sign-agreement half of the
+prompt-format claim (see point 4 above). The four that cost most:
 
 - "Reading the file beats the model" (79.0 % against 70.6 %) — measured on the badly invoked runs.
 - "Two runs of the same compound share 4 %, so no screen fits" — the same cause.

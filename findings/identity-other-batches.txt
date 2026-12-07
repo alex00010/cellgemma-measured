@@ -1,0 +1,15 @@
+IDENTITY OUTSIDE THE PREREGISTERED BATCH (signature = first 200 signed mentions)
+
+B1  10 compounds, CID + Kekule, tahoe+k562 (the preregistered one)  (100 runs, 10 compounds, discarded none)
+   Success 0.903  (null 0.497, CI95 0.403-0.583)  p=0.0001   MRR 0.804  p=0.0001
+
+B4  24 compounds, CID + Kekule, tahoe (sealed replication list)  (144 runs, 24 compounds, discarded none)
+   Success 0.993  (null 0.496, CI95 0.428-0.560)  p=0.0001   MRR 0.931  p=0.0001
+
+B5  12 compounds in 6 near-identical pairs, CID + Kekule, tahoe  (72 runs, 12 compounds, discarded none)
+   Success 0.999  (null 0.497, CI95 0.389-0.596)  p=0.0001   MRR 0.993  p=0.0001
+
+CPU 4 compounds, REAL NAME + RDKit canonical (aromatic) SMILES, tahoe+k562  (32 runs, 4 compounds, discarded none)
+   Success 1.000  (null 0.495, CI95 0.312-0.667)  p=0.0001   MRR 1.000  p=0.0001
+   chance is 0.5 with 4 labels, and replicates of one compound came out of the same generation call: adjacency is not controlled here.
+

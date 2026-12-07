@@ -1,18 +1,18 @@
 PERFILES DISCORDANTES (corte 0,75, restringidos a los genes de las dos celulas)
-  tahoe  A  182 (bruto 185) · B  161 (bruto 168)
-  k562   A  179 (bruto 179) · B  176 (bruto 177)
-  genes comunes 18127 · A compartido entre celulas 3 · B compartido 2
+  tahoe  A  182 (bruto 185) Â· B  161 (bruto 168)
+  k562   A  179 (bruto 179) Â· B  176 (bruto 177)
+  genes comunes 18127 Â· A compartido entre celulas 3 Â· B compartido 2
 
-100 corridas en la carpeta · usables 100 · descartadas: ninguna
+100 corridas en la carpeta Â· usables 100 Â· descartadas: ninguna
   por condicion: {'cell_swapped': 40, 'normal': 60}
   genes reconocibles por corrida: mediana 481
 
 PRINCIPAL (la corrida como unidad):
-  delta, todas las usables         n=100 · delta>0 en 33/100 (signo p=0.000874) · Wilcoxon p=2.04e-05 · media -2.66 pt (IC95 -3.70 a -1.63) · mediana -1.96
+  delta, todas las usables         n=100 Â· delta>0 en 33/100 (signo p=0.000874) Â· Wilcoxon p=2.04e-05 Â· media -2.66 pt (IC95 -3.70 a -1.63) Â· mediana -1.96
 
 SECUNDARIO, sin poder de decision (solo para ver si una condicion lo mueve todo):
-  normal                           n= 60 · delta>0 en 5/60 (signo p=1.04e-11) · Wilcoxon p=1.04e-09 · media -5.44 pt (IC95 -6.60 a -4.29) · mediana -5.23
-  cell_swapped                  n= 40 · delta>0 en 28/40 (signo p=0.0166) · Wilcoxon p=0.0042 · media +1.52 pt (IC95 +0.60 a +2.44) · mediana +0.96
+  normal                           n= 60 Â· delta>0 en 5/60 (signo p=1.04e-11) Â· Wilcoxon p=1.04e-09 Â· media -5.44 pt (IC95 -6.60 a -4.29) Â· mediana -5.23
+  cell_swapped                  n= 40 Â· delta>0 en 28/40 (signo p=0.0166) Â· Wilcoxon p=0.0042 Â· media +1.52 pt (IC95 +0.60 a +2.44) Â· mediana +0.96
 
 VEREDICTO: DELTA NEGATIVO significativo: no lo preve ninguna de las dos hipotesis. Se publica como anomalia y no se interpreta sin una explicacion mecanica.
 

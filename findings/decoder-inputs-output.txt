@@ -1,4 +1,4 @@
-13 decodificadores · punto de referencia {'sube': 1, 'rango': 50, 'n_up': 500, 'n_dn': 500, 'ctrl': 1.0} · one-hot de tarea 8/8
+13 decodificadores Â· punto de referencia {'sube': 1, 'rango': 50, 'n_up': 500, 'n_dn': 500, 'ctrl': 1.0} Â· one-hot de tarea 8/8
 
 A) SENSIBILIDAD: recorrido del delta al mover UNA entrada (mediana de los 13)
   one-hot de tarea (8 tareas)      recorrido mediano 68.8928  (de 1.0868 a 469.5754)
@@ -18,7 +18,7 @@ A) SENSIBILIDAD: recorrido del delta al mover UNA entrada (mediana de los 13)
   por que cumplirse: la expresion no baja de cero y sube sin tope, asi que en los
   datos de entrenamiento subir y bajar NO son espejos, y el decodificador aprendio
   esa asimetria. El control estaba mal, no la medida. Asi que se mide y se cuenta:
-  3. |delta de subir| / |delta de bajar|, mismo puesto y misma celula: mediana 0.85 · de 0.32 a 4.20
+  3. |delta de subir| / |delta de bajar|, mismo puesto y misma celula: mediana 0.85 Â· de 0.32 a 4.20
      (y ademas el lado de bajar choca con el suelo en cuanto el delta pasa del basal,
      que con la expresion real -- mediana 0,10 en tahoe y 0,54 en k562 -- es pronto)
 
@@ -56,7 +56,7 @@ C) MISMA POSICION RELATIVA (10 % de la lista), misma celula: la lista crece
   tahoe           +0.1252  +0.1273  +0.1267  +0.1061  +0.0971   x1.31
   tisch           +0.3347  +0.3213  +0.3046  +0.2953  +0.2763   x1.21
   vcc             +0.0227  +0.0401  +0.1302  +0.1969  +0.2469   x10.86
-  mediana del factor: x1.59  ·  peor x10.86
+  mediana del factor: x1.59  Â·  peor x10.86
 
 D) REPARTO (Hoeffding) sobre posicion_relativa x longitud, basal 1,0
   decodificador   posicion  longitud  interaccion       sd
@@ -73,20 +73,20 @@ D) REPARTO (Hoeffding) sobre posicion_relativa x longitud, basal 1,0
   tahoe              73.9%     13.0%        13.1%   0.2205
   tisch              53.8%     33.3%        12.9%   0.2177
   vcc                67.5%     10.5%        22.0%   0.3583
-  MEDIANA: posicion 75.9 % · longitud 8.9 % · interaccion 12.9 %
+  MEDIANA: posicion 75.9 % Â· longitud 8.9 % Â· interaccion 12.9 %
 
   Para comparar: con la rejilla puesto x basal, el puesto daba el 85-91 % y la celula
   el 0,8-1,5 % (informes/cuanto-es-tu-celula.md).
 
 E) Y CON LAS LONGITUDES QUE SALEN DE VERDAD, no con la rejilla sintetica
-  k562: 102 corridas · genes nombrados p10 70 · mediana 228 · p90 2287  (de 42 a 3385)
-    gen en el puesto  10: delta -0.0867 (p10) · +0.1014 (mediana) · +0.6934 (p90)   CAMBIA DE SIGNO
-    gen en el puesto  50: delta -0.1003 (p10) · +0.0431 (mediana) · +0.4596 (p90)   CAMBIA DE SIGNO
-    gen en el puesto 100: delta -0.3909 (p10) · -0.0075 (mediana) · +0.3775 (p90)   CAMBIA DE SIGNO
-  tahoe: 38 corridas · genes nombrados p10 495 · mediana 504 · p90 507  (de 398 a 511)
-    gen en el puesto  10: delta +0.2435 (p10) · +0.2447 (mediana) · +0.2449 (p90)   x1.01
-    gen en el puesto  50: delta +0.1307 (p10) · +0.1317 (mediana) · +0.1320 (p90)   x1.01
-    gen en el puesto 100: delta +0.0495 (p10) · +0.0515 (mediana) · +0.0523 (p90)   x1.06
+  k562: 102 corridas Â· genes nombrados p10 70 Â· mediana 228 Â· p90 2287  (de 42 a 3385)
+    gen en el puesto  10: delta -0.0867 (p10) Â· +0.1014 (mediana) Â· +0.6934 (p90)   CAMBIA DE SIGNO
+    gen en el puesto  50: delta -0.1003 (p10) Â· +0.0431 (mediana) Â· +0.4596 (p90)   CAMBIA DE SIGNO
+    gen en el puesto 100: delta -0.3909 (p10) Â· -0.0075 (mediana) Â· +0.3775 (p90)   CAMBIA DE SIGNO
+  tahoe: 38 corridas Â· genes nombrados p10 495 Â· mediana 504 Â· p90 507  (de 398 a 511)
+    gen en el puesto  10: delta +0.2435 (p10) Â· +0.2447 (mediana) Â· +0.2449 (p90)   x1.01
+    gen en el puesto  50: delta +0.1307 (p10) Â· +0.1317 (mediana) Â· +0.1320 (p90)   x1.01
+    gen en el puesto 100: delta +0.0495 (p10) Â· +0.0515 (mediana) Â· +0.0523 (p90)   x1.06
   Lectura: eso es lo que varia el numero de un gen entre dos corridas del MISMO
   experimento, solo porque una salio mas larga que la otra.
 

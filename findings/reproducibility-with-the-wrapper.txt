@@ -1,5 +1,5 @@
-100 corridas limpias · 7172 genes distintos · lista mediana 512 genes
-genes en >=50% de las corridas: 103 · >=20%: 641 · >=10%: 1518
+100 corridas limpias Â· 7172 genes distintos Â· lista mediana 512 genes
+genes en >=50% de las corridas: 103 Â· >=20%: 641 Â· >=10%: 1518
 los mas frecuentes: NCL 95%, PTMA 92%, NPM1 91%, HSP90AA1 89%, HSP90AB1 87%
 ATXN2 aparece en 0/100 corridas
 

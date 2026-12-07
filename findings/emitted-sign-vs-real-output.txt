@@ -1,5 +1,5 @@
-112 corridas · 96 usables
-7140 genes nombrados · 508 en >= 10 corridas
+112 corridas Â· 96 usables
+7140 genes nombrados Â· 508 en >= 10 corridas
 de esos, el modelo los sube en el 39.8% de media
 
 contra                              genes  coincide  esperado          p

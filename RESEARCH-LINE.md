@@ -52,6 +52,14 @@ unit — the run, the compound, the pair; never the gene — goes in the preregi
 null. And when sizing the replication, the reading criterion is written **beforehand**, with the
 seal of the data: that way there is no arguing about whether the goalposts moved.
 
+**Seventh, added on 7 Dec, after retraction #17:** **comparing two batches means matching the
+perturbations and the length of the answers.** Our prompt-format headline compared 112 runs of four
+compounds against 40 runs of ten other compounds, with lists differing by a factor of ten in length,
+and attributed the whole 17-point gap to the format; with both matched the gap is 2 points. Any
+cross-batch percentage is in part a statement about **which genes each batch named**, and the honest
+check is to put the shipped prior's own score over those same genes beside it
+([`format-or-compounds.md`](findings/format-or-compounds.md)).
+
 ## Done (6 Dec 2026)
 
 | measurement | result | where |

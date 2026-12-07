@@ -1,12 +1,12 @@
-96 corridas usables · genes distintos por corrida: mediana 164 · de 24 a 2591
+96 corridas usables Â· genes distintos por corrida: mediana 164 Â· de 24 a 2591
 
 CORRELACION longitud - diferencia:  rho = +0.616  (p = 5e-05, nulo IC95 +-0.201)
-  longitud contra fraccion de A: rho = +0.815 · contra fraccion de B: rho = +0.756
+  longitud contra fraccion de A: rho = +0.815 Â· contra fraccion de B: rho = +0.756
 
 POR TERCIOS DE LONGITUD (el criterio esta en el tercio de las CORTAS):
-  cortas   n= 32 · genes   24-  98 (mediana   52) · A>B en 13/28 (p=0.851) · media +0.15 pt · mediana +0.00
-  medias   n= 32 · genes  107- 232 (mediana  164) · A>B en 19/32 (p=0.377) · media +1.30 pt · mediana +0.55
-  largas   n= 32 · genes  233-2591 (mediana  362) · A>B en 30/32 (p=2.46e-07) · media +6.71 pt · mediana +6.12
+  cortas   n= 32 Â· genes   24-  98 (mediana   52) Â· A>B en 13/28 (p=0.851) Â· media +0.15 pt Â· mediana +0.00
+  medias   n= 32 Â· genes  107- 232 (mediana  164) Â· A>B en 19/32 (p=0.377) Â· media +1.30 pt Â· mediana +0.55
+  largas   n= 32 Â· genes  233-2591 (mediana  362) Â· A>B en 30/32 (p=2.46e-07) Â· media +6.71 pt Â· mediana +6.12
 
 RESOLUCION: cuantos genes de A y de B llega a nombrar cada tercio
   tercio    A nombrados  B nombrados  sin ninguno
@@ -17,17 +17,17 @@ RESOLUCION: cuantos genes de A y de B llega a nombrar cada tercio
 SIN LONGITUD (exploratorio): de los genes de A o B que nombra, proporcion de A
   (nulo 0,5: A tiene 179 genes y B 177). LA CORRIDA ES LA UNIDAD -- test de signo
   sobre la proporcion de cada corrida contra 0,5. Las que no nombran ninguno, fuera.
-  TODAS     92 corridas · proporcion mediana 0.667 · media 0.618 · >0,5 en 62/83 (signo p=7.51e-06)
-  cortas    28 corridas · proporcion mediana 0.500 · media 0.546 · >0,5 en 13/24 (signo p=0.839)
-  medias    32 corridas · proporcion mediana 0.667 · media 0.578 · >0,5 en 19/27 (signo p=0.0522)
-  largas    32 corridas · proporcion mediana 0.762 · media 0.722 · >0,5 en 30/32 (signo p=2.46e-07)
+  TODAS     92 corridas Â· proporcion mediana 0.667 Â· media 0.618 Â· >0,5 en 62/83 (signo p=7.51e-06)
+  cortas    28 corridas Â· proporcion mediana 0.500 Â· media 0.546 Â· >0,5 en 13/24 (signo p=0.839)
+  medias    32 corridas Â· proporcion mediana 0.667 Â· media 0.578 Â· >0,5 en 19/27 (signo p=0.0522)
+  largas    32 corridas Â· proporcion mediana 0.762 Â· media 0.722 Â· >0,5 en 30/32 (signo p=2.46e-07)
 
   Y el mismo numero agrupando genes, SOLO como descriptivo: agrupar genes es el error
   de la v1 (los genes de una corrida no son independientes), asi que su p no vale.
-  TODAS    A   815 · B   344 · proporcion 0.703  (sin p)
-  cortas   A    38 · B    29 · proporcion 0.567  (sin p)
-  medias   A   142 · B    67 · proporcion 0.679  (sin p)
-  largas   A   635 · B   248 · proporcion 0.719  (sin p)
+  TODAS    A   815 Â· B   344 Â· proporcion 0.703  (sin p)
+  cortas   A    38 Â· B    29 Â· proporcion 0.567  (sin p)
+  medias   A   142 Â· B    67 Â· proporcion 0.679  (sin p)
+  largas   A   635 Â· B   248 Â· proporcion 0.719  (sin p)
 
 VEREDICTO, en tres partes, porque el criterio que escribi no basta:
 
