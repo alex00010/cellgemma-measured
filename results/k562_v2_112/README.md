@@ -7,6 +7,13 @@ revision `6212145e`), split across **two GPU sessions**, because one session doe
 - **batch B** (`../k562_v2_partial/batch_b_66`): 66 runs, replicates 0–16. Prefix `b_`.
   Downloaded on 6 Dec, when the session ended.
 
+**Both folders are kept on purpose, and yes, that stores the 112 runs twice.** `k562_v2_partial`
+holds the two batches exactly as they came off the machine; this folder holds them merged and
+prefixed, which is what the analyses read. Keeping only the merged set would make the merge itself
+unauditable, which is the one step where a run could quietly be dropped or relabelled. The extra
+copy costs about a megabyte and buys the ability to check it: `merge_batches.py` rebuilds this
+folder from the other one.
+
 **The prefix is necessary**: the names collide (`run_17-AAG_0.json` is in both batches) and
 replicates 0–11 overlap. **They are not the same run**: 0 identical texts across batches
 (`merge_batches.py`), so they are independent samples that happen to share a name.
