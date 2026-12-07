@@ -143,7 +143,7 @@ If stage 2 cannot see the gene, the question is what it does look at. Measured i
 **`findings/how-much-is-your-cell.md`**: of the variation of the delta across the genes of one run,
 the **rank in the list contributes 91.3 % (tahoe) and 85.1 % (k562)** — a decomposition over a
 **counterfactual grid**; its preregistered criterion is met in tahoe (interaction 7.2 %) and **not in
-k562** (~14 %), where only the statement in delta units holds: there rank moves the number 17–22
+k562** (~14 %), where only the statement in delta units holds: there rank moves the number 17–23
 times more than the cell (7 Dec) — and your cell's baseline **1.5 %** and **0.8 %**. The decoder is,
 in practice, a table that turns rank into magnitude, with a small correction for the baseline and a
 floor at −baseline so that no expression comes out negative. Together with the cut in section 7:

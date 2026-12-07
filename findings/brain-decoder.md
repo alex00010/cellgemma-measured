@@ -120,7 +120,7 @@ Third time that I fixed a criterion without first checking whether it could answ
    number is 85–91 % the rank in the list and 1 % your cell (`findings/how-much-is-your-cell.md`; a
    split over a **counterfactual grid**, whose preregistered criterion is met in tahoe, interaction
    7.2 %, and **not in k562**, ~14 %, where only the delta-units statement holds — rank moves the
-   number 17–22 times more than the cell, 7 Dec), and that four independent groups measured that the
+   number 17–23 times more than the cell, 7 Dec), and that four independent groups measured that the
    model does not beat the mean change. (⚠ **Corrected on 7 Dec:** there was a third leg here, "two
    runs of the same compound share 4 % of the genes". It fell on 6 Dec — the prompt went without the
    wrapper; properly formed it is **47 %**, `findings/reproducibility-with-the-wrapper.md` — so it

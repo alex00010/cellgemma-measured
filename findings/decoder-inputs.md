@@ -8,7 +8,7 @@ It closes what was missing about the decoder. We already knew it **cannot see th
 (`findings/decoder-blind-to-the-gene.md`) and that the final number is **85–91 % the rank in the
 list and 1 % your cell** (`findings/how-much-is-your-cell.md`; a split over a **counterfactual
 grid**, whose preregistered criterion is met in tahoe, interaction 7.2 %, and **not in k562**, ~14 %,
-where only the delta-units statement holds — rank moves the number 17–22 times more than the cell,
+where only the delta-units statement holds — rank moves the number 17–23 times more than the cell,
 7 Dec). What had not been looked at is that among its inputs are `n_up` and `n_down`: **how many
 genes the model named in total**. And that is sampling, not biology — the same compound gives lists
 of 317 and 553 genes depending on the run — so how much of it enters the number had to be measured.

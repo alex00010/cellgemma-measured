@@ -1,140 +1,100 @@
-# For the direction of one gene, reading the file is as good as running the model
+# Switching the model on adds no direction over the file that ships with it
 
-> ## ⚠ CORRECTION, 6 DEC, SHORTLY AFTER WRITING IT
->
-> **The 8-point gap is largely an artefact of the prompt.** The 112 4-bit runs it was measured on
-> were generated **without the turn wrapper** the model card explicitly requires
-> (`<bos><|turn>user\n{prompt}<turn|>\n<|turn>model\n`): they sent the bare text.
->
-> Repeating the same test with the 40 k562 runs of the identity study, which **do** carry it
-> (`findings/sign-with-the-wrapper.txt`):
->
-> | runs | emitted vs real | prior vs real | where they disagree |
-> |---|---|---|---|
-> | 4-bit, **without** wrapper (threshold 10) | 71.0 % | **79.0 %** | prior wins 81–44, **p = 0.0012** |
-> | bf16, **with** wrapper (threshold 10) | **86.4 %** | 88.0 % | 31–22, **p = 0.27 (not significant)** |
-> | bf16, with wrapper (threshold 5) | **87.8 %** | 88.6 % | 47–39, p = 0.45 |
->
-> **With a properly formed prompt the model matches its prior**: the difference comes down to 0.8–1.6
-> points and stops being significant. What still stands is that **it does not improve on it**:
-> switching the model on adds no direction over what the file already has written down. What
-> **falls** is the headline below, "reading the file beats the model".
->
-> (Caveat: the two batches also differ in quantisation, 4-bit against bf16. The two causes are not
-> separated. What is certain is that the 4-bit batch was badly invoked.)
+**6 Dec 2026, corrected the same day and again on 7 Dec.** Scripts `prior_vs_real.py` and
+`sign_by_batch.py`; raw output in `findings/prior-vs-emitted-output.txt`,
+`findings/sign-with-the-wrapper.txt` and `findings/sign-no-alternation-filter.txt`. No GPU: it reads
+runs already generated, the `mean_delta_global` of the `k562` decoder inside the model, and a real
+K562 vector built from Norman 2019.
 
-> ### Second correction, 6 Dec: the degeneracy filter was wrong too
->
-> This finding was measured discarding runs with `alternation >= 0.95`. That criterion is wrong
-> (alternating +gene −gene **is** the model's normal output; degenerate means **repeating** genes),
-> and here it threw away 16 of the 112 runs. With the right criterion, now in the scripts
-> (`control_discordant_v2.usable`, measured in `degeneracy_filter.py` and
-> `findings/sign-no-alternation-filter.txt`):
->
-> | filter | runs | genes | emitted | prior |
-> |---|---|---|---|---|
-> | old (alternation) | 96 | 466 | 71.0 % | 79.0 % |
-> | right one (repeats genes) | 112 | 1,680 | 69.2 % | 76.0 % |
-> | none | 112 | 1,680 | 69.2 % | 76.0 % |
->
-> The gap is still there in this batch (−6.8 pt), so the filter was **not** the cause. But with the
-> genes properly measured **the escape route this finding declared closed opens up**: with the right
-> filter there are enough genes to measure high thresholds, and there the gap disappears (threshold
-> 30: emitted 83.8 % against prior 80.3 %, **+3.5 pt in the model's favour**; threshold 40: tied at
-> 86.2 %). The "could it be sampling noise?" table below, made with the old filter, does not hold:
-> the gap **does** close when more runs per gene are required.
->
-> Summary of both corrections: what survives from this finding is that **switching the model on adds
-> no direction over the file**. What does not survive is that it makes it worse.
+> **The retraction, in one line.** This finding first said that reading the file **beat** the model,
+> 79.0 % against 70.6 %. The 112 runs it was measured on were generated **without the turn wrapper**
+> the model card requires, and it used the wrong degeneracy filter besides. Properly invoked the two
+> are level and the difference is not significant. What survives is the title — the model does not
+> improve on its own file — and that is a weaker sentence than the one withdrawn. Retraction #14 in
+> [`what-fell-apart.md`](what-fell-apart.md).
 
-> **Independent control, 6 Dec:** the Norman vector this finding uses passes the target-gene
-> test in the activation direction (CRISPRa): 355 of 361 targets go up and their median percentile is
-> 0.999 against 0.544 for a random gene (p = 2.9e-93). See `findings/control-activation-target.md`.
+## The question
 
-**6 Dec 2026.** Script `prior_vs_real.py`, full output in
-`findings/prior-vs-emitted-output.txt`. No GPU needed: it uses the 112 runs already generated
-(`results/k562_v2_112`), the real K562 vector we built from Norman 2019
-(`results/mean_delta_global_norman_ours.json`, validated at rho = +0.935 against Google's `norman`
-decoder) and the `mean_delta_global` of the `k562` decoder that ships inside the model.
+For the direction of a single gene there is a rival that needs no GPU and no generation: the
+`mean_delta_global.json` of the matching decoder, 19,881 numbers shipped beside the weights. The
+question is which of the two agrees more often with reality: the sign the model writes in front of a
+gene, or the sign of that file.
 
-## Where the question comes from
+Reality here is a K562 mean-change vector built from Norman 2019
+(`results/mean_delta_global_norman_ours.json`), which reproduces Google's own `norman` decoder at
+rho = **+0.935** (`findings/validate-pipeline-norman.md`) and passes the target-gene control in the
+activation direction: CRISPRa raises its own target in **355 of 361** cases, median percentile 0.999
+against 0.544 for a random gene, p = 2.9e-93 (`findings/control-activation-target.md`).
 
-Half an hour earlier we measured that **the sign the model emits is right 70.6 % of the time**
-against real K562 data, against 55.5 % by chance (p = 1.5e-11;
-`findings/emitted-sign-vs-real.md`). That number is correct and is easy to report as a success. What
-was missing is the comparison that puts it in its place: **the model carries inside it, in a JSON
-file 2,699 parameters away, a vector with each gene's mean direction in K562**. If all we want is
-the direction, that file can be read without switching the model on. Which of the two is more
-accurate?
+## The result, with a properly formed prompt
 
-## The result
+The 40 bf16 k562 runs of the identity study, which carry the wrapper. A gene enters once it has been
+named in at least N runs:
 
-Over the **466 genes** named in at least 10 of the 112 runs and present in all three vectors:
-
-| | agreement with real K562 | its own null | advantage over the null |
-|---|---|---|---|
-| what the model **emits** | 71.0 % | 55.9 % | **+15.1 pt** |
-| its **prior** k562, without running the model | **79.0 %** | 58.5 % | **+20.5 pt** |
-
-(The two nulls differ because each vector's proportions of + and − are not the same; that is why the
-column to look at is the right-hand one, and why the decisive contrast is the head-to-head below,
-which depends on no null.)
-
-**Generating text with the model degrades the information it already had written down.** That is 8
-points of agreement, or 5.4 points of advantage over the null, lost on the way through stage 1.
-
-## Trying to break it: could it just be that `emitted` is estimated from few runs?
-
-It is the obvious escape route and it was written in the docstring before running it: the prior is
-exact and the emitted sign is estimated from a few runs per gene, so part of the gap could be
-sampling noise. **If that were it, the gap would have to close when more runs per gene are
-required.** It does not:
-
-| genes named in >= N runs | genes | emitted | prior | difference |
+| named in >= N runs | genes | emitted vs real | its prior vs real | where they disagree |
 |---|---|---|---|---|
-| 5 | 978 | 67.6 % | 79.7 % | **−12.1 pt** |
-| 10 | 466 | 71.0 % | 79.0 % | **−7.9 pt** |
-| 20 | 143 | 67.8 % | 79.7 % | **−11.9 pt** |
-| 30 | 28 | — | — | not measured (fewer than 30 genes) |
+| 5 | 990 | **87.8 %** (null 49.7) | 88.6 % (null 50.0) | prior 47, emitted 39 — **p = 0.45** |
+| 10 | 551 | **86.4 %** (null 50.1) | 88.0 % (null 51.3) | prior 31, emitted 22 — **p = 0.27** |
 
-The gap stays between 8 and 12 points and shows no tendency to close. At 30 runs or more only 28
-genes are left and the test has no resolution, so nothing is claimed there.
-*(Superseded by the second correction above: with the right degeneracy filter the gap does close.)*
+**0.8 to 1.6 points apart, and in neither case significant.** The contrast that depends on no null is
+the right-hand column — the genes where the emitted sign and the prior say different things, with
+reality as the arbiter — and there the two are indistinguishable.
 
-## The contrast that depends on no null
+**Negative control, over the same genes:** the same test against the brain vector scores 54.9 % and
+56.5 % instead of 86–88 % (p = 0.0014 and 0.0038, `findings/sign-with-the-wrapper.txt`). The
+agreement is with K562, not with any tissue, so the 86 % is not "almost everything goes up".
 
-Of the 466 genes, **in 125 what the model emits and its own prior say different things**. In those
-125, reality is the direct arbiter, with no marginals or nulls to correct for:
+## The badly invoked batch, kept because the question is a real one
 
-- **the prior wins: 81 of 125 (64.8 %)**
-- the emitted sign wins: 44 of 125 (35.2 %)
-- two-sided sign test **p = 0.0012**
+The 112 4-bit runs in `results/k562_v2_112/` sent the prompt bare, with no `<bos>` and no turn
+tokens (`findings/the-prompt-without-the-wrapper.md`). They are not deleted: they measure what the
+model does when it is invoked badly.
 
-When the model departs from its file, it is wrong twice for every time it is right.
+| degeneracy filter | runs | genes | emitted | prior | where they disagree |
+|---|---|---|---|---|---|
+| alternation < 0.95 (**wrong**) | 96 | 466 | 71.0 % | 79.0 % | prior 81, emitted 44 — p = 0.0012 |
+| >= 50 % distinct genes (**right**) | 112 | 1,680 | 69.2 % | 76.0 % | prior 323, emitted 208 — p = 6.8e-07 |
+
+Badly invoked, then, the model does sit **7 points below** its own file. Two reasons not to report
+that as a property of CellGemma: the format defect, and the fact that **the gap closes when more
+runs per gene are demanded**, which is the sampling escape route this finding once declared closed:
+
+| named in >= N runs | genes | emitted | prior | difference |
+|---|---|---|---|---|
+| 5 | 3,096 | 63.4 % | 74.9 % | −11.5 pt |
+| 10 | 1,680 | 69.2 % | 76.0 % | −6.8 pt |
+| 20 | 464 | 78.7 % | 79.3 % | −0.6 pt |
+| 30 | 198 | 83.8 % | 80.3 % | **+3.5 pt** |
+| 40 | 65 | 86.2 % | 86.2 % | 0.0 pt |
+
+The earlier version of this table was built with the alternation filter, which left too few genes to
+reach the high thresholds, and that is why it concluded the gap did not close. It does.
+
+(The two batches also differ in quantisation, 4-bit against bf16, and in the compound. The causes
+are not separated; what is certain is the format defect.)
 
 ## What can and cannot be said
 
-**Can be said:** for the task "does this gene go up or down, on average, when K562 is perturbed?",
-switching CellGemma on is no better than reading the `mean_delta_global` of the k562 decoder that
-ships in the model's repository. *(In this badly invoked batch it was 8 points worse; with a
-properly formed prompt the difference is 1.6 points and not significant — see the correction at the
-top.)*
+**Can be said:** for "does this gene go up or down, on average, when K562 is perturbed?", switching
+CellGemma on is **no better** than reading the `mean_delta_global` of the decoder that ships in the
+same repository. Four other groups measure the same thing by other routes
+(`findings/compared-with-the-others.md`), and ours is the narrowest of the four versions.
 
-**Cannot be said** that the model is useless. This measurement is about the **mean sign per gene**,
-which is precisely the quantity the prior estimates well by construction. What the prior cannot do
-and the model can is **choose which genes to name for a specific compound**: there the prior is a
-constant identical for every compound, and the repository's one positive
-(`findings/discordant-genes-result.md`) lives precisely in that choice. Both fit together: stage 1
-contributes in the selection and takes away in the direction.
+**Cannot be said** that the model is useless, nor that it is worse. This measures the **mean sign per
+gene**, which is exactly the quantity a per-gene mean estimates well by construction. What the file
+cannot do and the model can is **choose which genes to name for a specific compound**: there the
+prior is one constant for every compound, and that is where the repository's positive result lives
+(`findings/compound-identity.md`, Success 0.903).
 
-**And it fits what was measured earlier:** the emitted sign agrees with its prior 73.2 % of the time
-(p = 4.1e-17) and, in the genes where prior and reality disagree, the model follows the prior
-(`findings/emitted-sign-vs-real.md`). Today's adds the missing step: it does not only follow the
-prior, *in this batch* it follows it badly.
+**And it fits what was measured beside it:** in the same 4-bit batch, among the 98 genes where the
+prior and reality disagree, the model goes with the prior in 55.1 % and with reality in 44.9 %
+(expected 51.6 %, p = 0.111, `findings/emitted-sign-vs-real.md`) — no resolution to call it, but no
+sign of the model departing from the file either. Its accuracy looks like its prior's accuracy.
 
 ## Reproduce
 
-    .venv/Scripts/python.exe -I scripts/prior_vs_real.py
+    .venv/Scripts/python.exe -I scripts/sign_by_batch.py      # both batches, thresholds 5 and 10, with the brain control
+    .venv/Scripts/python.exe -I scripts/prior_vs_real.py      # the 112 badly invoked runs, threshold curve
 
-Needs `results/k562_v2_112/`, `results/mean_delta_global_norman_ours.json` (generated by
-`validate_pipeline_norman.py`) and `model/decoders/k562/mean_delta_global.json`.
+Needs `results/identity/`, `results/k562_v2_112/`, `results/mean_delta_global_norman_ours.json`
+(written by `validate_pipeline_norman.py`) and `model/decoders/k562/mean_delta_global.json`.

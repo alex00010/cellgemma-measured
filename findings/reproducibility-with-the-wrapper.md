@@ -22,6 +22,15 @@ replicates in tahoe + 4 `cell_swapped` in k562, bf16):
 **Thirteen times more.** Almost half of the upregulated gene list repeats across replicates of the
 same compound, at the same temperature 0.7 as always.
 
+**What that 0.467 pools.** It is the median over the **210** same-compound pairs of the 100 runs,
+and those runs span two conditions: **150 pairs** from the 60 `normal` runs (tahoe decoder, the
+compound's own cell) and **60 pairs** from the 40 `cell_swapped` ones (k562 decoder). Restricted to
+the `normal` runs the figure is **higher**: median **0.639** within compound against **0.166**
+between, separation **+0.472**, same permutation floor p = 5.0e-04 — the between-compound baseline
+rises too once the comparison stays inside one condition. The pooled 0.467 is therefore the
+conservative version; what drags it down is the `cell_swapped` half, and that is the section below.
+Same command, pattern `r_*_normal_*.json`.
+
 ## Control: permutation null
 
 Shuffling the compound label **within each condition** (the condition changes the cell and the
@@ -48,7 +57,7 @@ observed value sits far above its 95 % CI.
 ## Exploratory observation, not preregistered
 
 The `cell_swapped` runs reproduce **much worse** than the `normal` ones: internal Jaccard
-0.10–0.51 (median ~0.20) against 0.25–0.93 (median ~0.65). But the two conditions do not differ only
+0.10–0.51 (median ~0.20) against 0.25–0.93 per compound, 0.639 over all 150 `normal` pairs. But the two conditions do not differ only
 in the cell: `normal` uses the **tahoe** decoder and `cell_swapped` the **k562** one, and there
 are 6 replicates against 4. Nothing is read into it here. The cell question is answered by the
 preregistered per-condition analysis (`identity_by_condition.py`).
@@ -62,4 +71,5 @@ same token count and the same alternation, and that smelled of duplication: they
 ## Reproduce
 
     .venv/Scripts/python.exe -I scripts/run_reproducibility.py "results/identity/r_*.json"
+    .venv/Scripts/python.exe -I scripts/run_reproducibility.py "results/identity/r_*_normal_*.json"
     .venv/Scripts/python.exe -I scripts/run_reproducibility.py   # the two 4-bit batches

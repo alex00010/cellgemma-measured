@@ -56,7 +56,9 @@ In delta units, which is easier to see than a percentage:
 | moving from the p10 baseline to the p90 moves | **0.023** | **0.036** |
 | median \|delta\| | 0.030 | 0.037 |
 
-That is: **the rank in the list moves the number 17–22 times more than the cell**, and the whole
+That is: **the rank in the list moves the number 17–23 times more than the cell** — 17.6x in tahoe
+and 22.7x in k562 on the stored run (`recorrido_puesto` / `recorrido_basal_p10_p90` in
+`results/variance_split.json`: 0.4034 against 0.0229, and 0.7915 against 0.0349) — and the whole
 range of the baseline is the size of an ordinary delta.
 
 The only part where the cell shows is in tahoe's **downregulated genes** (11.7 %), and it is clear
@@ -137,7 +139,7 @@ does not change the conclusion**: on the observed pairs too, with the baseline p
 dominates by a factor of 2.3 to 18 in partial Spearman, in all four blocks and both decoders. The
 attack stays a label, not a refutation: it has to be said that the 85–91 % is a **counterfactual**
 split, and front pages should lead with the comparison that depends on no split — **rank moves the
-delta 17–22 times more than the cell, in delta units**.
+delta 17–23 times more than the cell, in delta units**.
 
 And step 2's preregistered criterion has to be cited with its failed half: **met in tahoe
 (interaction 7.2 %) and NOT in k562**, where it comes out 14.1 % in the finding's run and 14.4 % on

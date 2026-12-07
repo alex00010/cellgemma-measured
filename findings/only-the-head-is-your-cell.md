@@ -9,7 +9,7 @@ numbers in `results/prompt_order.json`.
 After steps 1 and 2 of `RESEARCH-LINE.md` we know the number attached to each gene is worth little:
 rank in the list sets 85–91 % of it and your cell 1 % (a decomposition over a **counterfactual
 grid**; its preregistered criterion is met in tahoe, interaction 7.2 %, and **not in k562**, ~14 %:
-there only the statement in delta units holds, where rank moves the number 17–22 times more than the
+there only the statement in delta units holds, where rank moves the number 17–23 times more than the
 cell — 7 Dec) (`findings/how-much-is-your-cell.md`). So **all the information is in the ordered list
 stage 1 writes**, and an uncomfortable hypothesis remains that nobody had measured:
 

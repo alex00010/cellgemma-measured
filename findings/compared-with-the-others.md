@@ -47,7 +47,7 @@ and stays that way in `README.md`.
 Searched against the six repos, the model card and the paper. If any of this appears elsewhere, it
 moves to the table above.
 
-1. **Where the decoder's number comes from: the rank in the list moves it 17–22 times more than the
+1. **Where the decoder's number comes from: the rank in the list moves it 17–23 times more than the
    cell.** On the counterfactual grid, **85–91 %** of the variance is the rank and **1 %** the cell
    (that split into two percentages meets its preregistered criterion in tahoe, interaction 7.2 %,
    and **not** in k562, ≈14 %; the comparison in delta units does not depend on that). That the

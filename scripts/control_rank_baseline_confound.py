@@ -90,7 +90,7 @@ def main():
                   if v.get("subidos", {}).get("manda") == "basal"]
     print("READING: rank and baseline are confounded in the real runs, so the "
           "split\n  85-91 / 1 % has to be read as what it is: a COUNTERFACTUAL GRID. "
-          "The comparison\n  that does not depend on that (the rank moves the delta 17-22 times more than "
+          "The comparison\n  that does not depend on that (the rank moves the delta 17-23 times more than "
           "the cell, in\n  delta units) is the one that should go first on the front pages.")
     print(f"  Decoders where basal rules in the observed pairs: "
           f"{len(gana_basal)} of {len(res)} ({', '.join(gana_basal) or 'none'})")

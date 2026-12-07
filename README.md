@@ -7,7 +7,7 @@ findings, and the data each number is verified against.
 ## In five lines
 
 1. **The number it outputs is not your cell.** Moving a gene from the top of the emitted list to
-   the bottom changes the delta **17–22× more** than moving its baseline from the 10th to the 90th
+   the bottom changes the delta **17–23× more** than moving its baseline from the 10th to the 90th
    percentile. On a counterfactual rank × baseline grid, rank takes **85–91 %** of the variance and
    the cell **1 %** — a split that meets its preregistered criterion in tahoe and **fails in k562**,
    where only the delta-unit statement holds. How long the response happened to be weighs **nine
@@ -37,7 +37,7 @@ and GPU hours, already answered, with the script to redo each one with your gene
 | what you want to do | what the measurement says | how to check it |
 |---|---|---|
 | Can the model see **my** gene in **my** cell? | Only if the gene falls inside the window of the 1,000 most expressed. If it does not, the model answers from memory | `preflight.py` — exits with code 1 if none make it, so you can use it as a **gate** before spending anything |
-| Can I trust the number it gives? | No. Rank in the list moves it 17–22× more than your cell does. Compare **fractions**, never ranks, and use only the head of the list | `variance_split.py`, `decoder_inputs.py`, `control_rank_baseline_confound.py` |
+| Can I trust the number it gives? | No. Rank in the list moves it 17–23× more than your cell does. Compare **fractions**, never ranks, and use only the head of the list | `variance_split.py`, `decoder_inputs.py`, `control_rank_baseline_confound.py` |
 | Does something simpler beat it? | It **matches** it: the model's own file, with no GPU, is right 88.0 % against the model's 86.4 % (p = 0.27) | `prior_vs_real.py`, `sign_by_batch.py` |
 | Can I screen compounds? | **By compound, yes** (two runs share 47 % of the genes); **by chemical structure, no** (ρ = +0.008); **for a single gene, no** (ATXN2 sits at rank 1,402 and is never emitted) | `run_reproducibility.py`, `chemistry_without_literature.py`, `atxn2_screen.py` |
 
@@ -83,8 +83,10 @@ full, with the trip that paid for each, in [`RESEARCH-LINE.md`](RESEARCH-LINE.md
 
 ## What has been measured
 
-One row per claim, each with the script that checks it in minutes without a GPU, and the finding
-with the full numbers, controls and limits.
+**Thirty-two claims**, one row each, with the script that checks it in minutes without a GPU and the
+finding carrying the full numbers, controls and limits. The same 32 are the 32 findings in
+`findings/` and the 32 commands checked below. The short version of what holds and what does not is
+in [`CONCLUSIONS.md`](CONCLUSIONS.md).
 
 ### How the apparatus is built
 
@@ -93,7 +95,7 @@ with the full numbers, controls and limits.
 | The decoder **cannot see which gene it is dealing with**: 12 inputs, 2,699 parameters | `probe_decoder.py` · [finding](findings/decoder-blind-to-the-gene.md) |
 | The "sign bug" going round **is an artefact** of deltas of size one-millionth; with \|delta\| > 0.1 the sign is right 70.5 %, and the proposed three-line clamp is not warranted | `verify_real_sign.py`, `control_sign.py` · [finding](findings/sign-decoder-artefact.md) |
 | How far down the list you can believe it: 167 genes in tahoe, 62 in k562. **The cut belongs to the decoder**, there is no single rule | `reliable_cut.py` |
-| Rank moves the number **17–22× more** than the cell; on the grid, 85–91 % rank against 1 % cell, criterion met in tahoe and failed in k562 | `variance_split.py`, `control_rank_baseline_confound.py` · [finding](findings/how-much-is-your-cell.md) |
+| Rank moves the number **17–23× more** than the cell; on the grid, 85–91 % rank against 1 % cell, criterion met in tahoe and failed in k562 | `variance_split.py`, `control_rank_baseline_confound.py` · [finding](findings/how-much-is-your-cell.md) |
 | **8.9 % is how long the response happened to be** — nine times the cell; the same gene at the same rank flips sign in 9 of 13 decoders when the list grows | `decoder_inputs.py` · [finding](findings/decoder-inputs.md) |
 
 ### What the model knows
@@ -111,10 +113,10 @@ with the full numbers, controls and limits.
 | **And it survives six attacks**: not length, not one compound, not the cut, not the aggregate, not drift — **and not direction**: without the sign it gives 0.908. It identifies by WHICH genes it names | `identity_robustness.py`, `control_identity_adjacency.py` · [finding](findings/identity-robustness.md) |
 | **⚠ The 112 runs in `k562_v2_112` were generated with a MALFORMED prompt.** Invoked properly the sign is right **86.4 %** instead of 71.0 %; everything measured on that batch alone carries this warning | `sign_by_batch.py` · [finding](findings/the-prompt-without-the-wrapper.md) |
 | And that 86 % holds with the control over the **same** genes: 86.2 % against real and 57.4 % against brain (29 points of specificity, 95 % CI 84–91 %) | `sign_robustness.py` · [finding](findings/sign-robustness.md) |
-| **Its accuracy is its prior's accuracy**: where emitted sign and prior disagree it follows the prior (55.1 % against 44.9 %, p = 0.111) | `emitted_sign_vs_real.py` · [finding](findings/emitted-sign-vs-real.md) |
+| Its accuracy looks like its prior's accuracy: where emitted sign and prior disagree it goes with the prior 55.1 % against 44.9 % — **p = 0.111, so no resolution**, only the absence of any sign that it departs from the file | `emitted_sign_vs_real.py` · [finding](findings/emitted-sign-vs-real.md) |
 | **Switching the model on does not improve the direction already written down**: 86.4 % against the prior's 88.0 %, 31 to 22 where they differ (p = 0.27) | `prior_vs_real.py` · [finding](findings/prior-vs-emitted.md) |
 | **It does not read chemical structure: measured three times, headline withdrawn.** The +0.382 from 6 Dec had 54 % power and the preregistered replication (24 compounds, sealed list) gives ρ = +0.093, inside its null | `chemistry_without_literature.py` · [finding](findings/chemistry-without-literature.md), [the positive that did not hold](findings/chemistry-pairs.md) |
-| **Two runs of the same compound share 47 % of their upregulated genes** (0.467 against 0.029, p = 5e-04). With the prompt wrong it was 0.035: it was the prompt | `run_reproducibility.py` · [finding](findings/reproducibility-with-the-wrapper.md) |
+| **Two runs of the same compound share 47 % of their upregulated genes** (0.467 against 0.029, p = 5e-04; that median **pools the two conditions** — within the 60 `normal` tahoe runs alone it is 0.639 against 0.166, same p, so the pooled figure is the conservative one). With the prompt wrong it was 0.035: it was the prompt | `run_reproducibility.py` · [finding](findings/reproducibility-with-the-wrapper.md) |
 | **The compound is recovered with the cell swapped too**: 0.983 with tahoe's baseline, 0.853 with k562's | `identity_by_condition.py` · [finding](findings/identity-by-condition.md) |
 | **Across cell types what is shared is HOW MUCH a gene moves, not WHICH WAY**: 97.8 % sign agreement within a line, 41.4 % A549 against K562, a coin flip against a neuron | [finding](findings/are-the-decoders-alike.md) |
 | **Our code reconstructs one of the decoders with ρ = +0.935**: `mean_delta_global` is a per-gene average, not a trained black box | `validate_pipeline_norman.py` · [finding](findings/validate-pipeline-norman.md) |

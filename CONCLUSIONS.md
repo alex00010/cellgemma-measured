@@ -1,0 +1,136 @@
+# Conclusions
+
+The short version of the 32 claims: what holds, what fell, what the measurements cannot reach, and
+what cannot be verified from outside. Every number here points at the file it comes from; the front
+page is [`README.md`](README.md) and the record of the falls is
+[`findings/what-fell-apart.md`](findings/what-fell-apart.md).
+
+## What holds
+
+**1. Stage 2 is a conversion table from rank to magnitude.** The `ExpressionDecoder` has 12 inputs
+and 2,699 parameters and cannot see which gene it is dealing with (`probe_decoder.py`,
+[`decoder-blind-to-the-gene.md`](findings/decoder-blind-to-the-gene.md)). Of what it can see, the
+rank dominates: moving a gene from the first position of the emitted list to the last moves its
+delta 0.403 in tahoe and 0.792 in k562, while moving its baseline from the 10th to the 90th
+percentile moves it 0.023 and 0.035 — a factor of 17.6 and 22.7
+(`results/variance_split.json`). On the counterfactual rank × baseline grid the split is
+91.3 % / 1.5 % / 7.2 % in tahoe and 84.8 % / 0.8 % / 14.4 % in k562, so the preregistered
+interaction limit of 10 % is met in tahoe and **not** in k562, where only the delta-units
+comparison stands ([`how-much-is-your-cell.md`](findings/how-much-is-your-cell.md)). How long the
+answer happened to be is worth 8.9 % of the number, nine times the cell, and flips the sign in 9 of
+the 13 decoders when the list grows ([`decoder-inputs.md`](findings/decoder-inputs.md)).
+
+**2. So the thing to read is the list, and its head.** The sign is reliable down to rank 167 in
+tahoe (65 % of the list) and 62 in k562 (24 %); the cut belongs to each decoder, not to the model
+(`reliable_cut.py`). Of the genes named, 31 % were in the prompt's window, falling from 73 % in the
+first 25 to 14 % past rank 400 ([`only-the-head-is-your-cell.md`](findings/only-the-head-is-your-cell.md)).
+Compare fractions of the list, never absolute ranks between answers of different length.
+
+**3. Your gene is visible only if it is in the window.** The prompt carries the 1,000 most expressed
+genes of the baseline cell; outside it the model answers from its prior. Of a 79-gene neurology
+panel, 9 fall inside (`preflight.py`, [`neurology-table.md`](findings/neurology-table.md)), and
+`preflight.py` exits with code 1 so it can be used as a gate.
+
+**4. The prompt format changes the output, not just the numbers.** 112 of our k562 runs were sent
+without the turn wrapper the model card requires at its line 325. With it, the answer is an
+interleaved `+GENE -GENE` list at 50 % of each sign; without it, 61 of 96 runs emit only "+". Sign
+agreement with real K562 goes from 69.2 % to 86.4 %, and the Jaccard between two runs of one
+compound from 0.035 to 0.467
+([`the-prompt-without-the-wrapper.md`](findings/the-prompt-without-the-wrapper.md)). Four of our own
+retractions have this single cause.
+
+**5. For the direction of one gene, the model matches its own file and does not beat it.** 86.4 %
+for the emitted sign against 88.0 % for the `mean_delta_global` that ships with the `k562` decoder;
+where the two disagree, 31 to 22, p = 0.27. The negative control over the same genes — the same test
+against a brain vector — scores 56.5 %
+([`prior-vs-emitted.md`](findings/prior-vs-emitted.md), `findings/sign-with-the-wrapper.txt`). And
+that prior is not a black box: it is a per-gene mean, reconstructed from the data at rho = +0.935
+([`validate-pipeline-norman.md`](findings/validate-pipeline-norman.md)).
+
+**6. What it does use is the drug you describe.** Over 100 bf16 runs, 10 compounds × 10 replicates
+and no external label, the written signature identifies its own compound: Success 0.903, MRR 0.804,
+p = 0.0001 over 10,000 label permutations ([`compound-identity.md`](findings/compound-identity.md)).
+It survives six attacks, including removing the sign (0.908), and holds with the baseline cell
+swapped (0.983 with tahoe's, 0.853 with k562's)
+([`identity-robustness.md`](findings/identity-robustness.md),
+[`identity-by-condition.md`](findings/identity-by-condition.md)). This is the repository's strongest
+positive result, and it is a lower bound: 10 compounds are not chemical space.
+
+**7. Part of "it does not beat the mean change" belongs to the data, not to the model.** Splitting
+the same cells in two halves, the median correlation between the two estimates of one perturbation's
+response is +0.002 across 184 CRISPRi perturbations in Tian's iPSC neurons (14 of 184 above the
+crossed null) and +0.819 across 236 CRISPRa perturbations in Norman's K562 (185 of 236). It is not
+depth — 13,609 against 13,855 counts per cell, 1.02× — and it is not the number of cells, since
+matched 100–250-cell bands give +0.003 and +0.813. Meanwhile the knockdown itself works: the target
+gene falls in 170 of 181 perturbations in the neurons
+([`reproducibility-ceiling.md`](findings/reproducibility-ceiling.md)).
+
+**8. The public yardstick does not resolve what it is used for.** On the 20 pairs of
+`ZhaojieC/cellgemma-bench`, answering always "up" scores 13/20 and CellGemma 11/20, which over the
+same pairs is not a difference: exact McNemar, in the case most favourable to the constant, bounds
+it at p = 0.50 (`mcnemar_bound_gold_standard.py`). 13 of the 20 pairs expect "up", and in the globin
+block 6 of 8, so the constant collects them by construction
+([`gold-standard-vs-a-constant.md`](findings/gold-standard-vs-a-constant.md)). Our own globin run
+scores 7/8 counting all 64 runs and 5/8 under the benchmark's own rule — which reproduces their
+published 5/8 exactly — and the whole margin above the constant is one perturbation, GATA1
+([`globin-gold-standard.md`](findings/globin-gold-standard.md)).
+
+**9. There is biology in the gene tokens.** All of them are new tokens occupying Gemma's `<unusedNN>`
+slots, and they were not initialised from their own name; an embedding predicts how much a gene moves
+across the screens at rho = 0.93, and under the prior the families survive residualisation, with an
+orthographic control (cholesterol 0.1135 against ZNF 0.0113). In bulk, 81 % of Reactome's 2,069
+pathways are legible, with "Neuronal System" third from last of 29 domains
+([`the-embeddings-were-new.md`](findings/the-embeddings-were-new.md),
+[`pathway-map.md`](findings/pathway-map.md)).
+
+## What fell
+
+Sixteen headlines of ours, each dated and with the control that knocked it over, in
+[`what-fell-apart.md`](findings/what-fell-apart.md). The four that cost most:
+
+- "Reading the file beats the model" (79.0 % against 70.6 %) — measured on the badly invoked runs.
+- "Two runs of the same compound share 4 %, so no screen fits" — the same cause.
+- "When choosing which genes to name it follows your cell" (+2.72 pt) — flips sign in another batch
+  (−1.72 pt, p = 0.039), and 54 % power; quarantined.
+- "CellGemma reads chemical structure" (rho = +0.382) — also 54 % power; the preregistered
+  replication over 144 runs and 24 sealed compounds gives rho = +0.093, inside its null (p = 0.382),
+  and +0.008 between non-analogues
+  ([`chemistry-without-literature.md`](findings/chemistry-without-literature.md)).
+
+And one that is not about the model but about us: saying a constant "wins" at 13/20 against 11/20
+with no test at all. When judging other people's work the bar is your own, or higher.
+
+## Limits
+
+- One consumer setup and free T4 sessions: 100 bf16 runs, 112 4-bit ones, 64 globin runs, 144
+  chemistry ones. 4-bit and bf16 numbers are not pooled anywhere, because quantisation moves exactly
+  what several of these measurements read — the identity of the head genes.
+- Two cell lines (tahoe/A549 and k562) and 10 compounds. Nothing here says what happens in a tissue.
+- No non-circular gold standard exists for this: Tahoe-100M, SciPlex 3, EmeraldBay and L1000 are all
+  inside the fine-tuning. What is measured here is internal consistency — whether it uses the drug,
+  whether it uses the cell, where the number comes from — not biological accuracy
+  ([`OPEN-QUESTIONS.md`](OPEN-QUESTIONS.md) C).
+- The `termino` and `tokens` flags saved by batch generation are wrong, and 18 scripts still read
+  them (issue #4). The analyses on the front page re-derive the stop from the text; anything run over
+  old runs with those scripts can give the wrong split.
+- Priority is not ours on several rows. Who measured what first, repo by repo, is in
+  [`compared-with-the-others.md`](findings/compared-with-the-others.md).
+
+## What could not be verified
+
+- **The dates of the preregistrations.** This repository's git history starts on 7 Dec 2026, so it
+  does not prove that `preregistrations/` was written before the data. What is verifiable is each
+  seal: the chemistry list carries the SHA-256 of its 24 CIDs and the script aborts if it does not
+  match, and the preregistered analyses validate themselves on synthetic data (`--smoke`). A
+  third-party timestamp is pending; until then the date is our word and the seal is not.
+- **The clash with Hauser on reproducibility**, 0.467 here against 0.124 in
+  `cellgemma-microglia-eval`. The two metrics differ, but not by a factor of four. Three candidate
+  causes — the wrapper, the temperature, what counts as a DEG — are not separated, and ours is the
+  figure holding up "screening by compound fits" (issue #1).
+- **Whether the coverage drop with depth is the model or the sampling.** It needs 4 or 5 runs at
+  temperature 0, with the criterion already written down (issue #2).
+- **Whether the format or the quantisation caused the 4-bit batch's behaviour.** Separating them
+  needs one k562 batch generated with the wrapper at 4-bit.
+- **Why one outside work sees the model win in domain** (`radutanasa/cellgemma-lusc-bench`, 0.5846
+  against 0.2793). Our ceiling row is a candidate explanation and nothing more: no ceiling has been
+  measured on their data, so by rule 1 it is not a claim.

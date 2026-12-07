@@ -85,7 +85,7 @@ seal of the data: that way there is no arguing about whether the goalposts moved
    list explains **91.3 %** in tahoe and **85.1 %** in k562; the baseline, **1.5 %** and **0.8 %**.
    The residual (the interaction) is 7.2 % in tahoe, so there it **is met**, and 14.1 % in k562,
    where it **is not**: there the decomposition cannot be reported as two clean percentages. In
-   delta units, rank moves the number 17–22 times more than the cell (and on the OBSERVED pairs,
+   delta units, rank moves the number 17–23 times more than the cell (and on the OBSERVED pairs,
    where rank and baseline are confounded at rho −0.35 to −0.44, rank still dominates: partial rho
    0.66–0.96 against 0.04–0.39, `control_rank_baseline_confound.py`, 7 Dec). Two controls: with the
    marginal of the whole cell the baseline stays at 1–3 %, and of the 8 one-hot tasks, the ones
