@@ -24,7 +24,7 @@ to be said next to each row.
 | our row | who got there first | what we add, if anything |
 |---|---|---|
 | The window of the 1,000 most expressed genes (`preflight.py`) | **Chai** (`cgread shown`) and **LiangClub** (conclusion 2) | The gate with **exit code 1**, so it can be used in a script, and the 79-gene panel already put through it |
-| The sign it emits is not trustworthy | **LiangClub** (conclusion 5) and `dsugurtuna/cellgemma-chemistry-bench` | The **mechanism**: the disagreement concentrates in genes with baseline ≈ 0, where the model card's formula collapses to ±1e-6. With \|delta\| > 0.1 the sign is right 73 % of the time. That is why **the "sign-clamp" going round does not apply** |
+| The sign it emits is not trustworthy | **LiangClub** (conclusion 5) and `dsugurtuna/cellgemma-chemistry-bench` | The **mechanism**: the disagreement concentrates in genes with baseline ≈ 0, where the model card's formula collapses to ±1e-6. With \|delta\| > 0.1 the sign is right 70.5 % of the time. That is why **the "sign-clamp" going round does not apply** |
 | It does not improve on the mean change | **LiangClub** (conclusion 6), **Hauser** (FM3), **DrCiroSmith** | Ours is only the **direction of one gene** (86.4 % against 88.0 %, p = 0.27) and is the weakest of the four versions |
 | A gene not named receives the mean change | **Chai**, and it is equation 1 of their paper | Nothing |
 | Replicates contradict each other | **Chai** (CD47 up in 6, down in 9) and **Hauser** (FM5, Jaccard 0.124) | Nothing, and **note the clash in the next section** |
