@@ -1,0 +1,7 @@
+100 corridas usables · descartadas: ninguna
+por compuesto: {'10692407': 10, '16012574': 10, '16745861': 10, '2231873': 10, '23723852': 10, '298474': 10, '4435623': 10, '46903135': 10, '904031': 10, '940768': 10}
+
+Success 0.903  (nulo 0.497, IC95 0.403-0.583)  p=0.0001
+MRR     0.804   p=0.0001
+
+VEREDICTO: senal chemistry utilizable: tiene sentido replantear un cribado con replicas

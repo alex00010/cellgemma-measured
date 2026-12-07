@@ -1,0 +1,363 @@
+{
+ "celula": "tahoe",
+ "ventana": 1000,
+ "genes": [
+  {
+   "gen": "APP",
+   "source": "150",
+   "mean": "122",
+   "estimado": 0.25,
+   "veredicto": "**yes**: the prompt carries its value from your cell"
+  },
+  {
+   "gen": "PSEN1",
+   "source": "588",
+   "mean": "623",
+   "estimado": 0.16,
+   "veredicto": "**yes**: the prompt carries its value from your cell"
+  },
+  {
+   "gen": "PSEN2",
+   "source": "—",
+   "mean": "fuera",
+   "estimado": 0.035,
+   "veredicto": "**no**: not expressed, there is nothing to ask"
+  },
+  {
+   "gen": "APOE",
+   "source": "—",
+   "mean": "fuera",
+   "estimado": 0.035,
+   "veredicto": "**no**: not expressed, there is nothing to ask"
+  },
+  {
+   "gen": "MAPT",
+   "source": "fuera",
+   "mean": "fuera",
+   "estimado": 0.035,
+   "veredicto": "**from memory**: it can name it, but without reading your cell"
+  },
+  {
+   "gen": "GRN",
+   "source": "fuera",
+   "mean": "fuera",
+   "estimado": 0.035,
+   "veredicto": "**from memory**: it can name it, but without reading your cell"
+  },
+  {
+   "gen": "C9orf72",
+   "source": "—",
+   "mean": "—",
+   "estimado": null,
+   "veredicto": "is not annotated in this cell"
+  },
+  {
+   "gen": "TREM2",
+   "source": "—",
+   "mean": "fuera",
+   "estimado": 0.035,
+   "veredicto": "**no**: not expressed, there is nothing to ask"
+  },
+  {
+   "gen": "TARDBP",
+   "source": "fuera",
+   "mean": "fuera",
+   "estimado": 0.035,
+   "veredicto": "**from memory**: it can name it, but without reading your cell"
+  },
+  {
+   "gen": "SOD1",
+   "source": "fuera",
+   "mean": "fuera",
+   "estimado": 0.035,
+   "veredicto": "**from memory**: it can name it, but without reading your cell"
+  },
+  {
+   "gen": "FUS",
+   "source": "fuera",
+   "mean": "fuera",
+   "estimado": 0.035,
+   "veredicto": "**from memory**: it can name it, but without reading your cell"
+  },
+  {
+   "gen": "SMN1",
+   "source": "—",
+   "mean": "fuera",
+   "estimado": 0.035,
+   "veredicto": "**no**: not expressed, there is nothing to ask"
+  },
+  {
+   "gen": "OPTN",
+   "source": "318",
+   "mean": "300",
+   "estimado": 0.18,
+   "veredicto": "**yes**: the prompt carries its value from your cell"
+  },
+  {
+   "gen": "ATXN1",
+   "source": "655",
+   "mean": "727",
+   "estimado": 0.16,
+   "veredicto": "**yes**: the prompt carries its value from your cell"
+  },
+  {
+   "gen": "ATXN2",
+   "source": "530",
+   "mean": "575",
+   "estimado": 0.16,
+   "veredicto": "**yes**: the prompt carries its value from your cell"
+  },
+  {
+   "gen": "ATXN3",
+   "source": "fuera",
+   "mean": "fuera",
+   "estimado": 0.035,
+   "veredicto": "**from memory**: it can name it, but without reading your cell"
+  },
+  {
+   "gen": "ATXN7",
+   "source": "fuera",
+   "mean": "fuera",
+   "estimado": 0.035,
+   "veredicto": "**from memory**: it can name it, but without reading your cell"
+  },
+  {
+   "gen": "CACNA1A",
+   "source": "—",
+   "mean": "fuera",
+   "estimado": 0.035,
+   "veredicto": "**no**: not expressed, there is nothing to ask"
+  },
+  {
+   "gen": "HTT",
+   "source": "fuera",
+   "mean": "fuera",
+   "estimado": 0.035,
+   "veredicto": "**from memory**: it can name it, but without reading your cell"
+  },
+  {
+   "gen": "FXN",
+   "source": "fuera",
+   "mean": "fuera",
+   "estimado": 0.035,
+   "veredicto": "**from memory**: it can name it, but without reading your cell"
+  },
+  {
+   "gen": "SNCA",
+   "source": "fuera",
+   "mean": "fuera",
+   "estimado": 0.035,
+   "veredicto": "**from memory**: it can name it, but without reading your cell"
+  },
+  {
+   "gen": "LRRK2",
+   "source": "—",
+   "mean": "fuera",
+   "estimado": 0.035,
+   "veredicto": "**no**: not expressed, there is nothing to ask"
+  },
+  {
+   "gen": "PRKN",
+   "source": "fuera",
+   "mean": "fuera",
+   "estimado": 0.035,
+   "veredicto": "**from memory**: it can name it, but without reading your cell"
+  },
+  {
+   "gen": "PINK1",
+   "source": "—",
+   "mean": "fuera",
+   "estimado": 0.035,
+   "veredicto": "**no**: not expressed, there is nothing to ask"
+  },
+  {
+   "gen": "PARK7",
+   "source": "fuera",
+   "mean": "fuera",
+   "estimado": 0.035,
+   "veredicto": "**from memory**: it can name it, but without reading your cell"
+  },
+  {
+   "gen": "GBA",
+   "source": "—",
+   "mean": "—",
+   "estimado": null,
+   "veredicto": "is not annotated in this cell"
+  },
+  {
+   "gen": "SCN1A",
+   "source": "—",
+   "mean": "fuera",
+   "estimado": 0.035,
+   "veredicto": "**no**: not expressed, there is nothing to ask"
+  },
+  {
+   "gen": "KCNQ2",
+   "source": "—",
+   "mean": "fuera",
+   "estimado": 0.035,
+   "veredicto": "**no**: not expressed, there is nothing to ask"
+  },
+  {
+   "gen": "DMD",
+   "source": "—",
+   "mean": "fuera",
+   "estimado": 0.035,
+   "veredicto": "**no**: not expressed, there is nothing to ask"
+  },
+  {
+   "gen": "PMP22",
+   "source": "fuera",
+   "mean": "fuera",
+   "estimado": 0.035,
+   "veredicto": "**from memory**: it can name it, but without reading your cell"
+  },
+  {
+   "gen": "MPZ",
+   "source": "—",
+   "mean": "fuera",
+   "estimado": 0.035,
+   "veredicto": "**no**: not expressed, there is nothing to ask"
+  },
+  {
+   "gen": "MFN2",
+   "source": "—",
+   "mean": "fuera",
+   "estimado": 0.035,
+   "veredicto": "**no**: not expressed, there is nothing to ask"
+  },
+  {
+   "gen": "MBP",
+   "source": "fuera",
+   "mean": "fuera",
+   "estimado": 0.035,
+   "veredicto": "**from memory**: it can name it, but without reading your cell"
+  },
+  {
+   "gen": "PLP1",
+   "source": "—",
+   "mean": "fuera",
+   "estimado": 0.035,
+   "veredicto": "**no**: not expressed, there is nothing to ask"
+  },
+  {
+   "gen": "ABCD1",
+   "source": "—",
+   "mean": "fuera",
+   "estimado": 0.035,
+   "veredicto": "**no**: not expressed, there is nothing to ask"
+  },
+  {
+   "gen": "AQP4",
+   "source": "—",
+   "mean": "fuera",
+   "estimado": 0.035,
+   "veredicto": "**no**: not expressed, there is nothing to ask"
+  },
+  {
+   "gen": "NF1",
+   "source": "106",
+   "mean": "130",
+   "estimado": 0.25,
+   "veredicto": "**yes**: the prompt carries its value from your cell"
+  },
+  {
+   "gen": "NF2",
+   "source": "fuera",
+   "mean": "fuera",
+   "estimado": 0.035,
+   "veredicto": "**from memory**: it can name it, but without reading your cell"
+  },
+  {
+   "gen": "TSC1",
+   "source": "fuera",
+   "mean": "fuera",
+   "estimado": 0.035,
+   "veredicto": "**from memory**: it can name it, but without reading your cell"
+  },
+  {
+   "gen": "TSC2",
+   "source": "—",
+   "mean": "fuera",
+   "estimado": 0.035,
+   "veredicto": "**no**: not expressed, there is nothing to ask"
+  },
+  {
+   "gen": "NOTCH3",
+   "source": "—",
+   "mean": "fuera",
+   "estimado": 0.035,
+   "veredicto": "**no**: not expressed, there is nothing to ask"
+  },
+  {
+   "gen": "PRNP",
+   "source": "fuera",
+   "mean": "fuera",
+   "estimado": 0.035,
+   "veredicto": "**from memory**: it can name it, but without reading your cell"
+  },
+  {
+   "gen": "TTR",
+   "source": "—",
+   "mean": "fuera",
+   "estimado": 0.035,
+   "veredicto": "**no**: not expressed, there is nothing to ask"
+  },
+  {
+   "gen": "HEXA",
+   "source": "fuera",
+   "mean": "fuera",
+   "estimado": 0.035,
+   "veredicto": "**from memory**: it can name it, but without reading your cell"
+  },
+  {
+   "gen": "NPC1",
+   "source": "219",
+   "mean": "236",
+   "estimado": 0.22,
+   "veredicto": "**yes**: the prompt carries its value from your cell"
+  },
+  {
+   "gen": "ATP7B",
+   "source": "fuera",
+   "mean": "fuera",
+   "estimado": 0.035,
+   "veredicto": "**from memory**: it can name it, but without reading your cell"
+  },
+  {
+   "gen": "POLG",
+   "source": "fuera",
+   "mean": "fuera",
+   "estimado": 0.035,
+   "veredicto": "**from memory**: it can name it, but without reading your cell"
+  },
+  {
+   "gen": "GFAP",
+   "source": "—",
+   "mean": "fuera",
+   "estimado": 0.035,
+   "veredicto": "**no**: not expressed, there is nothing to ask"
+  },
+  {
+   "gen": "OLIG2",
+   "source": "—",
+   "mean": "fuera",
+   "estimado": 0.035,
+   "veredicto": "**no**: not expressed, there is nothing to ask"
+  },
+  {
+   "gen": "SNAP25",
+   "source": "—",
+   "mean": "fuera",
+   "estimado": 0.035,
+   "veredicto": "**no**: not expressed, there is nothing to ask"
+  },
+  {
+   "gen": "NEFL",
+   "source": "fuera",
+   "mean": "fuera",
+   "estimado": 0.035,
+   "veredicto": "**from memory**: it can name it, but without reading your cell"
+  }
+ ]
+}

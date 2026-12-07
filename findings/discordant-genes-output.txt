@@ -1,0 +1,9 @@
+112 corridas · degeneradas 0 · usables 112 · genes A 179 / B 177
+  marca ANTIGUA (ultimo token): cerraron solas 42
+  marca REAL (texto re-tokenizado): tocaron el tope 17 (de ellas degeneradas 0)
+  fichas de las que cerraron de verdad: mediana 331 · max 2317
+  usables que tocaron el tope: 17
+
+LA CORRIDA COMO UNIDAD (corte 0,75):
+  todas las usables                  n=112 · A>B en 77/108 (signo p=1.12e-05) · Wilcoxon p=1.04e-09 · media +3.10 pt (IC95 +2.24 a +3.97) · mediana +1.12
+  usables que cerraron de verdad     n= 95 · A>B en 61/91 (signo p=0.00152) · Wilcoxon p=6.01e-07 · media +2.64 pt (IC95 +1.79 a +3.51) · mediana +1.11

@@ -1,0 +1,29 @@
+19326 genes · 15/16 marcadores neurales
+
+1) EXPRESION frente a |DELTA|, marcador por marcador (percentiles)
+   gen         |delta|  expresion
+   SNAP25         99.5       96.8
+   SYP            79.5       97.1
+   RBFOX3         92.7       91.7
+   MAPT           97.1       98.8
+   NEFL           99.8       99.9
+   MBP            46.6       79.6
+   PLP1           22.9       13.5
+   AQP4           21.1        0.0
+   OLIG2          48.0       16.9
+   SYN1           93.8       82.0
+   DLG4           87.0       85.2
+   GRIN1          43.0       38.3
+   GAD1           21.1       12.1
+   SLC17A7        41.9       63.3
+   TUBB3          84.4       69.9
+   mediana        79.5       79.6
+
+2) SPEARMAN |delta| vs expresion sobre los 19326 genes: +0.705
+
+3) PERCENTIL DE |delta| DENTRO DEL DECIL DE EXPRESION (confusor controlado, nulo 50)
+   SNAP25=96 SYP=42 RBFOX3=70 MAPT=84 NEFL=98 MBP=16 PLP1=66 AQP4=60 OLIG2=96 SYN1=81 DLG4=64 GRIN1=53 GAD1=62 SLC17A7=18 TUBB3=80
+   marcadores neurales: mediana 65.6
+   eritroides de k562 (control negativo aqui): mediana 45.9  (2 genes)
+
+-> resultados/deflacion_cerebro.json

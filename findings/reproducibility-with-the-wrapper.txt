@@ -1,0 +1,37 @@
+100 corridas limpias · 7172 genes distintos · lista mediana 512 genes
+genes en >=50% de las corridas: 103 · >=20%: 641 · >=10%: 1518
+los mas frecuentes: NCL 95%, PTMA 92%, NPM1 91%, HSP90AA1 89%, HSP90AB1 87%
+ATXN2 aparece en 0/100 corridas
+
+compuesto         n   Jaccard interno   genes subidos (mediana)
+10692407/cell_swapped   4   0.103             250
+10692407/normal    6   0.724             253
+16012574/cell_swapped   4   0.508             247
+16012574/normal    6   0.634             270
+16745861/cell_swapped   4   0.298             249
+16745861/normal    6   0.394             251
+2231873/cell_swapped   4   0.259             255
+2231873/normal     6   0.711             252
+23723852/cell_swapped   4   0.429             240
+23723852/normal    6   0.252             380
+298474/cell_swapped   4   0.165             292
+298474/normal      6   0.668             254
+4435623/cell_swapped   4   0.160             252
+4435623/normal     6   0.449             255
+46903135/cell_swapped   4   0.239             253
+46903135/normal    6   0.690             254
+904031/cell_swapped   4   0.130             295
+904031/normal      6   0.927             302
+940768/cell_swapped   4   0.136             352
+940768/normal      6   0.284             288
+
+MISMO compuesto : Jaccard mediano 0.467 (n=210)
+DISTINTO        : Jaccard mediano 0.029 (n=4740)
+separacion      : +0.438
+NULO (barajar el compuesto dentro de cada condicion, 2000 permutaciones):
+  separacion observada +0.438 - nulo mediano +0.110 - IC95 del nulo +0.085 a +0.143
+  p = 0.0004998
+
+
+Ojo: todo esto es con do_sample=True, temperature=0.7, que es lo que hemos usado
+siempre. Con decodificacion voraz la corrida seria determinista por construccion.

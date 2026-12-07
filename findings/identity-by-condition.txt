@@ -1,0 +1,11 @@
+100 corridas con firma | por condicion: {'cell_swapped': 40, 'normal': 60}
+permutaciones del nulo: 10000
+
+normal             n= 60  Success 0.983  (nulo 0.496, IC95 0.383-0.598)  p=9.999e-05  MRR 0.961
+cell_swapped    n= 40  Success 0.853  (nulo 0.497, IC95 0.358-0.631)  p=9.999e-05  MRR 0.677
+
+CRUZADA (consulta: 60 corridas de tahoe; galeria: 40 de k562)
+  Success 0.579  (nulo 0.501, IC95 0.362-0.641)  p=0.1392  MRR 0.394
+
+Lectura segun el preregistro (apartado 4): si la recuperacion NO cae al cambiar la
+celula, el modelo predice el compuesto sin mirarla, y eso toca a la pregunta del lote de 4 bits.

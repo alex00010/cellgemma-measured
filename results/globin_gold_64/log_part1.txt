@@ -1,0 +1,24 @@
+2026-12-06 02:52:30  arranca la sesion
+2026-12-06 03:04:04  modelo cargado · EOT=106
+2026-12-06 03:04:04  64 corridas por hacer de 64 (tope 8192 tok, temp 0.7)
+2026-12-06 03:04:09    FALLO en b_bcl11a_k562 r0: AcceleratorError CUDA error: device-side assert triggered
+Search for `cudaErrorAssert' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+
+2026-12-06 03:38:14  arranca la sesion
+2026-12-06 03:39:33  arranca la sesion
+2026-12-06 03:41:16  modelo cargado | EOT=106 | pad=0 | eos=1
+2026-12-06 03:41:16  64 corridas por hacer de 64 (tope 8192 tok, temp 0.7)
+2026-12-06 03:42:54    1/64 · b_bcl11a_k562 r0 · 571 fichas · TOPE · 97 s
+2026-12-06 04:03:50    2/64 · b2_zbtb7a_k562 r0 · 8192 fichas · TOPE · 1353 s
+2026-12-06 04:24:26    3/64 · b4_klf1_k562 r0 · 8192 fichas · TOPE · 2589 s
+2026-12-06 04:44:57    4/64 · b3_gata1_k562 r0 · 8192 fichas · TOPE · 3821 s
+2026-12-06 04:50:36    5/64 · b_bcl11a_k562 r1 · 2099 fichas · TOPE · 4159 s
+2026-12-06 04:56:09    6/64 · b2_zbtb7a_k562 r1 · 2167 fichas · TOPE · 4493 s
+2026-12-06 05:16:52    7/64 · b4_klf1_k562 r1 · 8192 fichas · TOPE · 5736 s
+2026-12-06 05:37:40    8/64 · b3_gata1_k562 r1 · 8192 fichas · TOPE · 6983 s
+2026-12-06 05:58:26    9/64 · b_bcl11a_k562 r2 · 8192 fichas · TOPE · 8229 s
+2026-12-06 06:18:56    10/64 · b2_zbtb7a_k562 r2 · 8192 fichas · TOPE · 9460 s
+2026-12-06 06:25:42    11/64 · b4_klf1_k562 r2 · 2641 fichas · TOPE · 9866 s
+2026-12-06 06:46:26    12/64 · b3_gata1_k562 r2 · 8192 fichas · TOPE · 11109 s

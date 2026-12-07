@@ -1,0 +1,37 @@
+2026-12-06 10:54:01  arranca la sesion
+2026-12-06 10:54:26  arranca la sesion
+2026-12-06 10:55:50  modelo cargado | EOT=106 | pad=0 | eos=1
+2026-12-06 10:55:50  salto 12 corridas ya hechas en la otra cuenta
+2026-12-06 10:55:50  52 corridas por hacer de 64 (tope 3072 tok, temp 0.7)
+2026-12-06 11:03:47    1/52 · b_bcl11a_k562 r3 · 3072 fichas · TOPE · 477 s
+2026-12-06 11:11:42    2/52 · b2_zbtb7a_k562 r3 · 3072 fichas · TOPE · 951 s
+2026-12-06 11:19:23    3/52 · b4_klf1_k562 r3 · 3072 fichas · TOPE · 1413 s
+2026-12-06 11:27:02    4/52 · b3_gata1_k562 r3 · 3072 fichas · TOPE · 1872 s
+2026-12-06 11:34:42    5/52 · b_bcl11a_k562 r4 · 3072 fichas · TOPE · 2332 s
+2026-12-06 11:42:21    6/52 · b2_zbtb7a_k562 r4 · 3072 fichas · TOPE · 2791 s
+2026-12-06 11:50:03    7/52 · b4_klf1_k562 r4 · 3072 fichas · TOPE · 3253 s
+2026-12-06 11:57:43    8/52 · b3_gata1_k562 r4 · 3072 fichas · TOPE · 3713 s
+2026-12-06 12:02:06    9/52 · b_bcl11a_k562 r5 · 1664 fichas · cerro sola · 3976 s
+2026-12-06 12:05:40    10/52 · b2_zbtb7a_k562 r5 · 1373 fichas · cerro sola · 4190 s
+2026-12-06 12:13:17    11/52 · b4_klf1_k562 r5 · 3072 fichas · TOPE · 4647 s
+2026-12-06 12:20:58    12/52 · b3_gata1_k562 r5 · 3072 fichas · TOPE · 5108 s
+2026-12-06 12:24:51    13/52 · b_bcl11a_k562 r6 · 1510 fichas · cerro sola · 5341 s
+2026-12-06 12:32:29    14/52 · b2_zbtb7a_k562 r6 · 3072 fichas · TOPE · 5799 s
+2026-12-06 12:40:10    15/52 · b4_klf1_k562 r6 · 3072 fichas · TOPE · 6260 s
+2026-12-06 12:47:48    16/52 · b3_gata1_k562 r6 · 3072 fichas · TOPE · 6718 s
+2026-12-06 12:53:04    17/52 · b_bcl11a_k562 r7 · 2064 fichas · cerro sola · 7034 s
+2026-12-06 12:56:23    18/52 · b2_zbtb7a_k562 r7 · 1284 fichas · cerro sola · 7233 s
+2026-12-06 13:03:47    19/52 · b4_klf1_k562 r7 · 2938 fichas · cerro sola · 7677 s
+2026-12-06 13:11:26    20/52 · b3_gata1_k562 r7 · 3072 fichas · TOPE · 8136 s
+2026-12-06 13:14:48    21/52 · b_bcl11a_k562 r8 · 1300 fichas · cerro sola · 8337 s
+2026-12-06 13:22:24    22/52 · b2_zbtb7a_k562 r8 · 3072 fichas · TOPE · 8794 s
+2026-12-06 13:30:05    23/52 · b4_klf1_k562 r8 · 3072 fichas · TOPE · 9255 s
+2026-12-06 13:37:44    24/52 · b3_gata1_k562 r8 · 3072 fichas · TOPE · 9714 s
+2026-12-06 13:39:26    25/52 · b_bcl11a_k562 r9 · 608 fichas · cerro sola · 9816 s
+2026-12-06 13:47:04    26/52 · b2_zbtb7a_k562 r9 · 3072 fichas · TOPE · 10274 s
+2026-12-06 13:54:43    27/52 · b4_klf1_k562 r9 · 3072 fichas · TOPE · 10733 s
+2026-12-06 14:02:23    28/52 · b3_gata1_k562 r9 · 3072 fichas · TOPE · 11193 s
+2026-12-06 14:06:19    29/52 · b_bcl11a_k562 r10 · 1526 fichas · cerro sola · 11429 s
+2026-12-06 14:11:17    30/52 · b2_zbtb7a_k562 r10 · 1970 fichas · cerro sola · 11727 s
+2026-12-06 14:18:56    31/52 · b4_klf1_k562 r10 · 3072 fichas · TOPE · 12186 s
+2026-12-06 14:26:35    32/52 · b3_gata1_k562 r10 · 3072 fichas · TOPE · 12644 s

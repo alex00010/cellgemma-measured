@@ -1,0 +1,4 @@
+PERM-LISTO
+nuevo barrido: results/20261204-232136_sweep_k562.json
+K562-LISTO
+COMPUESTOS-LISTO

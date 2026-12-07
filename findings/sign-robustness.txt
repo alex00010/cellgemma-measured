@@ -1,0 +1,31 @@
+40 bf16 runs with the k562 baseline (the ones that can be scored against Norman), threshold 10
+genes: 'com' of the old script 551 | 'cc' of brain 510 | **intersection of the four 500**
+
+Correctness CONTROL: EMITTED vs real on the old set = 86.4% (sign_by_batch.py gives 86.4) -> SAME
+
+==========================================================================================
+ATTACK 1 - THE FOUR NUMBERS OVER THE SAME GENES
+==========================================================================================
+500 genes present in emitted, real K562, prior and brain
+
+                                   correct    null          p
+EMITTED vs real K562                 86.2%   51.5%    9.4e-61
+PRIOR vs K562 real (control +)       88.2%   53.0%    3.4e-64
+EMITTED vs brain (control -)         57.4%   50.5%     0.0011
+
+separation real - brain, same genes: +28.8 points
+
+==========================================================================================
+ATTACK 2 - DOES THE ACCURACY LIVE ONLY IN THE GENES THAT MOVE A LOT?
+==========================================================================================
+quarter by |real delta|       genes  EMITTED    brain  p EMITTED
+1 (move least)                  125    73.6%    59.2%    0.00035
+2                               125    82.4%    56.8%    2.7e-14
+3                               125    90.4%    53.6%    4.2e-13
+4 (move most)                   125    98.4%    60.0%    1.6e-08
+
+==========================================================================================
+ATTACK 3 - THE UNIT: resample RUNS, not genes
+==========================================================================================
+EMITTED vs real, 500 resamples of the 40 runs: median 86.1%  CI95 84.0-91.2%
+(the point over the 500 genes in common is 86.2%)

@@ -1,0 +1,1 @@
+{"50": {"tokens": 50, "cortado": true, "linea": "stop_reason=no_stop_token: 50 tokens generated with no EOS/EOT, so the ranked list is cut off rather than finished.", "segundos": 17.9, "tok_s": 2.79}, "8192": {"tokens": 1843, "cortado": false, "linea": null, "segundos": 271.8, "tok_s": 6.78}, "tokens_de_prompt": 4138}

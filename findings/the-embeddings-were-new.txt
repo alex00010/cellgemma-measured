@@ -1,0 +1,16 @@
+vocab 282240 · 20279 tokens anadidos (del 0 al 282239)
+18238 genes son un token propio · 18238 (100.0 %) figuran en added_tokens, es decir NO son tokens del modelo base
+   ids de gen: del 1425 al 281864
+
+216 de los 220 genes de la muestra se parten en >= 2 piezas base
+leyendo 878 filas de embed_tokens (282.240 x 2.560, bf16 en disco)...
+
+CONTROL POSITIVO · coseno medio dentro de la familia ribosomal: 0.1186   (fondo al azar -0.0000)
+   probe_embeddings.py dio 0,105-0,111. Si esto coincide, la tuberia mide bien.
+
+LA MEDIDA · 216 genes
+   coseno con las piezas de SU nombre     +0.0044  (mediana -0.0033)
+   coseno con las piezas de OTRO nombre   +0.0052  (mediana -0.0033)   <- nulo
+   diferencia -0.0008 · su nombre gana en 108 de 216 · p = 1
+
+Para comparar: dentro de la familia ribosomal el coseno es +0.1186.

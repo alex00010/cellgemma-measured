@@ -1,0 +1,4 @@
+Sobre los MISMOS 466 genes (nombrados en >=10 corridas, los tres vectores):
+lo que EMITE el modelo  vs  K562 real            71.0%  esperado  55.9%  p=1.2e-11
+su PRIOR k562 (sin modelo)  vs  K562 real        79.0%  esperado  58.5%  p=5.8e-21
+lo que EMITE  vs  su propio prior                73.2%  esperado  54.3%  p=4.1e-17

@@ -1,0 +1,34 @@
+181 perturbaciones con su gen diana anotado (3 without: ATP5C1, ATP5H, TMEM55A)
+
+=== DOES THE TARGET GENE GO DOWN? ===
+  delta de la diana < 0 en 170/181  (signo p=8.75e-38)
+  delta mediano de la diana  -0.0843   percentil mediano 0.8
+  CONTROL: gen al azar       +0.0000   percentil mediano 56.3   (<0 en 49/181)
+
+  solo las dianas EXPRESADAS en el control (basal > 0): 180
+    baja en 170/180 (signo p=1.06e-38) � delta mediano -0.0855 � percentil mediano 0.8
+
+  dianas NO expresadas en el control: 1 (no se puede bajar lo que no esta)
+
+=== The 12 that go down the most, and the 6 that go up the most (among the expressed) ===
+  ATP1A3       delta -0.703  basal 1.161  pct   0.0  n=205
+  KIFAP3       delta -0.671  basal 1.161  pct   0.0  n=152
+  MAPT         delta -0.669  basal 1.731  pct   0.0  n=248
+  SOD1         delta -0.583  basal 1.400  pct   0.0  n=149
+  CASP3        delta -0.560  basal 0.916  pct   0.0  n=244
+  ZNF292       delta -0.555  basal 1.028  pct   0.0  n=127
+  GSTA4        delta -0.511  basal 0.951  pct   0.0  n=114
+  NDUFS8       delta -0.507  basal 1.048  pct   0.0  n=152
+  AKAP9        delta -0.484  basal 1.781  pct   0.0  n=165
+  TUBB4A       delta -0.465  basal 0.720  pct   0.0  n=142
+  CYCS         delta -0.461  basal 1.529  pct   0.0  n=99
+  EEF2         delta -0.456  basal 1.924  pct   0.0  n=194
+  ...
+  FBXO7        delta +0.008  basal 0.235  pct  76.2  n=193
+  ATXN7        delta +0.011  basal 0.007  pct  78.9  n=153
+  PAXIP1       delta +0.014  basal 0.115  pct  83.1  n=305
+  IGF1R        delta +0.021  basal 0.368  pct  87.6  n=178
+  CIC          delta +0.022  basal 0.253  pct  89.0  n=197
+  TARDBP       delta +0.113  basal 0.385  pct  98.1  n=45
+
+-> results/control_knockdown_target.json

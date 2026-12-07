@@ -1,0 +1,6 @@
+OLD filter (alternation<0.95)      runs  96  genes  466  EMITS  71.0% (null 55.9, p=1.2e-11)  PRIOR  79.0% (null 58.5)  disagree 125: emitted 44 / prior 81
+GOOD filter (>=50 % distinct)      runs 112  genes 1680  EMITS  69.2% (null 51.3, p=7.5e-50)  PRIOR  76.0% (null 48.8)  disagree 531: emitted 208 / prior 323
+no filter                          runs 112  genes 1680  EMITS  69.2% (null 51.3, p=7.5e-50)  PRIOR  76.0% (null 48.8)  disagree 531: emitted 208 / prior 323
+
+Reference WITH the wrapper (bf16, 40 runs, threshold 10): EMITTED 86.4 % and PRIOR 88.0 %,
+and where they disagree (53 genes) the emitted wins 22 and the prior 31: there is no difference anymore.

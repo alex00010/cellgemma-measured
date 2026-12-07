@@ -1,0 +1,93 @@
+13 decodificadores · punto de referencia {'sube': 1, 'rango': 50, 'n_up': 500, 'n_dn': 500, 'ctrl': 1.0} · one-hot de tarea 8/8
+
+A) SENSIBILIDAD: recorrido del delta al mover UNA entrada (mediana de los 13)
+  one-hot de tarea (8 tareas)      recorrido mediano 68.8928  (de 1.0868 a 469.5754)
+  rango (el puesto en la lista)    recorrido mediano  0.7146  (de 0.3295 a 3.6589)
+  sube (el signo de la etapa 1)    recorrido mediano  0.7009  (de 0.2883 a 2.9905)
+  n_subidos (longitud, mitad +)    recorrido mediano  0.5782  (de 0.0753 a 2.6619)
+  n_bajados (longitud, mitad -)    recorrido mediano  0.1230  (de 0.0102 a 0.6891)
+  basal del gen (tu celula)        recorrido mediano  0.0983  (de 0.0219 a 0.8122)
+
+  CONTROLES de que la sonda esta bien enchufada (dos propiedades obligadas):
+  1. el suelo (delta >= -basal): OK, 0 violaciones en 390 puntos
+  2. la magnitud decae con el puesto (primeros 200 de 500): 13/13
+
+  Y UN CONTROL QUE ME INVENTE MAL, que conviene dejar escrito. Pedi que +GEN con
+  (n_up,n_dn) fuera el espejo de -GEN con (n_dn,n_up). FALLA: lejos del suelo, el
+  desajuste mediano es 0,22 y el p90 es 0,84 en 233 casos. Pero la simetria no tenia
+  por que cumplirse: la expresion no baja de cero y sube sin tope, asi que en los
+  datos de entrenamiento subir y bajar NO son espejos, y el decodificador aprendio
+  esa asimetria. El control estaba mal, no la medida. Asi que se mide y se cuenta:
+  3. |delta de subir| / |delta de bajar|, mismo puesto y misma celula: mediana 0.85 · de 0.32 a 4.20
+     (y ademas el lado de bajar choca con el suelo en cuanto el delta pasa del basal,
+     que con la expresion real -- mediana 0,10 en tahoe y 0,54 en k562 -- es pronto)
+
+B) MISMO GEN, MISMO PUESTO (50), MISMO BASAL (1,0): la lista crece
+  decodificador       100      200      500     1000     2000   veces
+  dong            -0.4488  +0.1422  +0.3852  +0.5267  +0.6452   CAMBIA DE SIGNO
+  emeraldbay      -0.1512  -0.0153  +0.0566  +0.0704  +0.1202   CAMBIA DE SIGNO
+  hepg2           -0.2366  -0.0064  +0.1533  +0.2983  +0.4826   CAMBIA DE SIGNO
+  jurkat          +0.0285  +0.0499  +0.1953  +0.3101  +0.3880   x13.59
+  k562            -0.1055  -0.0135  +0.0616  +0.3053  +0.4566   CAMBIA DE SIGNO
+  l1000           +0.7309  +0.9468  +1.6935  +2.4148  +3.3223   x4.55
+  norman          -0.0894  +0.0042  +0.2037  +0.3657  +0.5094   CAMBIA DE SIGNO
+  parse           -0.2813  +0.1820  +0.7878  +1.2091  +1.5718   CAMBIA DE SIGNO
+  rpe1            -0.0120  +0.0123  +0.1092  +0.3119  +0.5571   CAMBIA DE SIGNO
+  sciplex         -0.0191  +0.0303  +0.1325  +0.1368  +0.1683   CAMBIA DE SIGNO
+  tahoe           +0.0054  +0.0361  +0.1267  +0.1675  +0.2203   x40.59
+  tisch           +0.2427  +0.2590  +0.3046  +0.4199  +0.6681   x2.75
+  vcc             -0.0535  -0.0039  +0.1302  +0.3276  +0.4765   CAMBIA DE SIGNO
+  EN 9 DE 13 DECODIFICADORES EL DELTA CAMBIA DE SIGNO solo por lo
+  larga que salio la respuesta. En los otros 4, el factor va de x2.8 a x40.6.
+  Recorrido mediano del delta: 0.5621
+
+C) MISMA POSICION RELATIVA (10 % de la lista), misma celula: la lista crece
+  decodificador       100      200      500     1000     2000   veces
+  dong            +0.4287  +0.4578  +0.3852  +0.3015  +0.3350   x1.52
+  emeraldbay      +0.0368  +0.0437  +0.0566  +0.0409  +0.0339   x1.67
+  hepg2           +0.1468  +0.1640  +0.1533  +0.1604  +0.1837   x1.25
+  jurkat          +0.0914  +0.0972  +0.1953  +0.1616  +0.0755   x2.59
+  k562            -0.0294  +0.0517  +0.0616  +0.1292  +0.1462   xnan
+  l1000           +1.8547  +1.8563  +1.6935  +1.5029  +1.5103   x1.24
+  norman          +0.0797  +0.0899  +0.2037  +0.2088  +0.1761   x2.62
+  parse           +0.7498  +0.8291  +0.7878  +0.7989  +0.7057   x1.17
+  rpe1            +0.1633  +0.1215  +0.1092  +0.1561  +0.2395   x2.19
+  sciplex         +0.1042  +0.1287  +0.1325  +0.0827  +0.0534   x2.48
+  tahoe           +0.1252  +0.1273  +0.1267  +0.1061  +0.0971   x1.31
+  tisch           +0.3347  +0.3213  +0.3046  +0.2953  +0.2763   x1.21
+  vcc             +0.0227  +0.0401  +0.1302  +0.1969  +0.2469   x10.86
+  mediana del factor: x1.59  ·  peor x10.86
+
+D) REPARTO (Hoeffding) sobre posicion_relativa x longitud, basal 1,0
+  decodificador   posicion  longitud  interaccion       sd
+  dong               97.7%      1.0%         1.4%   0.5712
+  emeraldbay         79.3%      8.9%        11.8%   0.2891
+  hepg2              87.6%      4.9%         7.5%   0.4166
+  jurkat             73.3%     12.5%        14.2%   0.3993
+  k562               74.0%      7.1%        18.9%   0.3844
+  l1000              89.9%      6.7%         3.3%   0.8887
+  norman             89.9%      3.2%         6.9%   0.4561
+  parse              96.6%      1.3%         2.1%   0.7377
+  rpe1               75.9%     10.6%        13.5%   0.4060
+  sciplex            72.0%     13.5%        14.5%   0.2466
+  tahoe              73.9%     13.0%        13.1%   0.2205
+  tisch              53.8%     33.3%        12.9%   0.2177
+  vcc                67.5%     10.5%        22.0%   0.3583
+  MEDIANA: posicion 75.9 % · longitud 8.9 % · interaccion 12.9 %
+
+  Para comparar: con la rejilla puesto x basal, el puesto daba el 85-91 % y la celula
+  el 0,8-1,5 % (informes/cuanto-es-tu-celula.md).
+
+E) Y CON LAS LONGITUDES QUE SALEN DE VERDAD, no con la rejilla sintetica
+  k562: 102 corridas · genes nombrados p10 70 · mediana 228 · p90 2287  (de 42 a 3385)
+    gen en el puesto  10: delta -0.0867 (p10) · +0.1014 (mediana) · +0.6934 (p90)   CAMBIA DE SIGNO
+    gen en el puesto  50: delta -0.1003 (p10) · +0.0431 (mediana) · +0.4596 (p90)   CAMBIA DE SIGNO
+    gen en el puesto 100: delta -0.3909 (p10) · -0.0075 (mediana) · +0.3775 (p90)   CAMBIA DE SIGNO
+  tahoe: 38 corridas · genes nombrados p10 495 · mediana 504 · p90 507  (de 398 a 511)
+    gen en el puesto  10: delta +0.2435 (p10) · +0.2447 (mediana) · +0.2449 (p90)   x1.01
+    gen en el puesto  50: delta +0.1307 (p10) · +0.1317 (mediana) · +0.1320 (p90)   x1.01
+    gen en el puesto 100: delta +0.0495 (p10) · +0.0515 (mediana) · +0.0523 (p90)   x1.06
+  Lectura: eso es lo que varia el numero de un gen entre dos corridas del MISMO
+  experimento, solo porque una salio mas larga que la otra.
+
+-> resultados/entradas_del_decodificador.json

@@ -1,0 +1,6 @@
+Confusor: un vector con casi todo positivo y otro con casi todo negativo discreparian solos.
+vector        % > 0    % > 0 entre los 500 que mas se mueven
+tahoe         53.0%                                    52.8%
+k562          70.9%                                    38.4%
+norman        52.9%                                    26.4%
+CEREBRO       49.7%                                    40.0%

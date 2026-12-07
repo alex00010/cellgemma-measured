@@ -1,0 +1,16 @@
+{
+ "cuanto MUEVE (log |mean_delta|)": {
+  "r2": 0.8038704653313369,
+  "spearman": 0.9303054890639543,
+  "r2_barajado": -0.0190088281904226,
+  "spearman_barajado": 0.005092391073996031,
+  "n": 19720
+ },
+ "how much it is EXPRESSED (log1p baseline)": {
+  "r2": 0.654324913270562,
+  "spearman": 0.6470524136922516,
+  "r2_barajado": -0.02549670660571679,
+  "spearman_barajado": 0.014221274702545658,
+  "n": 19720
+ }
+}

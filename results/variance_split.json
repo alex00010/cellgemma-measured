@@ -1,0 +1,233 @@
+{
+ "n_basales": 256,
+ "semilla": 20261206,
+ "limite_residuo": 0.1,
+ "decodificadores": {
+  "tahoe": {
+   "corridas": 60,
+   "escala_delta": 0.03104084311053157,
+   "cortes": {
+    "todo": {
+     "corridas": 60,
+     "rango_pct": 91.34929577063761,
+     "basal_pct": 1.4572870194392396,
+     "interaccion_pct": 7.193417209923138,
+     "sd": [
+      2.3191785620926915,
+      0.5950384212334017,
+      1.7375562208178734
+     ]
+    },
+    "subidos": {
+     "corridas": 60,
+     "rango_pct": 97.71602583812604,
+     "basal_pct": 0.10294656476794323,
+     "interaccion_pct": 2.1810275971060067,
+     "sd": [
+      0.8653426563509562,
+      0.11484949998443268,
+      0.7571491518720237
+     ]
+    },
+    "bajados": {
+     "corridas": 60,
+     "rango_pct": 68.53139897785144,
+     "basal_pct": 11.190454503390017,
+     "interaccion_pct": 20.27814651875854,
+     "sd": [
+      14.3725385492491,
+      7.166477332682965,
+      7.321158203836306
+     ]
+    }
+   },
+   "recorrido_puesto": 0.4033666693203486,
+   "recorrido_basal_p10_p90": 0.022854239226528072,
+   "control_marginal_ancha": {
+    "basal_pct": 2.7562950017922407,
+    "rango_pct": 88.02662976446351,
+    "interaccion_pct": 9.217075233744264,
+    "n_genes": 14271
+   },
+   "control_tareas": [
+    {
+     "tarea": 0,
+     "rango_pct": 92.13779577889845,
+     "basal_pct": 1.4676092760100892,
+     "interaccion_pct": 6.394594945091467,
+     "sd_rejilla": 0.08045992505339422,
+     "que_hace": "respuesta normal"
+    },
+    {
+     "tarea": 1,
+     "rango_pct": 90.6566613755366,
+     "basal_pct": 1.8513095222177878,
+     "interaccion_pct": 7.492029102245608,
+     "sd_rejilla": 0.0723346449333272,
+     "que_hace": "respuesta normal"
+    },
+    {
+     "tarea": 2,
+     "rango_pct": 91.83341946865802,
+     "basal_pct": 1.352168106670053,
+     "interaccion_pct": 6.814412424671934,
+     "sd_rejilla": 0.07348030889715955,
+     "que_hace": "respuesta normal"
+    },
+    {
+     "tarea": 3,
+     "rango_pct": 0.0,
+     "basal_pct": 100.0,
+     "interaccion_pct": 0.0,
+     "sd_rejilla": 0.2295417699456315,
+     "que_hace": "SATURATED at the floor (delta = -baseline: 'the gene is switched off')"
+    },
+    {
+     "tarea": 4,
+     "rango_pct": 16.9259581944843,
+     "basal_pct": 72.61263618785733,
+     "interaccion_pct": 10.461405617658357,
+     "sd_rejilla": 0.08620482891633327,
+     "que_hace": "respuesta normal"
+    },
+    {
+     "tarea": 5,
+     "rango_pct": 99.6833017369851,
+     "basal_pct": 0.316698124693016,
+     "interaccion_pct": 1.3832188989497814e-07,
+     "sd_rejilla": 0.17093823255866145,
+     "que_hace": "constante absurda (delta ~ 68)"
+    },
+    {
+     "tarea": 6,
+     "rango_pct": 99.98230000924474,
+     "basal_pct": 0.017699977022814863,
+     "interaccion_pct": 1.3732446000858405e-08,
+     "sd_rejilla": 0.33676143424791594,
+     "que_hace": "constante absurda (delta ~ 41)"
+    },
+    {
+     "tarea": 7,
+     "rango_pct": 90.53255863478316,
+     "basal_pct": 1.7627544439891851,
+     "interaccion_pct": 7.70468692122766,
+     "sd_rejilla": 0.07922836093254895,
+     "que_hace": "respuesta normal"
+    }
+   ]
+  },
+  "k562": {
+   "corridas": 40,
+   "escala_delta": 0.03628716338425875,
+   "cortes": {
+    "todo": {
+     "corridas": 40,
+     "rango_pct": 84.78005384259234,
+     "basal_pct": 0.7707799673046617,
+     "interaccion_pct": 14.44916619010298,
+     "sd": [
+      3.288340140334288,
+      0.40898765527499,
+      3.203414046822808
+     ]
+    },
+    "subidos": {
+     "corridas": 40,
+     "rango_pct": 89.81048617788403,
+     "basal_pct": 1.2695617265072046,
+     "interaccion_pct": 8.91995209560877,
+     "sd": [
+      3.1818049189437625,
+      0.5089665213712213,
+      3.243652393024918
+     ]
+    },
+    "bajados": {
+     "corridas": 40,
+     "rango_pct": 81.4909865036514,
+     "basal_pct": 4.5042254625685905,
+     "interaccion_pct": 14.004788033780011,
+     "sd": [
+      4.858595418935347,
+      1.0712919946012902,
+      3.9995410561498304
+     ]
+    }
+   },
+   "recorrido_puesto": 0.791546064558843,
+   "recorrido_basal_p10_p90": 0.03487656871818986,
+   "control_marginal_ancha": {
+    "basal_pct": 1.3594588534287368,
+    "rango_pct": 79.78263874967925,
+    "interaccion_pct": 18.85790239689202,
+    "n_genes": 14855
+   },
+   "control_tareas": [
+    {
+     "tarea": 0,
+     "rango_pct": 84.03684393257244,
+     "basal_pct": 0.18988075656215853,
+     "interaccion_pct": 15.773275310865412,
+     "sd_rejilla": 0.10767007833908217,
+     "que_hace": "respuesta normal"
+    },
+    {
+     "tarea": 1,
+     "rango_pct": 79.12667996900934,
+     "basal_pct": 1.0356127344081094,
+     "interaccion_pct": 19.837707296582543,
+     "sd_rejilla": 0.10543765764261524,
+     "que_hace": "respuesta normal"
+    },
+    {
+     "tarea": 2,
+     "rango_pct": 88.04616589113874,
+     "basal_pct": 0.1789467251814962,
+     "interaccion_pct": 11.774887383679769,
+     "sd_rejilla": 0.12650114373156787,
+     "que_hace": "respuesta normal"
+    },
+    {
+     "tarea": 3,
+     "rango_pct": 1.1300532973414416e-09,
+     "basal_pct": 99.99999996681014,
+     "interaccion_pct": 3.205980533268114e-08,
+     "sd_rejilla": 1.0412242908442901,
+     "que_hace": "SATURATED at the floor (delta = -baseline: 'the gene is switched off')"
+    },
+    {
+     "tarea": 4,
+     "rango_pct": 75.20474379827014,
+     "basal_pct": 24.795254255515413,
+     "interaccion_pct": 1.9462144446328484e-06,
+     "sd_rejilla": 0.007751593552674315,
+     "que_hace": "respuesta normal"
+    },
+    {
+     "tarea": 5,
+     "rango_pct": 0.0,
+     "basal_pct": 100.0,
+     "interaccion_pct": 0.0,
+     "sd_rejilla": 1.0413376181522502,
+     "que_hace": "SATURATED at the floor (delta = -baseline: 'the gene is switched off')"
+    },
+    {
+     "tarea": 6,
+     "rango_pct": 1.7221888467724359e-12,
+     "basal_pct": 99.99999999993402,
+     "interaccion_pct": 6.42574755868048e-11,
+     "sd_rejilla": 1.0413213012758114,
+     "que_hace": "SATURATED at the floor (delta = -baseline: 'the gene is switched off')"
+    },
+    {
+     "tarea": 7,
+     "rango_pct": 84.43601256409384,
+     "basal_pct": 0.142801158037606,
+     "interaccion_pct": 15.421186277868557,
+     "sd_rejilla": 0.09523249039379877,
+     "que_hace": "respuesta normal"
+    }
+   ]
+  }
+ }
+}

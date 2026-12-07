@@ -1,0 +1,7 @@
+question,gene,up,down,n
+ZBTB7A knockdown,HBG1,0,0,1
+ZBTB7A knockdown,HBG2,0,1,1
+KLF1 knockdown,HBG1,1,0,1
+KLF1 knockdown,HBG2,1,0,1
+BCL11A knockdown,HBG1,0,0,2
+BCL11A knockdown,HBG2,2,0,2

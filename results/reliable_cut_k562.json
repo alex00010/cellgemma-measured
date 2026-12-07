@@ -1,0 +1,8 @@
+{
+ "decodificador": "k562",
+ "corridas": 40,
+ "genes": 19679,
+ "invertidos": 10612,
+ "corte": 59,
+ "limite": 0.05
+}

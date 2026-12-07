@@ -1,0 +1,5726 @@
+{
+ "UNG": [
+  [
+   2282655,
+   17756,
+   17,
+   17739,
+   "SciLifeLab",
+   "UNG2 inhibitor discovery"
+  ]
+ ],
+ "NUDT15": [
+  [
+   2282652,
+   17737,
+   98,
+   17639,
+   "SciLifeLab",
+   "NUDT15 inhibitor discovery by HTS absorbance detection of Ma"
+  ]
+ ],
+ "TP53": [
+  [
+   2060322,
+   10854,
+   659,
+   10195,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "Primary qHTS for small molecule compounds that upregulate eG"
+  ],
+  [
+   720552,
+   10488,
+   659,
+   9829,
+   "Tox21",
+   "qHTS assay for small molecule agonists of the p53 signaling "
+  ],
+  [
+   651631,
+   10488,
+   602,
+   9886,
+   "Tox21",
+   "qHTS assay for small molecule agonists of the p53 signaling "
+  ],
+  [
+   624136,
+   16958,
+   76,
+   16882,
+   "Broad Institute",
+   "mutant P53 Measured in Biochemical System Using Small Molecu"
+  ],
+  [
+   504706,
+   321595,
+   201,
+   321394,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "qHTS assay for re-activators of p53 using a Luc reporter"
+  ],
+  [
+   924,
+   125218,
+   1168,
+   124050,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "qHTS Screen for Compounds that Selectively Target Cancer Cel"
+  ],
+  [
+   904,
+   54550,
+   528,
+   54022,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "qHTS Screen for Compounds that Selectively Target Cancer Cel"
+  ],
+  [
+   903,
+   54550,
+   338,
+   54212,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "qHTS Screen for Compounds that Selectively Target Cancer Cel"
+  ],
+  [
+   902,
+   126600,
+   1909,
+   124691,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "qHTS Screen for Compounds that Selectively Target Cancer Cel"
+  ]
+ ],
+ "PRKAA1": [
+  [
+   1671163,
+   10853,
+   5,
+   10848,
+   "ChEMBL",
+   "AMP-dependent Kinase enzyme assay. An in vitro enzyme assay "
+  ]
+ ],
+ "PRKAA2": [
+  [
+   1671163,
+   10853,
+   5,
+   10848,
+   "ChEMBL",
+   "AMP-dependent Kinase enzyme assay. An in vitro enzyme assay "
+  ]
+ ],
+ "PRKAB1": [
+  [
+   1671163,
+   10853,
+   5,
+   10848,
+   "ChEMBL",
+   "AMP-dependent Kinase enzyme assay. An in vitro enzyme assay "
+  ]
+ ],
+ "PRKAB2": [
+  [
+   1671163,
+   10853,
+   5,
+   10848,
+   "ChEMBL",
+   "AMP-dependent Kinase enzyme assay. An in vitro enzyme assay "
+  ]
+ ],
+ "PRKAG1": [
+  [
+   1671163,
+   10853,
+   5,
+   10848,
+   "ChEMBL",
+   "AMP-dependent Kinase enzyme assay. An in vitro enzyme assay "
+  ]
+ ],
+ "PRKAG2": [
+  [
+   1671163,
+   10853,
+   5,
+   10848,
+   "ChEMBL",
+   "AMP-dependent Kinase enzyme assay. An in vitro enzyme assay "
+  ]
+ ],
+ "PRKAG3": [
+  [
+   1671163,
+   10853,
+   5,
+   10848,
+   "ChEMBL",
+   "AMP-dependent Kinase enzyme assay. An in vitro enzyme assay "
+  ]
+ ],
+ "SYK": [
+  [
+   1963824,
+   10037,
+   3463,
+   6574,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "Viability qHTS for spleen associated tyrosine kinase inhibit"
+  ],
+  [
+   1963823,
+   10037,
+   2350,
+   7687,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "Viability qHTS for spleen associated tyrosine kinase inhibit"
+  ]
+ ],
+ "PIP4K2A": [
+  [
+   652105,
+   329140,
+   4081,
+   325059,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "qHTS for Inhibitors of phosphatidylinositol 5-phosphate 4-ki"
+  ]
+ ],
+ "COMT": [
+  [
+   1745853,
+   24930,
+   968,
+   23962,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "Primary Screen for Target Class Profiling of Small Molecule "
+  ]
+ ],
+ "GNMT": [
+  [
+   1745853,
+   24930,
+   968,
+   23962,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "Primary Screen for Target Class Profiling of Small Molecule "
+  ]
+ ],
+ "GAMT": [
+  [
+   1745853,
+   24930,
+   968,
+   23962,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "Primary Screen for Target Class Profiling of Small Molecule "
+  ]
+ ],
+ "HNMT": [
+  [
+   1745853,
+   24930,
+   968,
+   23962,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "Primary Screen for Target Class Profiling of Small Molecule "
+  ]
+ ],
+ "NNMT": [
+  [
+   1745853,
+   24930,
+   968,
+   23962,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "Primary Screen for Target Class Profiling of Small Molecule "
+  ]
+ ],
+ "PNMT": [
+  [
+   1745853,
+   24930,
+   968,
+   23962,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "Primary Screen for Target Class Profiling of Small Molecule "
+  ]
+ ],
+ "GPX4": [
+  [
+   1845192,
+   11046,
+   258,
+   10788,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "Primary qHTS Assay for Inhibitors of Recombinant Selenoprote"
+  ]
+ ],
+ "GPX1": [
+  [
+   1845191,
+   11353,
+   186,
+   11167,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "Primary qHTS Assay for Inhibitors of Recombinant Selenoprote"
+  ]
+ ],
+ "ATXN2": [
+  [
+   651635,
+   397420,
+   1940,
+   395480,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "Viability Counterscreen for Primary qHTS for Inhibitors of A"
+  ],
+  [
+   1745845,
+   361713,
+   2593,
+   359120,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "Primary qHTS for Inhibitors of ATXN expression"
+  ]
+ ],
+ "HTT": [
+  [
+   1671202,
+   193105,
+   6896,
+   186209,
+   "University of Kansas High Throughput Screening Laboratory",
+   "Alphascreen assay for small molecules abrogating mHTT-CaM In"
+  ],
+  [
+   1508624,
+   48411,
+   117,
+   48294,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "Primary qHTS for Identification of Small Molecule Activators"
+  ],
+  [
+   1508623,
+   48428,
+   449,
+   47979,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "Primary qHTS for Identification of Small Molecule Inhibitors"
+  ],
+  [
+   853,
+   46736,
+   195,
+   46541,
+   "Columbia University Molecular Screening Center",
+   "Primary HTS for Clearance of Mutant Huntintin Protein."
+  ],
+  [
+   1688,
+   221029,
+   2385,
+   218644,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "qHTS Multiplex Assay to Identify Dual Action Probes in a Cel"
+  ],
+  [
+   1471,
+   227407,
+   307,
+   227100,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "qHTS Multiplex Assay to Identify Dual Action Probes in a Cel"
+  ]
+ ],
+ "SNCA": [
+  [
+   1671194,
+   141380,
+   237,
+   141143,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "Primary qHTS assay for inhibitors of alpha-synuclein gene (S"
+  ],
+  [
+   1347070,
+   93644,
+   19,
+   93625,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "qHTS of alpha-syn Inhibitors: NCGC Sytravon Library Screen"
+  ],
+  [
+   652106,
+   370177,
+   503,
+   369674,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "qHTS of alpha-syn Inhibitors"
+  ]
+ ],
+ "ALOX12": [
+  [
+   1671190,
+   575118,
+   6069,
+   569049,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "Primary qHTS assay for inhibitors of human arachidonate 12S-"
+  ],
+  [
+   1452,
+   153607,
+   187,
+   153420,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "qHTS Assay for Inhibitors of 12-hLO (12-human lipoxygenase)"
+  ]
+ ],
+ "GPT2": [
+  [
+   1671188,
+   100803,
+   249,
+   100554,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "Primary qHTS assay for inhibitors of Glutamate pyruvate tran"
+  ]
+ ],
+ "RAPGEF4": [
+  [
+   1645887,
+   15613,
+   41,
+   15572,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "Validation qHTS for agonist of cAMP-regulated guanine nucleo"
+  ],
+  [
+   1645886,
+   15637,
+   265,
+   15372,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "Validation qHTS for antagonist of cAMP-regulated guanine nuc"
+  ],
+  [
+   720711,
+   364940,
+   290,
+   364650,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "qHTS for Agonist of cAMP-regulated guanine nucleotide exchan"
+  ],
+  [
+   720708,
+   364940,
+   663,
+   364277,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "qHTS for Antagonist of cAMP-regulated guanine nucleotide exc"
+  ]
+ ],
+ "RAPGEF3": [
+  [
+   1645883,
+   15634,
+   160,
+   15474,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "Validation qHTS for agonist of cAMP-regulated guanine nucleo"
+  ],
+  [
+   1645882,
+   15634,
+   115,
+   15519,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "Validation qHTS for antagonist of cAMP-regulated guanine nuc"
+  ],
+  [
+   720709,
+   364940,
+   517,
+   364423,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "qHTS for Antagonist of cAMP-regulated guanine nucleotide exc"
+  ],
+  [
+   720707,
+   364940,
+   268,
+   364672,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "qHTS for Agonist of cAMP-regulated guanine nucleotide exchan"
+  ]
+ ],
+ "USP30": [
+  [
+   1645860,
+   47480,
+   2500,
+   44980,
+   "Buhrlage Lab, Dana-Farber Cancer Institute and Novartis Institutes for BioMedical Research (Cambridge, Mass)",
+   "USP30 deubiquitinase inhibition: Primary qHTS"
+  ]
+ ],
+ "UCHL1": [
+  [
+   1645859,
+   47480,
+   97,
+   47383,
+   "Buhrlage Lab, Dana-Farber Cancer Institute and Novartis Institutes for BioMedical Research (Cambridge, Mass)",
+   "UCHL1 deubiquitinase inhibition: Primary qHTS"
+  ]
+ ],
+ "OTUD3": [
+  [
+   1645858,
+   47480,
+   334,
+   47146,
+   "Buhrlage Lab, Dana-Farber Cancer Institute and Novartis Institutes for BioMedical Research (Cambridge, Mass)",
+   "OTUD3 deubiquitinase inhibition: Primary qHTS"
+  ]
+ ],
+ "USP28": [
+  [
+   1645857,
+   47480,
+   1413,
+   46067,
+   "Buhrlage Lab, Dana-Farber Cancer Institute and Novartis Institutes for BioMedical Research (Cambridge, Mass)",
+   "USP28 deubiquitinase inhibition: Primary qHTS"
+  ]
+ ],
+ "USP10": [
+  [
+   1645856,
+   47480,
+   509,
+   46971,
+   "Buhrlage Lab, Dana-Farber Cancer Institute and Novartis Institutes for BioMedical Research (Cambridge, Mass)",
+   "USP10 deubiquitinase inhibition: Primary qHTS"
+  ]
+ ],
+ "USP17L5": [
+  [
+   1645855,
+   47480,
+   3075,
+   44405,
+   "Buhrlage Lab, Dana-Farber Cancer Institute and Novartis Institutes for BioMedical Research (Cambridge, Mass)",
+   "USP17 deubiquitinase inhibition: Primary qHTS"
+  ]
+ ],
+ "USP7": [
+  [
+   1645854,
+   47480,
+   142,
+   47338,
+   "Buhrlage Lab, Dana-Farber Cancer Institute and Novartis Institutes for BioMedical Research (Cambridge, Mass)",
+   "USP7 deubiquitinase inhibition: Primary qHTS"
+  ]
+ ],
+ "USP8": [
+  [
+   1645853,
+   47480,
+   2010,
+   45470,
+   "Buhrlage Lab, Dana-Farber Cancer Institute and Novartis Institutes for BioMedical Research (Cambridge, Mass)",
+   "USP8 deubiquitinase inhibition: Primary qHTS"
+  ]
+ ],
+ "AICDA": [
+  [
+   1347430,
+   91387,
+   131,
+   91256,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "Primary qHTS assay for inhibitors of Activation Induced Cyti"
+  ],
+  [
+   1347428,
+   91387,
+   289,
+   91098,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "Primary qHTS assay for inhibitors of Activation Induced Cyti"
+  ]
+ ],
+ "NSD2": [
+  [
+   1645877,
+   10037,
+   2970,
+   7067,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "Primary qHTS for inhibitors of nuclear receptor binding SET "
+  ],
+  [
+   1645876,
+   10037,
+   2826,
+   7211,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "Primary qHTS for inhibitors of nuclear receptor binding SET "
+  ],
+  [
+   743445,
+   309832,
+   1662,
+   308170,
+   "Broad Institute",
+   "Development of Small Molecule Probes of the Histone Methyltr"
+  ],
+  [
+   624260,
+   44352,
+   28,
+   44324,
+   "Broad Institute",
+   "NSD2 Inhibitors Measured in Biochemical System Using Plate R"
+  ]
+ ],
+ "NTMT1": [
+  [
+   1645870,
+   58936,
+   1477,
+   57459,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "Primary qHTS for Inhibitors of N-terminal methyltransferase "
+  ]
+ ],
+ "IP6K1": [
+  [
+   1645851,
+   143951,
+   1159,
+   142792,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "Primary qHTS assay for small molecule inhibitors of Inositol"
+  ]
+ ],
+ "GPR151": [
+  [
+   1508602,
+   646675,
+   6756,
+   639919,
+   "The Scripps Research Institute Molecular Screening Center",
+   "Cell-based high throughput primary assay to identify activat"
+  ]
+ ],
+ "RBX1": [
+  [
+   1347404,
+   144055,
+   859,
+   143196,
+   "Pan Lab, Icahn School of Medicine at Mount Sinai",
+   "ROC1-CUL1 CTD Inhibitor di-Ub FRET Primary HTS Screen"
+  ]
+ ],
+ "CUL1": [
+  [
+   1347404,
+   144055,
+   859,
+   143196,
+   "Pan Lab, Icahn School of Medicine at Mount Sinai",
+   "ROC1-CUL1 CTD Inhibitor di-Ub FRET Primary HTS Screen"
+  ]
+ ],
+ "NPR1": [
+  [
+   1347048,
+   76369,
+   1232,
+   75137,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "Natriuretic polypeptide receptor (hNpr1) antagonism - Primar"
+  ]
+ ],
+ "FH": [
+  [
+   1347055,
+   53755,
+   118,
+   53637,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "Identification of activators of human fumarate hydratase by "
+  ]
+ ],
+ "FUS": [
+  [
+   1347120,
+   388864,
+   932,
+   387932,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "qHTS for Suppressors of FUS Proteinopathy: Primary screen us"
+  ]
+ ],
+ "PTH1R": [
+  [
+   743266,
+   408917,
+   308,
+   408609,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "qHTS for PTHR1 Agonists: Primary Screen"
+  ]
+ ],
+ "TARDBP": [
+  [
+   1347073,
+   45181,
+   203,
+   44978,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "qHTS of TDP-43 Inhibitors: NCGC Sytravon Library Screen"
+  ],
+  [
+   652104,
+   406923,
+   7165,
+   399758,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "qHTS of TDP-43 Inhibitors"
+  ]
+ ],
+ "GALK1": [
+  [
+   1347072,
+   44000,
+   1,
+   43999,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "qHTS Assay for Inhibitors of Human Galactokinase (GALK): NCG"
+  ],
+  [
+   1868,
+   274908,
+   19,
+   274889,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "qHTS Assay for Inhibitors of Human Galactokinase (GALK)"
+  ]
+ ],
+ "APP": [
+  [
+   1347071,
+   407462,
+   257,
+   407205,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "qHTS for compounds that reverse cellular toxicity of Amyloid"
+  ],
+  [
+   1285,
+   193771,
+   1590,
+   192181,
+   "Columbia University Molecular Screening Center",
+   "Primary screen for compounds that inhibit Alzheimer's amyloi"
+  ],
+  [
+   1276,
+   193457,
+   1987,
+   191470,
+   "Columbia University Molecular Screening Center",
+   "Primary screen for compounds that activate Alzheimer's amylo"
+  ]
+ ],
+ "CGAS": [
+  [
+   1259398,
+   287414,
+   234,
+   287180,
+   "Fisher Drug Discovery Resource Center",
+   "human cGAS chemiluminescence screen"
+  ]
+ ],
+ "GPR32": [
+  [
+   1346428,
+   47801,
+   1217,
+   46584,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "qHTS for Agonists of Human Resolvin D1 Receptor DRV1"
+  ]
+ ],
+ "PI4K2A": [
+  [
+   1346378,
+   419349,
+   535,
+   418814,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "qHTS for small molecular inhibitors of PI4K2A"
+  ]
+ ],
+ "YAP1": [
+  [
+   1259422,
+   641570,
+   9273,
+   632297,
+   "The Scripps Research Institute Molecular Screening Center",
+   "Luminescence cell-based high throughput primary assay to ide"
+  ]
+ ],
+ "IFNG": [
+  [
+   1259416,
+   69085,
+   2597,
+   66488,
+   "Broad Institute",
+   "Toxoplasma gondii inhibition HTS in the presence of IFN-y"
+  ]
+ ],
+ "RXFP1": [
+  [
+   1259400,
+   352386,
+   2064,
+   350322,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "qHTS Assay for Antagonists of the Relaxin Receptor RXFP1"
+  ],
+  [
+   2676,
+   365410,
+   1093,
+   364317,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "qHTS Assay for Agonists of the Relaxin Receptor RXFP1"
+  ]
+ ],
+ "KCNJ6": [
+  [
+   1259325,
+   63228,
+   28,
+   63200,
+   "C. David Weaver Laboratory, Vanderbilt University",
+   "Discovering small molecule activators of G protein-gated inw"
+  ],
+  [
+   1259324,
+   34131,
+   6,
+   34125,
+   "C. David Weaver Laboratory, Vanderbilt University",
+   "Discovering small molecule activators of G protein-gated inw"
+  ]
+ ],
+ "CDC25B": [
+  [
+   1259370,
+   93851,
+   680,
+   93171,
+   "Center for Chemical Genomics, University of Michigan",
+   "Inhibitors of CDC25B-CDK2/CyclinA interaction"
+  ],
+  [
+   368,
+   65222,
+   84,
+   65138,
+   "University of Pittsburgh Molecular Library Screening Center",
+   "Cdc25B Catalytic Domain protein tyrosine phosphatase  HTS"
+  ]
+ ],
+ "CDK2": [
+  [
+   1259370,
+   93851,
+   680,
+   93171,
+   "Center for Chemical Genomics, University of Michigan",
+   "Inhibitors of CDC25B-CDK2/CyclinA interaction"
+  ]
+ ],
+ "MITF": [
+  [
+   1259374,
+   646275,
+   5861,
+   640414,
+   "The Scripps Research Institute Molecular Screening Center",
+   "AlphaScreen-based biochemical high throughput primary assay "
+  ],
+  [
+   488899,
+   331578,
+   2767,
+   328811,
+   "Broad Institute",
+   "MITF Measured in Cell-Based System Using Plate Reader - 2084"
+  ]
+ ],
+ "Gnai3": [
+  [
+   1224905,
+   206873,
+   879,
+   205994,
+   "ICCB-Longwood Screening Facility, Harvard Medical School",
+   "High-throughput screen for inhibitors of the GIV GBA-motif i"
+  ]
+ ],
+ "CCDC88A": [
+  [
+   1224905,
+   206873,
+   879,
+   205994,
+   "ICCB-Longwood Screening Facility, Harvard Medical School",
+   "High-throughput screen for inhibitors of the GIV GBA-motif i"
+  ]
+ ],
+ "UCHL5": [
+  [
+   588478,
+   330921,
+   1078,
+   329843,
+   "ICCB-Longwood Screening Facility, Harvard Medical School",
+   "A screen for small molecule inhibitors of the human deubiqui"
+  ]
+ ],
+ "CFTR": [
+  [
+   1224863,
+   10020,
+   14,
+   10006,
+   "Southern Research Institute",
+   "Phenotypic Assay to Identify Small Molecules that Upregulate"
+  ],
+  [
+   720511,
+   347982,
+   1253,
+   346729,
+   "Broad Institute",
+   "Identification of Small Molecule Correctors of the Cystic Fi"
+  ],
+  [
+   602252,
+   296686,
+   2737,
+   293949,
+   "Broad Institute",
+   "Fluorescence Polarization with CAL-PDZ Measured in Biochemic"
+  ],
+  [
+   588850,
+   359521,
+   3107,
+   356414,
+   "Burnham Center for Chemical Genomics",
+   "uHTS identification of cystic fibrosis induced NFkb Inhibito"
+  ],
+  [
+   504414,
+   327011,
+   54,
+   326957,
+   "Broad Institute",
+   "Fluorescence Polarization with Cer CAL-PDZ Measured in Bioch"
+  ]
+ ],
+ "GALC": [
+  [
+   1159614,
+   45129,
+   63,
+   45066,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "A Novel Cell-Based Assay to Identify Small Molecules for B -"
+  ]
+ ],
+ "MAP3K5": [
+  [
+   1159602,
+   21912,
+   216,
+   21696,
+   "The Scripps Research Institute Molecular Screening Center",
+   "AlphaScreen-based biochemical high throughput primary assay "
+  ]
+ ],
+ "NR3C1": [
+  [
+   720691,
+   10486,
+   251,
+   10235,
+   "Tox21",
+   "qHTS assay to identify small molecule agonists of the glucoc"
+  ],
+  [
+   720725,
+   10486,
+   460,
+   10026,
+   "Tox21",
+   "qHTS assay to identify small molecule antagonists of the glu"
+  ],
+  [
+   720719,
+   10486,
+   251,
+   10235,
+   "Tox21",
+   "qHTS assay to identify small molecule agonists of the glucoc"
+  ],
+  [
+   720692,
+   10486,
+   406,
+   10080,
+   "Tox21",
+   "qHTS assay to identify small molecule antagonists of the glu"
+  ],
+  [
+   450,
+   10949,
+   118,
+   10831,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "GR-GFP Redistribution"
+  ]
+ ],
+ "APOBEC3G": [
+  [
+   1117319,
+   262345,
+   1501,
+   260844,
+   "Southern Research Institute",
+   "High Throughput Screen to Identify Inhibitors Targeting HIV-"
+  ],
+  [
+   602310,
+   406764,
+   311,
+   406453,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "qHTS for Inhibitors of Vif-A3G Interactions: qHTS"
+  ],
+  [
+   493012,
+   331861,
+   933,
+   330928,
+   "Burnham Center for Chemical Genomics",
+   "uHTS identification of APOBEC3G DNA Deaminase Inhibitors via"
+  ]
+ ],
+ "vif": [
+  [
+   1117319,
+   262345,
+   1501,
+   260844,
+   "Southern Research Institute",
+   "High Throughput Screen to Identify Inhibitors Targeting HIV-"
+  ]
+ ],
+ "CYP19A1": [
+  [
+   743083,
+   10486,
+   905,
+   9581,
+   "Tox21",
+   "qHTS assay to identify aromatase inhibitors"
+  ],
+  [
+   743139,
+   10486,
+   379,
+   10107,
+   "Tox21",
+   "qHTS assay to identify aromatase inhibitors: Summary"
+  ]
+ ],
+ "TTR": [
+  [
+   1117267,
+   91943,
+   1155,
+   90788,
+   "The Scripps Research Institute Molecular Screening Center",
+   "Luminescence-based cell-based primary high throughput screen"
+  ]
+ ],
+ "PPARG": [
+  [
+   743140,
+   10486,
+   277,
+   10209,
+   "Tox21",
+   "qHTS assay to identify small molecule agonists of the peroxi"
+  ],
+  [
+   743094,
+   10486,
+   78,
+   10408,
+   "Tox21",
+   "qHTS assay to identify small molecule agonists of the peroxi"
+  ],
+  [
+   731,
+   196256,
+   519,
+   195737,
+   "The Scripps Research Institute Molecular Screening Center",
+   "Primary biochemical High Throughput Screening assay for agon"
+  ],
+  [
+   1032,
+   196255,
+   670,
+   195585,
+   "The Scripps Research Institute Molecular Screening Center",
+   "Primary biochemical High Throughput Screening assay for agon"
+  ],
+  [
+   1051,
+   99367,
+   335,
+   99032,
+   "The Scripps Research Institute Molecular Screening Center",
+   "Measurement of TR-FRET detection format artefact in the scre"
+  ],
+  [
+   1049,
+   196255,
+   782,
+   195473,
+   "The Scripps Research Institute Molecular Screening Center",
+   "Measurement of TR-FRET detection format artefact in the scre"
+  ],
+  [
+   1048,
+   99367,
+   390,
+   98977,
+   "The Scripps Research Institute Molecular Screening Center",
+   "Measurement of TR-FRET detection format artefact in the scre"
+  ],
+  [
+   631,
+   196256,
+   811,
+   195445,
+   "The Scripps Research Institute Molecular Screening Center",
+   "Primary biochemical High Throughput Screening assay for agon"
+  ]
+ ],
+ "AHR": [
+  [
+   743122,
+   10486,
+   1063,
+   9423,
+   "Tox21",
+   "qHTS assay to identify small molecule that activate the aryl"
+  ],
+  [
+   743085,
+   10486,
+   788,
+   9698,
+   "Tox21",
+   "qHTS assay to identify small molecule that activate the aryl"
+  ],
+  [
+   2796,
+   324858,
+   7990,
+   316868,
+   "The Scripps Research Institute Molecular Screening Center",
+   "Luminescence-based primary cell-based high throughput screen"
+  ]
+ ],
+ "ESR1": [
+  [
+   743091,
+   10486,
+   477,
+   10009,
+   "Tox21",
+   "qHTS assay to identify small molecule antagonists of the est"
+  ],
+  [
+   743080,
+   10486,
+   477,
+   10009,
+   "Tox21",
+   "qHTS assay to identify small molecule antagonists of the est"
+  ],
+  [
+   743079,
+   10486,
+   1084,
+   9402,
+   "Tox21",
+   "qHTS assay to identify small molecule agonists of the estrog"
+  ],
+  [
+   743078,
+   10486,
+   433,
+   10053,
+   "Tox21",
+   "qHTS assay to identify small molecule antagonists of the est"
+  ],
+  [
+   743077,
+   10486,
+   589,
+   9897,
+   "Tox21",
+   "qHTS assay to identify small molecule agonists of the estrog"
+  ],
+  [
+   743075,
+   10486,
+   589,
+   9897,
+   "Tox21",
+   "qHTS assay to identify small molecule agonists of the estrog"
+  ],
+  [
+   743069,
+   10486,
+   433,
+   10053,
+   "Tox21",
+   "qHTS assay to identify small molecule antagonists of the est"
+  ],
+  [
+   639,
+   86106,
+   1151,
+   84955,
+   "Emory University Molecular Libraries Screening Center",
+   "HTS of Estrogen Receptor- alpha Coactivator Binding Potentia"
+  ],
+  [
+   629,
+   86106,
+   1442,
+   84664,
+   "Emory University Molecular Libraries Screening Center",
+   "HTS of Estrogen Receptor- alpha Coactivator Binding inhibito"
+  ]
+ ],
+ "AR": [
+  [
+   743063,
+   10486,
+   670,
+   9816,
+   "Tox21",
+   "qHTS assay to identify small molecule antagonists of the and"
+  ],
+  [
+   743054,
+   10486,
+   473,
+   10013,
+   "Tox21",
+   "qHTS assay to identify small molecule antagonists of the and"
+  ],
+  [
+   743053,
+   10486,
+   372,
+   10114,
+   "Tox21",
+   "qHTS assay to identify small molecule agonists of the androg"
+  ],
+  [
+   743042,
+   10486,
+   820,
+   9666,
+   "Tox21",
+   "qHTS assay to identify small molecule antagonists of the and"
+  ],
+  [
+   743040,
+   10486,
+   461,
+   10025,
+   "Tox21",
+   "qHTS assay to identify small molecule agonists of the androg"
+  ],
+  [
+   743036,
+   10486,
+   233,
+   10253,
+   "Tox21",
+   "qHTS assay to identify small molecule agonists of the androg"
+  ],
+  [
+   743035,
+   10486,
+   733,
+   9753,
+   "Tox21",
+   "qHTS assay to identify small molecule antagonists of the and"
+  ]
+ ],
+ "ATAD5": [
+  [
+   720516,
+   10486,
+   373,
+   10113,
+   "Tox21",
+   "qHTS assay for small molecules that induce genotoxicity in h"
+  ],
+  [
+   651632,
+   10486,
+   235,
+   10251,
+   "Tox21",
+   "qHTS assay for small molecules that induce genotoxicity in h"
+  ],
+  [
+   504467,
+   330279,
+   7656,
+   322623,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "qHTS screen for small molecules that inhibit ELG1-dependent "
+  ],
+  [
+   504466,
+   330308,
+   4174,
+   326134,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "qHTS screen for small molecules that induce genotoxicity in "
+  ]
+ ],
+ "SIAE": [
+  [
+   1053197,
+   370256,
+   2555,
+   367701,
+   "The Scripps Research Institute Molecular Screening Center",
+   "Fluorescence polarization-based biochemical high throughput "
+  ]
+ ],
+ "IL1B": [
+  [
+   743279,
+   362359,
+   17206,
+   345153,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "qHTS for Inhibitors of Inflammasome Signaling:  IL-1-beta Al"
+  ]
+ ],
+ "PSIP1": [
+  [
+   743269,
+   370276,
+   2355,
+   367921,
+   "The Scripps Research Institute Molecular Screening Center",
+   "TRFRET-based biochemical primary high throughput screening a"
+  ]
+ ],
+ "PLCG1": [
+  [
+   720700,
+   370276,
+   3123,
+   367153,
+   "The Scripps Research Institute Molecular Screening Center",
+   "Fluorescence-based biochemical high throughput primary assay"
+  ]
+ ],
+ "USP1": [
+  [
+   743255,
+   392718,
+   906,
+   391812,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "Inhibitors of USP1/UAF1: Primary Screen"
+  ]
+ ],
+ "PLA2G3": [
+  [
+   743126,
+   370276,
+   2090,
+   368186,
+   "The Scripps Research Institute Molecular Screening Center",
+   "QFRET-based biochemical high throughput primary assay to ide"
+  ]
+ ],
+ "PLCB3": [
+  [
+   720704,
+   370276,
+   662,
+   369614,
+   "The Scripps Research Institute Molecular Screening Center",
+   "Fluorescence-based biochemical high throughput primary assay"
+  ]
+ ],
+ "TDP2": [
+  [
+   720702,
+   370276,
+   1243,
+   369033,
+   "The Scripps Research Institute Molecular Screening Center",
+   "Epi Absorbance-based biochemical primary high throughput scr"
+  ]
+ ],
+ "SELE": [
+  [
+   686992,
+   260364,
+   963,
+   259401,
+   "Broad Institute",
+   "Identification of agents that induce E-selectin on human end"
+  ]
+ ],
+ "ADAM17": [
+  [
+   720648,
+   370276,
+   3080,
+   367196,
+   "The Scripps Research Institute Molecular Screening Center",
+   "QFRET-based biochemical primary high throughput screening as"
+  ]
+ ],
+ "CHRM4": [
+  [
+   624125,
+   364131,
+   2640,
+   361491,
+   "The Scripps Research Institute Molecular Screening Center",
+   "Fluorescence-based cell-based primary high throughput screen"
+  ],
+  [
+   624127,
+   364131,
+   503,
+   363628,
+   "The Scripps Research Institute Molecular Screening Center",
+   "Fluorescence-based cell-based primary high throughput screen"
+  ],
+  [
+   624126,
+   364131,
+   1450,
+   362681,
+   "The Scripps Research Institute Molecular Screening Center",
+   "Fluorescence-based cell-based primary high throughput screen"
+  ]
+ ],
+ "PRNP": [
+  [
+   720596,
+   370276,
+   1597,
+   368679,
+   "The Scripps Research Institute Molecular Screening Center",
+   "TRFRET-based cell-based primary high throughput screening as"
+  ]
+ ],
+ "ADAM10": [
+  [
+   720582,
+   370276,
+   2294,
+   367982,
+   "The Scripps Research Institute Molecular Screening Center",
+   "QFRET-based biochemical primary high throughput screening as"
+  ]
+ ],
+ "KDM4C": [
+  [
+   720574,
+   95627,
+   140,
+   95487,
+   "Broad Institute",
+   "HTS to Identify Inhibitors of Demethylase GASC-1 Measured in"
+  ]
+ ],
+ "KCNH2": [
+  [
+   720553,
+   342311,
+   3260,
+   339051,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "qHTS for Inhibitors of KCHN2 3.1: Mutant qHTS"
+  ],
+  [
+   720551,
+   343909,
+   1267,
+   342642,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "qHTS for Inhibitors of KCHN2 3.1: Wildtype qHTS"
+  ],
+  [
+   1511,
+   305679,
+   1552,
+   304127,
+   "Johns Hopkins Ion Channel Center",
+   "Primary cell-based high-throughput screening assay for ident"
+  ]
+ ],
+ "PLK1": [
+  [
+   720504,
+   364721,
+   10204,
+   354517,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "qHTS for Inhibitors of PLK1-PDB (polo-like kinase 1 - polo-b"
+  ],
+  [
+   619,
+   97109,
+   518,
+   96591,
+   "University of Pittsburgh Molecular Library Screening Center",
+   "Fluorescence polarization assay for PLK1 inhibitors"
+  ],
+  [
+   693,
+   97049,
+   127,
+   96922,
+   "University of Pittsburgh Molecular Library Screening Center",
+   "High throughput fluorescence polarization-based assay to scr"
+  ]
+ ],
+ "UHRF1": [
+  [
+   687016,
+   370276,
+   2779,
+   367497,
+   "The Scripps Research Institute Molecular Screening Center",
+   "Counterscreen for inhibitors of 5-meCpG-binding domain prote"
+  ]
+ ],
+ "CASP6": [
+  [
+   686996,
+   348016,
+   1854,
+   346162,
+   "Broad Institute",
+   "VEID(2) R110 Enzymatic Primary HTS to identify Inhibitors of"
+  ]
+ ],
+ "IDH1": [
+  [
+   686970,
+   364851,
+   5979,
+   358872,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "qHTS for induction of synthetic lethality in tumor cells pro"
+  ],
+  [
+   624101,
+   70208,
+   123,
+   70085,
+   "Broad Institute",
+   "Development of  IDH1/2 inhibitors (CTD2project) Measured in "
+  ],
+  [
+   602179,
+   390606,
+   365,
+   390241,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "qHTS for Inhibitors of mutant isocitrate dehydrogenase 1 (ID"
+  ]
+ ],
+ "MBD2": [
+  [
+   686964,
+   370276,
+   1149,
+   369127,
+   "The Scripps Research Institute Molecular Screening Center",
+   "TRFRET-based biochemical primary high throughput screening a"
+  ]
+ ],
+ "DCLRE1C": [
+  [
+   686954,
+   30104,
+   235,
+   29869,
+   "Burnham Center for Chemical Genomics",
+   "uHTS identification of small molecule inhibitors of Artemis "
+  ]
+ ],
+ "NR2F2": [
+  [
+   686940,
+   370276,
+   2610,
+   367666,
+   "The Scripps Research Institute Molecular Screening Center",
+   "Luminescence-based cell-based primary high throughput screen"
+  ]
+ ],
+ "PRMT1": [
+  [
+   652257,
+   370276,
+   4763,
+   365513,
+   "The Scripps Research Institute Molecular Screening Center",
+   "Primary biochemical fluorescence polarization-based high thr"
+  ]
+ ],
+ "ERAP1": [
+  [
+   652197,
+   339137,
+   500,
+   338637,
+   "Broad Institute",
+   "MLPCN ERAP1 Measured in Biochemical System Using Plate Reade"
+  ]
+ ],
+ "S100A4": [
+  [
+   652163,
+   356325,
+   502,
+   355823,
+   "Broad Institute",
+   "S100A4: HTS Measured in Biochemical System Using Plate Reade"
+  ]
+ ],
+ "PAX8": [
+  [
+   652154,
+   356682,
+   4162,
+   352520,
+   "Broad Institute",
+   "HTS for PAX8 inhibitors using PAX8 luciferase reporter gene "
+  ]
+ ],
+ "SIRT5": [
+  [
+   652115,
+   326702,
+   3756,
+   322946,
+   "Broad Institute",
+   "MLPCN SirT-5 Measured in Biochemical System Using Imaging - "
+  ]
+ ],
+ "DRD3": [
+  [
+   652048,
+   412073,
+   2394,
+   409679,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "qHTS of D3 Dopamine Receptor Agonist: qHTS"
+  ],
+  [
+   652054,
+   364367,
+   9117,
+   355250,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "qHTS of D3 Dopamine Receptor Antagonist: qHTS"
+  ],
+  [
+   652051,
+   412073,
+   2394,
+   409679,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "qHTS of D3 Dopamine Receptor Potentiators: qHTS"
+  ]
+ ],
+ "MLLT3": [
+  [
+   651704,
+   348218,
+   1633,
+   346585,
+   "Broad Institute",
+   "Inhibition of the MLL-AF4-AF9 Interaction in Pediatric Leuke"
+  ]
+ ],
+ "KLK7": [
+  [
+   652039,
+   369245,
+   3330,
+   365915,
+   "The Scripps Research Institute Molecular Screening Center",
+   "Fluorescence Intensity-based biochemical primary high throug"
+  ]
+ ],
+ "OPRK1": [
+  [
+   652031,
+   16000,
+   72,
+   15928,
+   "The Scripps Research Institute Molecular Screening Center",
+   "Maybridge screen to identify antagonists of kappa opioid rec"
+  ],
+  [
+   1778,
+   290509,
+   265,
+   290244,
+   "Burnham Center for Chemical Genomics",
+   "uHTS identification of small molecule antagonists of the kap"
+  ],
+  [
+   1777,
+   284220,
+   51,
+   284169,
+   "Burnham Center for Chemical Genomics",
+   "uHTS identification of small molecule agonists of the kappa "
+  ]
+ ],
+ "SMARCA2": [
+  [
+   652017,
+   369245,
+   3838,
+   365407,
+   "The Scripps Research Institute Molecular Screening Center",
+   "Luminescence-based cell-based primary high throughput screen"
+  ]
+ ],
+ "NR0B1": [
+  [
+   652010,
+   369245,
+   4096,
+   365149,
+   "The Scripps Research Institute Molecular Screening Center",
+   "Luminescence-based cell-based primary high throughput screen"
+  ],
+  [
+   504766,
+   343700,
+   3418,
+   340282,
+   "The Scripps Research Institute Molecular Screening Center",
+   "Luminescence-based primary cell-based high throughput screen"
+  ]
+ ],
+ "COPS5": [
+  [
+   651999,
+   364168,
+   1402,
+   362766,
+   "Burnham Center for Chemical Genomics",
+   "uHTS identification of small molecule inhibitors of Csn-medi"
+  ]
+ ],
+ "MCOLN1": [
+  [
+   624415,
+   390370,
+   60,
+   390310,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "qHTS for Inhibitors of the Human Mucolipin Transient Recepto"
+  ],
+  [
+   624414,
+   405424,
+   485,
+   404939,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "qHTS for Agonists of the Human Mucolipin Transient Receptor "
+  ]
+ ],
+ "NCOA2": [
+  [
+   651957,
+   369245,
+   620,
+   368625,
+   "The Scripps Research Institute Molecular Screening Center",
+   "Luminescence-based cell-based primary high throughput screen"
+  ]
+ ],
+ "MARVELD2": [
+  [
+   651819,
+   362587,
+   1085,
+   361502,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "High-Throughput Screening for Modulators of Cytosolic Chaper"
+  ]
+ ],
+ "TRA": [
+  [
+   651800,
+   362874,
+   1344,
+   361530,
+   "The Scripps Research Institute Molecular Screening Center",
+   "Fluorescence-based biochemical primary high throughput assay"
+  ]
+ ],
+ "WRN": [
+  [
+   651768,
+   364325,
+   1678,
+   362647,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "qHTS for Inhibitors of WRN Helicase"
+  ]
+ ],
+ "SIX1": [
+  [
+   651725,
+   364407,
+   2028,
+   362379,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "qHTS Assay for Inhibitors of the Six1/Eya2 Interaction"
+  ]
+ ],
+ "RBBP8": [
+  [
+   651724,
+   335532,
+   1654,
+   333878,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "qHTS Assay for Inhibitors of the CtBP/E1A Interaction"
+  ]
+ ],
+ "GALR3": [
+  [
+   651719,
+   358120,
+   1564,
+   356556,
+   "The Scripps Research Institute Molecular Screening Center",
+   "Fluorescence-based cell-based primary high throughput screen"
+  ]
+ ],
+ "PDIA6": [
+  [
+   651711,
+   353959,
+   178,
+   353781,
+   "Broad Institute",
+   "Turbidometric Biochemical  Primary HTS  to identify inhibito"
+  ]
+ ],
+ "RAD52": [
+  [
+   651710,
+   355884,
+   1634,
+   354250,
+   "Broad Institute",
+   "FRET-based HTS for detection of RAD52 Inhibitors Measured in"
+  ]
+ ],
+ "NAE1": [
+  [
+   651699,
+   364168,
+   2123,
+   362045,
+   "Burnham Center for Chemical Genomics",
+   "uHTS identification of inhibitors of cullin neddylation in a"
+  ]
+ ],
+ "UBE2M": [
+  [
+   651699,
+   364168,
+   2123,
+   362045,
+   "Burnham Center for Chemical Genomics",
+   "uHTS identification of inhibitors of cullin neddylation in a"
+  ]
+ ],
+ "FGF22": [
+  [
+   651658,
+   343089,
+   5128,
+   337961,
+   "Broad Institute",
+   "Small Molecule Inhibitors of FGF22-Mediated Excitatory Synap"
+  ]
+ ],
+ "MMP14": [
+  [
+   651647,
+   361826,
+   222,
+   361604,
+   "Burnham Center for Chemical Genomics",
+   "uHTS identification of inhibitors of MT1-MMP activation in a"
+  ],
+  [
+   618,
+   86750,
+   537,
+   86213,
+   "Burnham Center for Chemical Genomics",
+   "Luminescent HTS for small molecule inhibitors of MT1-MMP tra"
+  ]
+ ],
+ "GPR183": [
+  [
+   651636,
+   364168,
+   2955,
+   361213,
+   "Burnham Center for Chemical Genomics",
+   "uHTS identification of small molecule antagonists of the EBI"
+  ]
+ ],
+ "NR5A2": [
+  [
+   602396,
+   364131,
+   460,
+   363671,
+   "The Scripps Research Institute Molecular Screening Center",
+   "Luminescence-based cell-based primary high throughput screen"
+  ]
+ ],
+ "ACP1": [
+  [
+   651560,
+   364168,
+   818,
+   363350,
+   "Burnham Center for Chemical Genomics",
+   "uHTS identification of small molecule inhibitors of Low Mole"
+  ]
+ ],
+ "EZH2": [
+  [
+   651548,
+   57246,
+   201,
+   57045,
+   "Broad Institute",
+   "EZH2/PRC2 methyltransferase inhibitors Measured in Biochemic"
+  ]
+ ],
+ "TAAR1": [
+  [
+   624466,
+   362877,
+   5386,
+   357491,
+   "The Scripps Research Institute Molecular Screening Center",
+   "Fluorescence-based cell-based primary high throughput screen"
+  ],
+  [
+   624467,
+   362877,
+   3577,
+   359300,
+   "The Scripps Research Institute Molecular Screening Center",
+   "Fluorescence-based cell-based primary high throughput screen"
+  ]
+ ],
+ "DRD2": [
+  [
+   624465,
+   359858,
+   302,
+   359556,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "Beta-Arrestin HTS for Positive Allosteric Modulators of the "
+  ],
+  [
+   624464,
+   357842,
+   808,
+   357034,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "Beta-Arrestin HTS for Positive Allosteric Modulators of the "
+  ],
+  [
+   624463,
+   362587,
+   1056,
+   361531,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "Beta-Arrestin HTS for Positive Allosteric Modulators of the "
+  ],
+  [
+   485358,
+   338276,
+   1780,
+   336496,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "HTS Assay for Allosteric Agonists of the Human D2 Dopamine R"
+  ],
+  [
+   485347,
+   342684,
+   1178,
+   341506,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "HTS Assay for Positive Allosteric Modulators of the Human D2"
+  ],
+  [
+   485344,
+   338961,
+   6869,
+   332092,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "HTS Assay for Allosteric Antagonists of the Human D2 Dopamin"
+  ]
+ ],
+ "GLP1R": [
+  [
+   624417,
+   408352,
+   6432,
+   401920,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "qHTS of GLP-1 Receptor Inverse Agonists (Inhibition Mode)"
+  ],
+  [
+   624172,
+   375268,
+   23,
+   375245,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "qHTS of GLP-1 Receptor Agonists"
+  ]
+ ],
+ "TNFRSF10B": [
+  [
+   624354,
+   364168,
+   3770,
+   360398,
+   "Burnham Center for Chemical Genomics",
+   "uHTS identification of Caspase-8 TRAIL sensitizers in a lumi"
+  ]
+ ],
+ "EPAS1": [
+  [
+   624352,
+   364168,
+   2626,
+   361542,
+   "Burnham Center for Chemical Genomics",
+   "uHTS identification of HIF-2a Inhibitors in a luminesence as"
+  ]
+ ],
+ "RACGAP1": [
+  [
+   624330,
+   342291,
+   2057,
+   340234,
+   "Southern Research Specialized Biocontainment Screening Center",
+   "Discovery of small molecule inhibitors of the oncogenic and "
+  ]
+ ],
+ "GMNN": [
+  [
+   624297,
+   344074,
+   6247,
+   337827,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "A quantitative high throughput screen for small molecules th"
+  ],
+  [
+   624296,
+   345034,
+   9908,
+   335126,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "A quantitative high throughput screen for small molecules th"
+  ]
+ ],
+ "NOD2": [
+  [
+   624267,
+   364131,
+   1387,
+   362744,
+   "The Scripps Research Institute Molecular Screening Center",
+   "Fluorescence-based cell-based primary high throughput screen"
+  ],
+  [
+   1566,
+   292486,
+   1839,
+   290647,
+   "Burnham Center for Chemical Genomics",
+   "uHTS luminescence assay for the identification of compounds "
+  ]
+ ],
+ "RIPK2": [
+  [
+   624267,
+   364131,
+   1387,
+   362744,
+   "The Scripps Research Institute Molecular Screening Center",
+   "Fluorescence-based cell-based primary high throughput screen"
+  ]
+ ],
+ "CGA": [
+  [
+   624291,
+   346048,
+   222,
+   345826,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "qHTS for Activators of Integrin-Mediated Alleviation for Mus"
+  ]
+ ],
+ "GNAS": [
+  [
+   624288,
+   337678,
+   1356,
+   336322,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "qHTS for Antagonists of gsp, the Etiologic Mutation Responsi"
+  ],
+  [
+   624287,
+   335013,
+   423,
+   334590,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "qHTS for Agonist of gsp, the Etiologic Mutation Responsible "
+  ]
+ ],
+ "PRKN": [
+  [
+   624263,
+   410116,
+   825,
+   409291,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "A Quantitative High throughput Screen to Identify Chemical M"
+  ]
+ ],
+ "ERG": [
+  [
+   624246,
+   370414,
+   102,
+   370312,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "qHTS for Small Molecule Inhibitors of the ERG Ets/DNA intera"
+  ]
+ ],
+ "SMPD1": [
+  [
+   504937,
+   338135,
+   20,
+   338115,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "Inhibitors of Secretory Acid Sphingomyelinase (S-ASM): qHTS"
+  ]
+ ],
+ "BRCA1": [
+  [
+   624202,
+   377550,
+   3980,
+   373570,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "qHTS Assay to Identify Small Molecule Activators of BRCA1 Ex"
+  ]
+ ],
+ "NFE2L2": [
+  [
+   624171,
+   407090,
+   1243,
+   405847,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "qHTS of Nrf2 Activators"
+  ]
+ ],
+ "GLS": [
+  [
+   624170,
+   409400,
+   846,
+   408554,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "qHTS for Inhibitors of Glutaminase (GLS)"
+  ]
+ ],
+ "LARGE1": [
+  [
+   624168,
+   364168,
+   805,
+   363363,
+   "Burnham Center for Chemical Genomics",
+   "uHTS identification of small molecule activators of alpha dy"
+  ]
+ ],
+ "MYC": [
+  [
+   624141,
+   16958,
+   257,
+   16701,
+   "Broad Institute",
+   "SMM c-myc Measured in Biochemical System Using Small Molecul"
+  ]
+ ],
+ "NFKB1": [
+  [
+   624139,
+   16958,
+   218,
+   16740,
+   "Broad Institute",
+   "NF-KappaB Measured in Biochemical System Using Small Molecul"
+  ],
+  [
+   1239,
+   193297,
+   3101,
+   190196,
+   "SRMLSC",
+   "High Throughput Screen to Identify Compounds that increase e"
+  ]
+ ],
+ "STAT3": [
+  [
+   624138,
+   16958,
+   37,
+   16921,
+   "Broad Institute",
+   "SMM STAT-3 Measured in Biochemical System Using Small Molecu"
+  ]
+ ],
+ "ID4": [
+  [
+   624137,
+   31373,
+   362,
+   31011,
+   "Broad Institute",
+   "SMM ID4 Measured in Biochemical System Using Small Molecule "
+  ]
+ ],
+ "CHRM5": [
+  [
+   624040,
+   364131,
+   2140,
+   361991,
+   "The Scripps Research Institute Molecular Screening Center",
+   "Fluorescence-based cell-based primary high throughput screen"
+  ],
+  [
+   624038,
+   364131,
+   1081,
+   363050,
+   "The Scripps Research Institute Molecular Screening Center",
+   "Fluorescence-based cell-based primary high throughput screen"
+  ],
+  [
+   624037,
+   364131,
+   699,
+   363432,
+   "The Scripps Research Institute Molecular Screening Center",
+   "Fluorescence-based cell-based primary high throughput screen"
+  ]
+ ],
+ "CHRM1": [
+  [
+   588852,
+   359484,
+   4560,
+   354924,
+   "The Scripps Research Institute Molecular Screening Center",
+   "Fluorescence-based cell-based primary high throughput screen"
+  ],
+  [
+   588819,
+   359484,
+   316,
+   359168,
+   "The Scripps Research Institute Molecular Screening Center",
+   "Fluorescence-based cell-based primary high throughput screen"
+  ],
+  [
+   588814,
+   359484,
+   1190,
+   358294,
+   "The Scripps Research Institute Molecular Screening Center",
+   "Fluorescence-based cell-based primary high throughput screen"
+  ]
+ ],
+ "ARNT": [
+  [
+   623870,
+   392905,
+   2595,
+   390310,
+   "Broad Institute",
+   "ARNT-TAC3: AlphaScreen HTS to detect disruption of ARNT/TAC3"
+  ]
+ ],
+ "TACC3": [
+  [
+   623870,
+   392905,
+   2595,
+   390310,
+   "Broad Institute",
+   "ARNT-TAC3: AlphaScreen HTS to detect disruption of ARNT/TAC3"
+  ]
+ ],
+ "SENP8": [
+  [
+   602440,
+   364168,
+   2342,
+   361826,
+   "Burnham Center for Chemical Genomics",
+   "uHTS Fluorescent Assay Using Nedd8 Protein Substrate for Ide"
+  ],
+  [
+   2540,
+   330480,
+   4122,
+   326358,
+   "Burnham Center for Chemical Genomics",
+   "HTS Luminescent assay for identification of inhibitors of Se"
+  ]
+ ],
+ "SUMO1": [
+  [
+   602429,
+   364168,
+   1206,
+   362962,
+   "Burnham Center for Chemical Genomics",
+   "uHTS identification of SUMO1-mediated protein-protein intera"
+  ]
+ ],
+ "KCNK3": [
+  [
+   602410,
+   339901,
+   2843,
+   337058,
+   "Johns Hopkins Ion Channel Center",
+   "Primary cell-based screen for identification of compounds th"
+  ]
+ ],
+ "CXCR6": [
+  [
+   602244,
+   362388,
+   1305,
+   361083,
+   "Burnham Center for Chemical Genomics",
+   "uHTS identification of CXCR6 Inhibitors in a B-arrestin lumi"
+  ]
+ ],
+ "RAD54L": [
+  [
+   602329,
+   361408,
+   506,
+   360902,
+   "Broad Institute",
+   "Identification of inhibitors of RAD54 Measured in Biochemica"
+  ]
+ ],
+ "APOBEC3F": [
+  [
+   602313,
+   386839,
+   765,
+   386074,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "qHTS for Inhibitors of Vif-A3F Interactions: qHTS"
+  ]
+ ],
+ "PLIN5": [
+  [
+   602281,
+   364131,
+   2853,
+   361278,
+   "The Scripps Research Institute Molecular Screening Center",
+   "Luminescence-based biochemical primary high throughput scree"
+  ]
+ ],
+ "PSMD14": [
+  [
+   588493,
+   359521,
+   2136,
+   357385,
+   "Burnham Center for Chemical Genomics",
+   "uHTS identification of inhibitors of Rpn11 in a Fluorescent "
+  ]
+ ],
+ "FASN": [
+  [
+   602261,
+   362388,
+   2430,
+   359958,
+   "Burnham Center for Chemical Genomics",
+   "uHTS identification of small molecule inhibitors of  the thi"
+  ]
+ ],
+ "GOPC": [
+  [
+   602252,
+   296686,
+   2737,
+   293949,
+   "Broad Institute",
+   "Fluorescence Polarization with CAL-PDZ Measured in Biochemic"
+  ],
+  [
+   504414,
+   327011,
+   54,
+   326957,
+   "Broad Institute",
+   "Fluorescence Polarization with Cer CAL-PDZ Measured in Bioch"
+  ]
+ ],
+ "CRHBP": [
+  [
+   588475,
+   349168,
+   2056,
+   347112,
+   "Burnham Center for Chemical Genomics",
+   "uHTS identification of antagonists of the CRF-binding protei"
+  ],
+  [
+   588473,
+   349168,
+   1622,
+   347546,
+   "Burnham Center for Chemical Genomics",
+   "uHTS identification of agonists of the CRF-binding protein a"
+  ]
+ ],
+ "CRHR2": [
+  [
+   588475,
+   349168,
+   2056,
+   347112,
+   "Burnham Center for Chemical Genomics",
+   "uHTS identification of antagonists of the CRF-binding protei"
+  ],
+  [
+   588473,
+   349168,
+   1622,
+   347546,
+   "Burnham Center for Chemical Genomics",
+   "uHTS identification of agonists of the CRF-binding protein a"
+  ]
+ ],
+ "ABCB6": [
+  [
+   602162,
+   362422,
+   692,
+   361730,
+   "NMMLSC",
+   "Flow Cytometric HTS Screen for inhibitors of the ABC transpo"
+  ]
+ ],
+ "SMAD3": [
+  [
+   588855,
+   407820,
+   4995,
+   402825,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "qHTS for Inhibitors of TGF-b"
+  ],
+  [
+   630,
+   88074,
+   255,
+   87819,
+   "Emory University Molecular Libraries Screening Center",
+   "HTS of Smad transcription factor inhibitors"
+  ]
+ ],
+ "FEN1": [
+  [
+   588795,
+   391275,
+   1368,
+   389907,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "qHTS Assay for the Inhibitors of Human Flap endonuclease 1 ("
+  ]
+ ],
+ "NCOA3": [
+  [
+   588352,
+   359484,
+   621,
+   358863,
+   "The Scripps Research Institute Molecular Screening Center",
+   "Luminescence-based cell-based primary high throughput screen"
+  ],
+  [
+   731,
+   196256,
+   519,
+   195737,
+   "The Scripps Research Institute Molecular Screening Center",
+   "Primary biochemical High Throughput Screening assay for agon"
+  ],
+  [
+   1048,
+   99367,
+   390,
+   98977,
+   "The Scripps Research Institute Molecular Screening Center",
+   "Measurement of TR-FRET detection format artefact in the scre"
+  ]
+ ],
+ "MRGPRX1": [
+  [
+   588676,
+   306595,
+   3871,
+   302724,
+   "Johns Hopkins Ion Channel Center",
+   "Primary cell-based high-throughput screening for identificat"
+  ],
+  [
+   588675,
+   306595,
+   1933,
+   304662,
+   "Johns Hopkins Ion Channel Center",
+   "Primary cell-based high-throughput screening for identificat"
+  ],
+  [
+   588627,
+   306595,
+   1353,
+   305242,
+   "Johns Hopkins Ion Channel Center",
+   "Primary cell-based high-throughput screening for identificat"
+  ]
+ ],
+ "RIN1": [
+  [
+   588664,
+   359484,
+   1435,
+   358049,
+   "The Scripps Research Institute Molecular Screening Center",
+   "TRFRET-based biochemical primary high throughput screening a"
+  ]
+ ],
+ "ABL1": [
+  [
+   588664,
+   359484,
+   1435,
+   358049,
+   "The Scripps Research Institute Molecular Screening Center",
+   "TRFRET-based biochemical primary high throughput screening a"
+  ]
+ ],
+ "PTPN5": [
+  [
+   588621,
+   359521,
+   889,
+   358632,
+   "Burnham Center for Chemical Genomics",
+   "uHTS identification of small molecule inhibitors of Striatal"
+  ]
+ ],
+ "POLH": [
+  [
+   588591,
+   392343,
+   4746,
+   387597,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "qHTS for Inhibitors of Polymerase Eta"
+  ]
+ ],
+ "POLI": [
+  [
+   588590,
+   391277,
+   4029,
+   387248,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "qHTS for Inhibitors of Polymerase Iota"
+  ]
+ ],
+ "POLK": [
+  [
+   588579,
+   404211,
+   2159,
+   402052,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "qHTS for Inhibitors of Polymerase Kappa"
+  ]
+ ],
+ "PABPC1": [
+  [
+   588489,
+   359521,
+   1308,
+   358213,
+   "Burnham Center for Chemical Genomics",
+   "uHTS identification of microRNA-mediated mRNA deadenylation "
+  ],
+  [
+   2014,
+   291075,
+   2985,
+   288090,
+   "Burnham Center for Chemical Genomics",
+   "uHTS fluorescence polarization assay for the identification "
+  ]
+ ],
+ "DNMT1": [
+  [
+   588458,
+   359521,
+   2975,
+   356546,
+   "Burnham Center for Chemical Genomics",
+   "uHTS identification of DNMT1 inhibitors in a Fluorescent Mol"
+  ]
+ ],
+ "OPRD1": [
+  [
+   504326,
+   335461,
+   993,
+   334468,
+   "The Scripps Research Institute Molecular Screening Center",
+   "Luminescence-based cell-based primary high throughput screen"
+  ],
+  [
+   504357,
+   335461,
+   697,
+   334764,
+   "The Scripps Research Institute Molecular Screening Center",
+   "Luminescence-based cell-based primary high throughput screen"
+  ]
+ ],
+ "OPRM1": [
+  [
+   504326,
+   335461,
+   993,
+   334468,
+   "The Scripps Research Institute Molecular Screening Center",
+   "Luminescence-based cell-based primary high throughput screen"
+  ],
+  [
+   504357,
+   335461,
+   697,
+   334764,
+   "The Scripps Research Institute Molecular Screening Center",
+   "Luminescence-based cell-based primary high throughput screen"
+  ]
+ ],
+ "STAT1": [
+  [
+   932,
+   196012,
+   5134,
+   190878,
+   "The Scripps Research Institute Molecular Screening Center",
+   "Primary cell-based high throughput screening assay to measur"
+  ],
+  [
+   920,
+   196012,
+   695,
+   195317,
+   "The Scripps Research Institute Molecular Screening Center",
+   "Primary cell-based high throughput screening assay to measur"
+  ]
+ ],
+ "P4HB": [
+  [
+   588391,
+   348505,
+   181,
+   348324,
+   "Broad Institute",
+   "Turbidometric Biochemical  Primary HTS  to identify inhibito"
+  ]
+ ],
+ "ADRB2": [
+  [
+   504454,
+   339523,
+   1446,
+   338077,
+   "NMMLSC",
+   "HTS for Beta-2AR agonists via FAP method"
+  ],
+  [
+   492947,
+   331108,
+   80,
+   331028,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "qHTS assay of beta-arrestin-biased ligands of beta2-adrenerg"
+  ]
+ ],
+ "NCOA1": [
+  [
+   588354,
+   359483,
+   428,
+   359055,
+   "The Scripps Research Institute Molecular Screening Center",
+   "Luminescence-based cell-based primary high throughput screen"
+  ],
+  [
+   1051,
+   99367,
+   335,
+   99032,
+   "The Scripps Research Institute Molecular Screening Center",
+   "Measurement of TR-FRET detection format artefact in the scre"
+  ],
+  [
+   631,
+   196256,
+   811,
+   195445,
+   "The Scripps Research Institute Molecular Screening Center",
+   "Primary biochemical High Throughput Screening assay for agon"
+  ]
+ ],
+ "CBX1": [
+  [
+   540317,
+   387034,
+   2150,
+   384884,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "HTS for Inhibitors of HP1-beta Chromodomain Interactions wit"
+  ]
+ ],
+ "TRPV1": [
+  [
+   540277,
+   316974,
+   53,
+   316921,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "HTS Assay for Compounds that Act as Potentiators of the Vani"
+  ],
+  [
+   540275,
+   316974,
+   617,
+   316357,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "HTS Assay for Compounds that Act as Agonists of the Vanilloi"
+  ]
+ ],
+ "KPNB1": [
+  [
+   540263,
+   340951,
+   105,
+   340846,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "qHTS Assay for Inhibitors of Rango (Ran-regulated importin-b"
+  ],
+  [
+   540253,
+   340951,
+   242,
+   340709,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "qHTS Assay for Inhibitors of RanGTP induced Rango (Ran-regul"
+  ]
+ ],
+ "SNUPN": [
+  [
+   540263,
+   340951,
+   105,
+   340846,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "qHTS Assay for Inhibitors of Rango (Ran-regulated importin-b"
+  ],
+  [
+   540253,
+   340951,
+   242,
+   340709,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "qHTS Assay for Inhibitors of RanGTP induced Rango (Ran-regul"
+  ]
+ ],
+ "RAN": [
+  [
+   540253,
+   340951,
+   242,
+   340709,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "qHTS Assay for Inhibitors of RanGTP induced Rango (Ran-regul"
+  ]
+ ],
+ "PIN1": [
+  [
+   504891,
+   387567,
+   34,
+   387533,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "qHTS Assay to Find Inhibitors of Pin1"
+  ]
+ ],
+ "HTR5A": [
+  [
+   504692,
+   335461,
+   2039,
+   333422,
+   "The Scripps Research Institute Molecular Screening Center",
+   "Counterscreen for agonists of OPRM1-OPRD1 heterodimerization"
+  ],
+  [
+   504634,
+   335461,
+   279,
+   335182,
+   "The Scripps Research Institute Molecular Screening Center",
+   "Counterscreen for inverse agonists of OPRM1-OPRD1 heterodime"
+  ]
+ ],
+ "TSHR": [
+  [
+   504812,
+   329941,
+   674,
+   329267,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "Inverse Agonists of the Thyroid Stimulating Hormone Receptor"
+  ],
+  [
+   504810,
+   329941,
+   674,
+   329267,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "Antagonists of the Thyroid Stimulating Hormone Receptor: HTS"
+  ]
+ ],
+ "VDR": [
+  [
+   504847,
+   401152,
+   3735,
+   397417,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "Inhibitors of the vitamin D receptor (VDR): qHTS"
+  ]
+ ],
+ "RGS4": [
+  [
+   504845,
+   390220,
+   152,
+   390068,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "Inhibitors of Regulator of G Protein Signaling (RGS) 4: qHTS"
+  ],
+  [
+   463165,
+   305679,
+   1365,
+   304314,
+   "Johns Hopkins Ion Channel Center",
+   "Primary cell-based high-throughput screening assay for ident"
+  ],
+  [
+   463111,
+   305679,
+   2824,
+   302855,
+   "Johns Hopkins Ion Channel Center",
+   "Primary cell-based high-throughput screening assay for ident"
+  ],
+  [
+   1415,
+   218702,
+   711,
+   217991,
+   "NMMLSC",
+   "Multiplexed high-throughput screen for small molecule regula"
+  ]
+ ],
+ "CCT2": [
+  [
+   504842,
+   330046,
+   101,
+   329945,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "Inhibitors of TCP-1 ring complex (TRiC) of Methanococcus mar"
+  ]
+ ],
+ "TLR9": [
+  [
+   504734,
+   343700,
+   734,
+   342966,
+   "The Scripps Research Institute Molecular Screening Center",
+   "Fluorescence-based cell-based primary high throughput screen"
+  ]
+ ],
+ "HKDC1": [
+  [
+   493187,
+   340929,
+   190,
+   340739,
+   "Burnham Center for Chemical Genomics",
+   "uHTS Fluorescent assay for identification of activators of h"
+  ],
+  [
+   493160,
+   340929,
+   541,
+   340388,
+   "Burnham Center for Chemical Genomics",
+   "uHTS Fluorescent assay for identification of inhibitors of h"
+  ]
+ ],
+ "PRKACB": [
+  [
+   504700,
+   343700,
+   273,
+   343427,
+   "The Scripps Research Institute Molecular Screening Center",
+   "Fluorescence polarization-based biochemical primary high thr"
+  ]
+ ],
+ "PRKAR2B": [
+  [
+   504700,
+   343700,
+   273,
+   343427,
+   "The Scripps Research Institute Molecular Screening Center",
+   "Fluorescence polarization-based biochemical primary high thr"
+  ]
+ ],
+ "APAF1": [
+  [
+   489031,
+   331760,
+   1041,
+   330719,
+   "Burnham Center for Chemical Genomics",
+   "uHTS Fluorescent assay for identification of activators of A"
+  ],
+  [
+   489030,
+   331760,
+   2355,
+   329405,
+   "Burnham Center for Chemical Genomics",
+   "uHTS Fluorescent assay for identification of inhibitors of A"
+  ]
+ ],
+ "DRD1": [
+  [
+   504660,
+   364628,
+   3724,
+   360904,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "Allosteric Agonists of the Human D1 Dopamine Receptor: qHTS"
+  ],
+  [
+   504652,
+   359035,
+   11466,
+   347569,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "Antagonist of Human D 1 Dopamine Receptor: qHTS"
+  ],
+  [
+   504651,
+   360327,
+   129,
+   360198,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "Potentiators of Human D1 Dopamine Receptor: qHTS"
+  ]
+ ],
+ "NTSR1": [
+  [
+   493036,
+   331861,
+   557,
+   331304,
+   "Burnham Center for Chemical Genomics",
+   "Image-Based HTS for Selective Agonists for NTR1"
+  ]
+ ],
+ "ARRB1": [
+  [
+   504490,
+   338600,
+   1061,
+   337539,
+   "NMMLSC",
+   "Assay for Inhibitors of the beta-Arrestin-Adaptor Protein 2 "
+  ]
+ ],
+ "KEAP1": [
+  [
+   504523,
+   337116,
+   489,
+   336627,
+   "Broad Institute",
+   "Fluorescence polarization to screen for inhibitors that disr"
+  ]
+ ],
+ "ATG4B": [
+  [
+   504462,
+   340351,
+   1735,
+   338616,
+   "Burnham Center for Chemical Genomics",
+   "uHTS fluorescent assay for identification of inhibitors of A"
+  ]
+ ],
+ "GRK2": [
+  [
+   488847,
+   328051,
+   1924,
+   326127,
+   "NMMLSC",
+   "RNA aptamer-based HTS for inhibitors of GRK2"
+  ]
+ ],
+ "CACNA1H": [
+  [
+   449739,
+   104742,
+   4230,
+   100512,
+   "Vanderbilt High Throughput Screening Facility",
+   "Inhibitors of Cav3 T-type Calcium Channels: Primary Screen"
+  ]
+ ],
+ "ALOX15B": [
+  [
+   881,
+   108408,
+   610,
+   107798,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "qHTS Assay for Inhibitors of 15-hLO-2 (15-human lipoxygenase"
+  ]
+ ],
+ "F12": [
+  [
+   800,
+   217502,
+   649,
+   216853,
+   "PCMD",
+   "Factor XIIa 1536 HTS"
+  ],
+  [
+   701,
+   33069,
+   69,
+   33000,
+   "PCMD",
+   "Factor XIIa Single Well HTS"
+  ],
+  [
+   684,
+   62104,
+   94,
+   62010,
+   "PCMD",
+   "Factor XIIa Mixture HTS"
+  ]
+ ],
+ "EIF4G1": [
+  [
+   782,
+   217516,
+   801,
+   216715,
+   "Emory University Molecular Libraries Screening Center",
+   "uHTS for Small Molecule Inhibitors of Eukaryotic Translation"
+  ]
+ ],
+ "Eif4e": [
+  [
+   782,
+   217516,
+   801,
+   216715,
+   "Emory University Molecular Libraries Screening Center",
+   "uHTS for Small Molecule Inhibitors of Eukaryotic Translation"
+  ]
+ ],
+ "PTPN22": [
+  [
+   697,
+   96409,
+   103,
+   96306,
+   "Columbia University Molecular Screening Center",
+   "LYP Activators-an Autoimmunity Target - Primary screen"
+  ],
+  [
+   697,
+   96409,
+   103,
+   96306,
+   "Columbia University Molecular Screening Center",
+   "LYP Activators-an Autoimmunity Target - Primary screen"
+  ],
+  [
+   640,
+   96409,
+   199,
+   96210,
+   "Columbia University Molecular Screening Center",
+   "LYP Inhibitors-an Autoimmunity Target - Primary screen"
+  ],
+  [
+   640,
+   96409,
+   199,
+   96210,
+   "Columbia University Molecular Screening Center",
+   "LYP Inhibitors-an Autoimmunity Target - Primary screen"
+  ],
+  [
+   606,
+   51943,
+   5,
+   51938,
+   "Columbia University Molecular Screening Center",
+   "HTS for LYP Inhibitors-an Autoimmunity Target - Primary scre"
+  ],
+  [
+   606,
+   51943,
+   5,
+   51938,
+   "Columbia University Molecular Screening Center",
+   "HTS for LYP Inhibitors-an Autoimmunity Target - Primary scre"
+  ],
+  [
+   1779,
+   292483,
+   157,
+   292326,
+   "Burnham Center for Chemical Genomics",
+   "uHTS identification of small molecule inhibitors of LYP via "
+  ]
+ ],
+ "DAGLB": [
+  [
+   504411,
+   343700,
+   203,
+   343497,
+   "The Scripps Research Institute Molecular Screening Center",
+   "Fluorescence-based primary biochemical high throughput scree"
+  ]
+ ],
+ "BAZ2B": [
+  [
+   504333,
+   359824,
+   15779,
+   344045,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "qHTS Assay for Inhibitors of BAZ2B"
+  ]
+ ],
+ "KAT2A": [
+  [
+   504327,
+   387585,
+   817,
+   386768,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "qHTS Assay for Inhibitors of GCN5L2"
+  ]
+ ],
+ "TPM1": [
+  [
+   493244,
+   335460,
+   390,
+   335070,
+   "The Scripps Research Institute Molecular Screening Center",
+   "Fluorescence-based biochemical primary high throughput scree"
+  ],
+  [
+   493008,
+   335461,
+   801,
+   334660,
+   "The Scripps Research Institute Molecular Screening Center",
+   "Fluorescence-based biochemical primary high throughput scree"
+  ]
+ ],
+ "TNNC1": [
+  [
+   493244,
+   335460,
+   390,
+   335070,
+   "The Scripps Research Institute Molecular Screening Center",
+   "Fluorescence-based biochemical primary high throughput scree"
+  ],
+  [
+   493008,
+   335461,
+   801,
+   334660,
+   "The Scripps Research Institute Molecular Screening Center",
+   "Fluorescence-based biochemical primary high throughput scree"
+  ]
+ ],
+ "TNNI3": [
+  [
+   493244,
+   335460,
+   390,
+   335070,
+   "The Scripps Research Institute Molecular Screening Center",
+   "Fluorescence-based biochemical primary high throughput scree"
+  ],
+  [
+   493008,
+   335461,
+   801,
+   334660,
+   "The Scripps Research Institute Molecular Screening Center",
+   "Fluorescence-based biochemical primary high throughput scree"
+  ]
+ ],
+ "TNNT2": [
+  [
+   493244,
+   335460,
+   390,
+   335070,
+   "The Scripps Research Institute Molecular Screening Center",
+   "Fluorescence-based biochemical primary high throughput scree"
+  ],
+  [
+   493008,
+   335461,
+   801,
+   334660,
+   "The Scripps Research Institute Molecular Screening Center",
+   "Fluorescence-based biochemical primary high throughput scree"
+  ]
+ ],
+ "MTOR": [
+  [
+   493208,
+   43989,
+   342,
+   43647,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "Acumen qHTS Assay for Inhibitors of the mTORC1 Signaling Pat"
+  ]
+ ],
+ "CCR6": [
+  [
+   493098,
+   340929,
+   1656,
+   339273,
+   "Burnham Center for Chemical Genomics",
+   "uHTS identification of small molecule antagonists of the CCR"
+  ]
+ ],
+ "CTDSP1": [
+  [
+   493091,
+   340929,
+   2991,
+   337938,
+   "Burnham Center for Chemical Genomics",
+   "uHTS Colorimetric assay for identification of inhibitors of "
+  ]
+ ],
+ "IDE": [
+  [
+   493087,
+   335461,
+   245,
+   335216,
+   "The Scripps Research Institute Molecular Screening Center",
+   "Fluorescence polarization-based cell-based primary high thro"
+  ],
+  [
+   434962,
+   324858,
+   1316,
+   323542,
+   "The Scripps Research Institute Molecular Screening Center",
+   "Fluorescence polarization-based cell-based primary high thro"
+  ]
+ ],
+ "TRHR": [
+  [
+   493084,
+   364628,
+   651,
+   363977,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "qHTS for Small Molecule Agonists and Allosteric Enhancers of"
+  ],
+  [
+   493056,
+   364628,
+   2424,
+   362204,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "qHTS for Small Molecule Agonists and Allosteric Enhancers of"
+  ]
+ ],
+ "GPR35": [
+  [
+   2058,
+   292143,
+   153,
+   291990,
+   "Burnham Center for Chemical Genomics",
+   "Image-Based HTS for Selective Antagonists of GPR35"
+  ]
+ ],
+ "CBFB": [
+  [
+   1434,
+   218386,
+   1621,
+   216765,
+   "Burnham Center for Chemical Genomics",
+   "uHTS identification of compounds inhibiting the binding betw"
+  ],
+  [
+   1496,
+   215818,
+   993,
+   214825,
+   "Burnham Center for Chemical Genomics",
+   "uHTS identification of compounds inhibiting the binding betw"
+  ]
+ ],
+ "RUNX1": [
+  [
+   1434,
+   218386,
+   1621,
+   216765,
+   "Burnham Center for Chemical Genomics",
+   "uHTS identification of compounds inhibiting the binding betw"
+  ],
+  [
+   1496,
+   215818,
+   993,
+   214825,
+   "Burnham Center for Chemical Genomics",
+   "uHTS identification of compounds inhibiting the binding betw"
+  ]
+ ],
+ "NR4A1": [
+  [
+   748,
+   96416,
+   102,
+   96314,
+   "Burnham Center for Chemical Genomics",
+   "High Throughput Fluorescence Polarization Screen for Bcl-B P"
+  ]
+ ],
+ "MDM2": [
+  [
+   489028,
+   10058,
+   5580,
+   4478,
+   "Burnham Center for Chemical Genomics",
+   "Single concentration confirmation of uHTS for Inhibitors of "
+  ],
+  [
+   485346,
+   331760,
+   10029,
+   321731,
+   "Burnham Center for Chemical Genomics",
+   "uHTS for identification of Inhibitors of Mdm2/MdmX interacti"
+  ],
+  [
+   1230,
+   207898,
+   220,
+   207678,
+   "PCMD",
+   "E3 Ligase HTS_1536"
+  ]
+ ],
+ "MDM4": [
+  [
+   489028,
+   10058,
+   5580,
+   4478,
+   "Burnham Center for Chemical Genomics",
+   "Single concentration confirmation of uHTS for Inhibitors of "
+  ],
+  [
+   485346,
+   331760,
+   10029,
+   321731,
+   "Burnham Center for Chemical Genomics",
+   "uHTS for identification of Inhibitors of Mdm2/MdmX interacti"
+  ]
+ ],
+ "SENP7": [
+  [
+   434973,
+   331759,
+   4906,
+   326853,
+   "Burnham Center for Chemical Genomics",
+   "uHTS Luminescent assay for identification of inhibitors of S"
+  ]
+ ],
+ "NLRP3": [
+  [
+   2825,
+   330480,
+   1296,
+   329184,
+   "Burnham Center for Chemical Genomics",
+   "uHTS Luminescent assay for identification of inhibitors of N"
+  ]
+ ],
+ "ALPI": [
+  [
+   2544,
+   330480,
+   393,
+   330087,
+   "Burnham Center for Chemical Genomics",
+   "uHTS Luminescent assay for identification of inhibitors of h"
+  ],
+  [
+   2524,
+   330480,
+   537,
+   329943,
+   "Burnham Center for Chemical Genomics",
+   "uHTS Luminescent assay for identification of activators of h"
+  ]
+ ],
+ "APLNR": [
+  [
+   2521,
+   330480,
+   1062,
+   329418,
+   "Burnham Center for Chemical Genomics",
+   "uHTS identification of small molecule antagonists of the APJ"
+  ],
+  [
+   2520,
+   330436,
+   347,
+   330089,
+   "Burnham Center for Chemical Genomics",
+   "uHTS identification of small molecule agonists of the APJ  r"
+  ]
+ ],
+ "NLRP1": [
+  [
+   2071,
+   280148,
+   1717,
+   278431,
+   "Burnham Center for Chemical Genomics",
+   "Colorimetric  Assay for Inhibitors for NALP1"
+  ]
+ ],
+ "SAE1": [
+  [
+   2006,
+   291075,
+   1039,
+   290036,
+   "Burnham Center for Chemical Genomics",
+   "uHTS HTRF assay for identification of inhibitors of SUMOylat"
+  ]
+ ],
+ "UBA2": [
+  [
+   2006,
+   291075,
+   1039,
+   290036,
+   "Burnham Center for Chemical Genomics",
+   "uHTS HTRF assay for identification of inhibitors of SUMOylat"
+  ]
+ ],
+ "SENP6": [
+  [
+   2599,
+   330480,
+   5820,
+   324660,
+   "Burnham Center for Chemical Genomics",
+   "uHTS Luminescent assay for identification of inhibitors of S"
+  ]
+ ],
+ "GPR55": [
+  [
+   2013,
+   291817,
+   370,
+   291447,
+   "Burnham Center for Chemical Genomics",
+   "Image-Based HTS for Selective Antagonists for GPR55"
+  ],
+  [
+   1961,
+   292143,
+   140,
+   292003,
+   "Burnham Center for Chemical Genomics",
+   "Image-based HTS for Selective Agonists of GPR55"
+  ]
+ ],
+ "EIF4H": [
+  [
+   2012,
+   291075,
+   2746,
+   288329,
+   "Burnham Center for Chemical Genomics",
+   "uHTS fluorescence polarization assay for the identification "
+  ]
+ ],
+ "CASP3": [
+  [
+   463141,
+   326136,
+   350,
+   325786,
+   "The Scripps Research Institute Molecular Screening Center",
+   "Absorbance-based primary biochemical high throughput screeni"
+  ]
+ ],
+ "APOBEC3A": [
+  [
+   493011,
+   331861,
+   1373,
+   330488,
+   "Burnham Center for Chemical Genomics",
+   "uHTS identification of APOBEC3A DNA Deaminase Inhibitors via"
+  ]
+ ],
+ "TNFSF10": [
+  [
+   1443,
+   217187,
+   883,
+   216304,
+   "Burnham Center for Chemical Genomics",
+   "uHTS for the identification of compounds that potentiate TRA"
+  ]
+ ],
+ "PLEC": [
+  [
+   1817,
+   292483,
+   50,
+   292433,
+   "Burnham Center for Chemical Genomics",
+   "uHTS identification of small molecule antagonists of the bin"
+  ]
+ ],
+ "DUSP3": [
+  [
+   1992,
+   49840,
+   347,
+   49493,
+   "Burnham Center for Chemical Genomics",
+   "HTS Colorimetric assay for the identification of compounds t"
+  ],
+  [
+   1654,
+   291165,
+   1524,
+   289641,
+   "Burnham Center for Chemical Genomics",
+   "uHTS absorbance assay for the identification of compounds th"
+  ]
+ ],
+ "CTNNB1": [
+  [
+   1665,
+   193658,
+   587,
+   193071,
+   "Burnham Center for Chemical Genomics",
+   "High Throughput Imaging Assay for Beta-Catenin"
+  ]
+ ],
+ "NOD1": [
+  [
+   1578,
+   289584,
+   3000,
+   286584,
+   "Burnham Center for Chemical Genomics",
+   "uHTS luminescence assay for the identification of compounds "
+  ]
+ ],
+ "PHOSPHO1": [
+  [
+   1565,
+   288481,
+   3164,
+   285317,
+   "Burnham Center for Chemical Genomics",
+   "uHTS absorbance assay for the identification of compounds th"
+  ]
+ ],
+ "ITGAM": [
+  [
+   1499,
+   92690,
+   67,
+   92623,
+   "Burnham Center for Chemical Genomics",
+   "HTS identification of compounds that enhance the binding of "
+  ],
+  [
+   1497,
+   92523,
+   501,
+   92022,
+   "Burnham Center for Chemical Genomics",
+   "HTS identification of compounds inhibiting the binding of CD"
+  ]
+ ],
+ "ITGB2": [
+  [
+   1499,
+   92690,
+   67,
+   92623,
+   "Burnham Center for Chemical Genomics",
+   "HTS identification of compounds that enhance the binding of "
+  ],
+  [
+   1497,
+   92523,
+   501,
+   92022,
+   "Burnham Center for Chemical Genomics",
+   "HTS identification of compounds inhibiting the binding of CD"
+  ]
+ ],
+ "TSG101": [
+  [
+   493005,
+   336728,
+   2,
+   336726,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "qHTS Assay for Iinhibitors of HIV-1 Budding by Blocking the "
+  ]
+ ],
+ "SLC5A7": [
+  [
+   488977,
+   306595,
+   1511,
+   305084,
+   "Johns Hopkins Ion Channel Center",
+   "Primary cell-based screen for identification of compounds th"
+  ],
+  [
+   488975,
+   306595,
+   2634,
+   303961,
+   "Johns Hopkins Ion Channel Center",
+   "Primary cell-based screen for identification of compounds th"
+  ]
+ ],
+ "PAFAH1B3": [
+  [
+   492972,
+   335461,
+   930,
+   334531,
+   "The Scripps Research Institute Molecular Screening Center",
+   "Fluorescence polarization-based primary biochemical high thr"
+  ]
+ ],
+ "PAFAH2": [
+  [
+   492956,
+   335461,
+   3326,
+   332135,
+   "The Scripps Research Institute Molecular Screening Center",
+   "Fluorescence polarization-based primary biochemical high thr"
+  ]
+ ],
+ "PAFAH1B2": [
+  [
+   492953,
+   335461,
+   4161,
+   331300,
+   "The Scripps Research Institute Molecular Screening Center",
+   "Fluorescence polarization-based primary biochemical high thr"
+  ]
+ ],
+ "KCNQ1": [
+  [
+   2648,
+   305679,
+   1082,
+   304597,
+   "Johns Hopkins Ion Channel Center",
+   "Primary cell-based high-throughput screening assay for ident"
+  ],
+  [
+   2642,
+   305679,
+   3880,
+   301799,
+   "Johns Hopkins Ion Channel Center",
+   "Primary cell-based high-throughput screening assay for ident"
+  ]
+ ],
+ "CDK5R1": [
+  [
+   488839,
+   334758,
+   33,
+   334725,
+   "Broad Institute",
+   "Development of CDK5 inhibitors   Measured in Biochemical Sys"
+  ]
+ ],
+ "EYA2": [
+  [
+   488837,
+   332387,
+   21,
+   332366,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "qHTS Assay for Inhibitors of the Phosphatase Activity of Eya"
+  ]
+ ],
+ "GFER": [
+  [
+   485317,
+   288803,
+   10859,
+   277944,
+   "Broad Institute",
+   "HTS-Luminescent assay for inhibitors of ALR by detection of "
+  ]
+ ],
+ "Apba1": [
+  [
+   2073,
+   292483,
+   567,
+   291916,
+   "Burnham Center for Chemical Genomics",
+   "Homogeneous Time-Resolved Fluorescence Resonance Energy Tran"
+  ]
+ ],
+ "CACNA1B": [
+  [
+   2073,
+   292483,
+   567,
+   291916,
+   "Burnham Center for Chemical Genomics",
+   "Homogeneous Time-Resolved Fluorescence Resonance Energy Tran"
+  ]
+ ],
+ "L3MBTL1": [
+  [
+   485360,
+   225505,
+   1495,
+   224010,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "qHTS Assay for the Inhibitors of L3MBTL1"
+  ]
+ ],
+ "ATM": [
+  [
+   485349,
+   322704,
+   619,
+   322085,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "qHTS Assay for Identifying a Potential Treatment of Ataxia-T"
+  ]
+ ],
+ "NPC1": [
+  [
+   485313,
+   321376,
+   7586,
+   313790,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "qHTS Assay for NPC1 Promoter Activators"
+  ]
+ ],
+ "UBE2N": [
+  [
+   485273,
+   330481,
+   1540,
+   328941,
+   "Burnham Center for Chemical Genomics",
+   "uHTS identification of UBC13 Polyubiquitin Inhibitors via a "
+  ]
+ ],
+ "POLB": [
+  [
+   485314,
+   337903,
+   4522,
+   333381,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "qHTS Assay for Inhibitors of DNA Polymerase Beta"
+  ]
+ ],
+ "RAB9A": [
+  [
+   485297,
+   321297,
+   9143,
+   312154,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "qHTS Assay for Rab9 Promoter Activators"
+  ]
+ ],
+ "DLD": [
+  [
+   1229,
+   194226,
+   11,
+   194215,
+   "Burnham Center for Chemical Genomics",
+   "uHTS Identification of Diaphorase Activators and Chemical Re"
+  ],
+  [
+   1217,
+   194226,
+   1342,
+   192884,
+   "Burnham Center for Chemical Genomics",
+   "uHTS Identification of Diaphorase Inhibitors and Chemcical O"
+  ]
+ ],
+ "MPI": [
+  [
+   1220,
+   194226,
+   1288,
+   192938,
+   "Burnham Center for Chemical Genomics",
+   "HTS identification of compounds inhibiting phosphomannose is"
+  ],
+  [
+   1216,
+   194226,
+   656,
+   193570,
+   "Burnham Center for Chemical Genomics",
+   "HTS identification of compounds activating phosphomannose is"
+  ],
+  [
+   1214,
+   194226,
+   11,
+   194215,
+   "Burnham Center for Chemical Genomics",
+   "HTS identification of compounds activating phosphomannose is"
+  ],
+  [
+   1209,
+   194226,
+   814,
+   193412,
+   "Burnham Center for Chemical Genomics",
+   "HTS identification of compounds inhibiting phosphomannose is"
+  ]
+ ],
+ "KMT2A": [
+  [
+   2662,
+   294978,
+   110,
+   294868,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "qHTS Fluorescence Polarization Assay for Inhibitors of MLL C"
+  ],
+  [
+   1768,
+   266676,
+   615,
+   266061,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "qHTS Assay for Inhibitors Targeting the Menin-MLL Interactio"
+  ]
+ ],
+ "PADI4": [
+  [
+   485272,
+   326134,
+   1334,
+   324800,
+   "The Scripps Research Institute Molecular Screening Center",
+   "Fluorescence polarization-based primary biochemical high thr"
+  ]
+ ],
+ "HCRTR1": [
+  [
+   485270,
+   326136,
+   5750,
+   320386,
+   "The Scripps Research Institute Molecular Screening Center",
+   "FRET-based cell-based primary high throughput screening assa"
+  ],
+  [
+   434989,
+   326136,
+   1389,
+   324747,
+   "The Scripps Research Institute Molecular Screening Center",
+   "Fluorescence-based cell-based primary high throughput screen"
+  ]
+ ],
+ "USP2": [
+  [
+   463254,
+   331108,
+   41,
+   331067,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "qHTS Assay for Inhibitors of Ubiquitin-specific Protease USP"
+  ],
+  [
+   927,
+   59724,
+   64,
+   59660,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "qHTS Assay for Inhibitors of Ubiquitin-specific Protease USP"
+  ]
+ ],
+ "ALPL": [
+  [
+   1136,
+   195624,
+   5,
+   195619,
+   "Burnham Center for Chemical Genomics",
+   "uHTS identification of compounds activating TNAP at a high c"
+  ],
+  [
+   1135,
+   195624,
+   66,
+   195558,
+   "Burnham Center for Chemical Genomics",
+   "uHTS identification of compounds inhibiting TNAP at a high c"
+  ],
+  [
+   1012,
+   195634,
+   518,
+   195116,
+   "Burnham Center for Chemical Genomics",
+   "uHTS identification of TNAP inhibitors in the absence of pho"
+  ],
+  [
+   1001,
+   195632,
+   51,
+   195581,
+   "Burnham Center for Chemical Genomics",
+   "uHTS identification of compounds activating TNAP in the abse"
+  ],
+  [
+   813,
+   64394,
+   8,
+   64386,
+   "Burnham Center for Chemical Genomics",
+   "HTS identification of compounds activating TNAP at intermedi"
+  ],
+  [
+   518,
+   64394,
+   54,
+   64340,
+   "Burnham Center for Chemical Genomics",
+   "TNAP luminescent HTS assay"
+  ]
+ ],
+ "CYP2C19": [
+  [
+   1025,
+   95867,
+   1,
+   95866,
+   "Burnham Center for Chemical Genomics",
+   "HTS Assay for Activators of Cytochrome P450 2A19"
+  ],
+  [
+   778,
+   95867,
+   20295,
+   75572,
+   "Burnham Center for Chemical Genomics",
+   "CYP2C19 Assay"
+  ],
+  [
+   899,
+   10320,
+   1964,
+   8356,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "qHTS Assay for Inhibitors and Substrates of Cytochrome P450 "
+  ],
+  [
+   1851,
+   17143,
+   11082,
+   6061,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "Cytochrome panel assay with activity outcomes"
+  ]
+ ],
+ "CYP2C9": [
+  [
+   1024,
+   95868,
+   1368,
+   94500,
+   "Burnham Center for Chemical Genomics",
+   "HTS Assay for Activators of Cytochrome P450 2A9"
+  ],
+  [
+   777,
+   95868,
+   18731,
+   77137,
+   "Burnham Center for Chemical Genomics",
+   "CYP2C9 Assay"
+  ],
+  [
+   883,
+   10320,
+   1327,
+   8993,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "qHTS Assay for Inhibitors and Substrates of Cytochrome P450 "
+  ],
+  [
+   1851,
+   17143,
+   11082,
+   6061,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "Cytochrome panel assay with activity outcomes"
+  ]
+ ],
+ "MAP1LC3A": [
+  [
+   463193,
+   194560,
+   1904,
+   192656,
+   "University of Pittsburgh Molecular Library Screening Center",
+   "High-content cell-based screening for modulators of autophag"
+  ]
+ ],
+ "ALPG": [
+  [
+   696,
+   95739,
+   1178,
+   94561,
+   "Burnham Center for Chemical Genomics",
+   "Luminescent assay for HTS discovery of chemical activators o"
+  ],
+  [
+   690,
+   95864,
+   82,
+   95782,
+   "Burnham Center for Chemical Genomics",
+   "Luminescent assay for HTS discovery of chemical inhibitors o"
+  ]
+ ],
+ "HSPA8": [
+  [
+   568,
+   82559,
+   2,
+   82557,
+   "Burnham Center for Chemical Genomics",
+   "High Throughput Screening Assay for Hsc70 Inhibitors"
+  ],
+  [
+   568,
+   82559,
+   2,
+   82557,
+   "Burnham Center for Chemical Genomics",
+   "High Throughput Screening Assay for Hsc70 Inhibitors"
+  ]
+ ],
+ "PTPN7": [
+  [
+   521,
+   114391,
+   728,
+   113663,
+   "Burnham Center for Chemical Genomics",
+   "HTS Discovery of Chemical Inhibitors of HePTP, a Leukemia Ta"
+  ]
+ ],
+ "FURIN": [
+  [
+   463115,
+   220335,
+   134,
+   220201,
+   "University of Pittsburgh Molecular Library Screening Center",
+   "High throughput fluorescence intensity-based biochemical ass"
+  ]
+ ],
+ "PLA2G7": [
+  [
+   463082,
+   326136,
+   4934,
+   321202,
+   "The Scripps Research Institute Molecular Screening Center",
+   "Fluorescence polarization-based primary biochemical high thr"
+  ]
+ ],
+ "MMP13": [
+  [
+   570,
+   64925,
+   46,
+   64879,
+   "The Scripps Research Institute Molecular Screening Center",
+   "Primary biochemical high-throughput screening assay for inhi"
+  ]
+ ],
+ "SLC6A3": [
+  [
+   449768,
+   108419,
+   1416,
+   107003,
+   "Vanderbilt High Throughput Screening Facility",
+   "High Throughput Screening for Cocaine Antagonists: Primary S"
+  ]
+ ],
+ "ITGA4": [
+  [
+   2557,
+   327000,
+   646,
+   326354,
+   "NMMLSC",
+   "HTS for Identification of VLA-4 Allosteric Modulators from M"
+  ],
+  [
+   576,
+   23785,
+   146,
+   23639,
+   "NMMLSC",
+   "Auto-fluorescence of compounds effecting screening of VLA-4 "
+  ],
+  [
+   529,
+   23786,
+   48,
+   23738,
+   "NMMLSC",
+   "Allosteric Antagonists for the VLA-4 Integrin"
+  ],
+  [
+   528,
+   23786,
+   2,
+   23784,
+   "NMMLSC",
+   "Allosteric Agonists for the VLA-4 Integrin"
+  ]
+ ],
+ "CASP1": [
+  [
+   900,
+   75028,
+   21,
+   75007,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "qHTS Assay for Allosteric/Competitive Inhibitors of Caspase-"
+  ]
+ ],
+ "CASP7": [
+  [
+   889,
+   74940,
+   15,
+   74925,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "qHTS Assay for Allosteric/Competitive Inhibitors of Caspase-"
+  ]
+ ],
+ "MAPK1": [
+  [
+   995,
+   72004,
+   711,
+   71293,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "qHTS Assay for Inhibitors of the ERK Signaling Pathway using"
+  ],
+  [
+   1454,
+   133385,
+   548,
+   132837,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "qHTS Assay for Inhibitors of the ERK Signaling Pathway using"
+  ]
+ ],
+ "HBB": [
+  [
+   925,
+   65077,
+   41,
+   65036,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "qHTS Assay for Modulators of Hemoglobin Beta Chain Splicing"
+  ]
+ ],
+ "HIF1A": [
+  [
+   915,
+   11410,
+   456,
+   10954,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "qHTS Assay for Identification of Small Molecule Antagonists "
+  ],
+  [
+   914,
+   11410,
+   223,
+   11187,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "qHTS Assay for Identification of Small Molecule Agonists for"
+  ]
+ ],
+ "CYP2D6": [
+  [
+   891,
+   10320,
+   1776,
+   8544,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "qHTS Assay for Inhibitors and Substrates of Cytochrome P450 "
+  ],
+  [
+   1851,
+   17143,
+   11082,
+   6061,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "Cytochrome panel assay with activity outcomes"
+  ]
+ ],
+ "ALOX15": [
+  [
+   887,
+   74290,
+   1054,
+   73236,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "qHTS Assay for Inhibitors of 15-hLO (15-human lipoxygenase)"
+  ]
+ ],
+ "CYP3A4": [
+  [
+   885,
+   14155,
+   168,
+   13987,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "qHTS Assay for Activators of Cytochrome P450 3A4"
+  ],
+  [
+   884,
+   14155,
+   3571,
+   10584,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "qHTS Assay for Inhibitors and Substrates of Cytochrome P450 "
+  ],
+  [
+   1851,
+   17143,
+   11082,
+   6061,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "Cytochrome panel assay with activity outcomes"
+  ]
+ ],
+ "GSTO1": [
+  [
+   1974,
+   302755,
+   3207,
+   299548,
+   "The Scripps Research Institute Molecular Screening Center",
+   "Fluorescence polarization-based counterscreen for RBBP9 inhi"
+  ]
+ ],
+ "RBBP9": [
+  [
+   1515,
+   218117,
+   445,
+   217672,
+   "The Scripps Research Institute Molecular Screening Center",
+   "Primary biochemical high throughput screening assay to ident"
+  ]
+ ],
+ "S1PR4": [
+  [
+   1510,
+   218117,
+   569,
+   217548,
+   "The Scripps Research Institute Molecular Screening Center",
+   "Primary Cell-Based Assay to Identify Antagonists of the Sphi"
+  ],
+  [
+   1509,
+   218117,
+   771,
+   217346,
+   "The Scripps Research Institute Molecular Screening Center",
+   "Primary Cell-Based Assay to Identify Agonists of the Sphingo"
+  ]
+ ],
+ "VCP": [
+  [
+   1481,
+   218117,
+   925,
+   217192,
+   "The Scripps Research Institute Molecular Screening Center",
+   "Primary biochemical high-throughput screening assay to measu"
+  ]
+ ],
+ "MCOLN3": [
+  [
+   1448,
+   218117,
+   632,
+   217485,
+   "The Scripps Research Institute Molecular Screening Center",
+   "Primary cell-based high-throughput screening assay to identi"
+  ]
+ ],
+ "JAK2": [
+  [
+   1446,
+   218117,
+   2401,
+   215716,
+   "The Scripps Research Institute Molecular Screening Center",
+   "Primary cell-based high throughput assay for inhibitors of t"
+  ]
+ ],
+ "EIF2AK3": [
+  [
+   1416,
+   218117,
+   370,
+   217747,
+   "The Scripps Research Institute Molecular Screening Center",
+   "Primary cell-based high-throughput screening assay to measur"
+  ]
+ ],
+ "NPY1R": [
+  [
+   1304,
+   218117,
+   800,
+   217317,
+   "The Scripps Research Institute Molecular Screening Center",
+   "Primary cell-based high-throughput screening assay for poten"
+  ],
+  [
+   1040,
+   196255,
+   1990,
+   194265,
+   "The Scripps Research Institute Molecular Screening Center",
+   "Primary cell-based high-throughput screening assay for antag"
+  ]
+ ],
+ "GALR2": [
+  [
+   828,
+   140109,
+   548,
+   139561,
+   "The Scripps Research Institute Molecular Screening Center",
+   "Primary cell-based high-throughput screening assay to identi"
+  ],
+  [
+   803,
+   140109,
+   678,
+   139431,
+   "The Scripps Research Institute Molecular Screening Center",
+   "Primary cell-based high-throughput screening assay to identi"
+  ]
+ ],
+ "NPY2R": [
+  [
+   793,
+   140109,
+   1385,
+   138724,
+   "The Scripps Research Institute Molecular Screening Center",
+   "Primary cell based high-throughput screening assay for antag"
+  ],
+  [
+   1359,
+   218117,
+   971,
+   217146,
+   "The Scripps Research Institute Molecular Screening Center",
+   "Primary cell-based high-throughput screening assay for poten"
+  ]
+ ],
+ "GBA1": [
+  [
+   784,
+   29549,
+   131,
+   29418,
+   "The Scripps Research Institute Molecular Screening Center",
+   "Primary Cell Based High Throughput Screening Assay for Enhan"
+  ],
+  [
+   2101,
+   326770,
+   299,
+   326471,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "qHTS Assay for Inhibitors and Activators of N370S glucocereb"
+  ]
+ ],
+ "AVPR1A": [
+  [
+   2797,
+   324858,
+   815,
+   324043,
+   "The Scripps Research Institute Molecular Screening Center",
+   "Counterscreen for Oxytocin Receptor (OXTR) agonists: Fluores"
+  ]
+ ],
+ "PREPL": [
+  [
+   2751,
+   324858,
+   2222,
+   322636,
+   "The Scripps Research Institute Molecular Screening Center",
+   "Fluorescence polarization-based primary biochemical high thr"
+  ]
+ ],
+ "OXTR": [
+  [
+   2445,
+   324858,
+   199,
+   324659,
+   "The Scripps Research Institute Molecular Screening Center",
+   "Fluorescence-based primary cell-based high throughput screen"
+  ],
+  [
+   2435,
+   324858,
+   1044,
+   323814,
+   "The Scripps Research Institute Molecular Screening Center",
+   "Fluorescence-based primary cell-based high throughput screen"
+  ]
+ ],
+ "PPME1": [
+  [
+   2291,
+   16000,
+   73,
+   15927,
+   "The Scripps Research Institute Molecular Screening Center",
+   "Fluorescence polarization-based Maybridge primary biochemica"
+  ],
+  [
+   2130,
+   315101,
+   1683,
+   313418,
+   "The Scripps Research Institute Molecular Screening Center",
+   "Fluorescence polarization-based primary biochemical high thr"
+  ]
+ ],
+ "PPP1CA": [
+  [
+   2235,
+   315101,
+   2846,
+   312255,
+   "The Scripps Research Institute Molecular Screening Center",
+   "Counterscreen for inhibitors of PP5: fluorescence-based bioc"
+  ]
+ ],
+ "LYPLA1": [
+  [
+   2174,
+   315101,
+   499,
+   314602,
+   "The Scripps Research Institute Molecular Screening Center",
+   "Counterscreen for PME1 inhibitors: fluorescence polarization"
+  ]
+ ],
+ "BCL2L1": [
+  [
+   2129,
+   315100,
+   2201,
+   312899,
+   "The Scripps Research Institute Molecular Screening Center",
+   "Primary biochemical high throughput screening assay to ident"
+  ],
+  [
+   1007,
+   194920,
+   82,
+   194838,
+   "NMMLSC",
+   "Multiplexed high-throughput screen for small molecule regula"
+  ]
+ ],
+ "MCL1": [
+  [
+   2057,
+   315100,
+   2141,
+   312959,
+   "The Scripps Research Institute Molecular Screening Center",
+   "Fluorescence polarization-based primary biochemical high thr"
+  ],
+  [
+   1009,
+   194920,
+   196,
+   194724,
+   "NMMLSC",
+   "Multiplexed high-throughput screen for small molecule regula"
+  ],
+  [
+   1022,
+   217515,
+   3336,
+   214179,
+   "Emory University Molecular Libraries Screening Center",
+   "uHTS of Mcl-1/Noxa interaction inhibitors"
+  ],
+  [
+   1021,
+   218788,
+   2130,
+   216658,
+   "Emory University Molecular Libraries Screening Center",
+   "uHTS of Mcl-1/Bid interaction inhibitors"
+  ]
+ ],
+ "PPP5C": [
+  [
+   1987,
+   315101,
+   564,
+   314537,
+   "The Scripps Research Institute Molecular Screening Center",
+   "Fluorescence-based primary biochemical high throughput scree"
+  ]
+ ],
+ "HSP90AA1": [
+  [
+   1789,
+   290893,
+   2651,
+   288242,
+   "The Scripps Research Institute Molecular Screening Center",
+   "Luminescence-based primary biochemical high throughput scree"
+  ],
+  [
+   429,
+   63918,
+   223,
+   63695,
+   "Emory University Molecular Libraries Screening Center",
+   "HTS for Tumor Hsp90 Inhibitors"
+  ]
+ ],
+ "WEE1": [
+  [
+   1321,
+   218117,
+   2616,
+   215501,
+   "The Scripps Research Institute Molecular Screening Center",
+   "Primary Cell-based High Throughput Screening Assay for Inhib"
+  ]
+ ],
+ "S1PR3": [
+  [
+   485,
+   169238,
+   462,
+   168776,
+   "The Scripps Research Institute Molecular Screening Center",
+   "Primary HTS Assay for S1P3 Antagonists"
+  ],
+  [
+   373,
+   59805,
+   62,
+   59743,
+   "The Scripps Research Institute Molecular Screening Center",
+   "S1P3 Agonist Primary HTS and Confirmation Assays"
+  ]
+ ],
+ "NOTCH1": [
+  [
+   434982,
+   15360,
+   61,
+   15299,
+   "The Scripps Research Institute Molecular Screening Center",
+   "Cell-based luminescence-based Maybridge primary high through"
+  ]
+ ],
+ "GSK3B": [
+  [
+   2097,
+   302503,
+   116,
+   302387,
+   "Broad Institute",
+   "Cell-Free Homogeneous Primary HTS to Identify Inhibitors of "
+  ]
+ ],
+ "ABCB1": [
+  [
+   1326,
+   193717,
+   130,
+   193587,
+   "NMMLSC",
+   "High-throughput multiplex screening for ABC transporter inhi"
+  ]
+ ],
+ "GAPDH": [
+  [
+   2472,
+   291445,
+   1950,
+   289495,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "qHTS Assay for Inhibitors of Fructose-1,6-bisphosphate Aldol"
+  ]
+ ],
+ "GSK3A": [
+  [
+   2650,
+   315508,
+   318,
+   315190,
+   "Broad Institute",
+   "Luminescence Cell-Free  Homogenous Primary HTS to Identify I"
+  ]
+ ],
+ "HDAC3": [
+  [
+   2718,
+   318388,
+   485,
+   317903,
+   "Broad Institute",
+   "Fluorescence Cell-Free Homogeneous Primary HTS to Identify I"
+  ]
+ ],
+ "MBNL1": [
+  [
+   2675,
+   279988,
+   100,
+   279888,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "qHTS Assay for Inhibitors of MBNL1-poly(CUG) RNA binding"
+  ]
+ ],
+ "STK33": [
+  [
+   2661,
+   321908,
+   235,
+   321673,
+   "Broad Institute",
+   "Luminescence Cell-Free  Homogenous Primary HTS to Identify I"
+  ],
+  [
+   2330,
+   37420,
+   2817,
+   34603,
+   "Broad Institute",
+   "Luminescence Cell-Based Primary HTS to Identify Inhibitors o"
+  ]
+ ],
+ "BLM": [
+  [
+   2528,
+   354860,
+   697,
+   354163,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "qHTS Assay for Inhibitors of Bloom's syndrome helicase (BLM)"
+  ]
+ ],
+ "BCL2L11": [
+  [
+   2465,
+   23680,
+   8,
+   23672,
+   "Broad Institute",
+   "Luminescence Cell-Based Primary HTS to Identify Compounds wh"
+  ],
+  [
+   2462,
+   325733,
+   216,
+   325517,
+   "Broad Institute",
+   "Luminescence Cell-Based Primary HTS to Identify Inhibitors o"
+  ]
+ ],
+ "Itgal": [
+  [
+   2052,
+   326382,
+   221,
+   326161,
+   "NMMLSC",
+   "HTS for developing T Cell Immune Modulators"
+  ]
+ ],
+ "HPGD": [
+  [
+   894,
+   150839,
+   6496,
+   144343,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "qHTS Assay for Inhibitors of HPGD (15-Hydroxyprostaglandin D"
+  ]
+ ],
+ "PTBP1": [
+  [
+   2417,
+   139740,
+   4338,
+   135402,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "High Content Assay for Compounds that inhibit the Assembly o"
+  ]
+ ],
+ "GAA": [
+  [
+   2242,
+   199303,
+   715,
+   198588,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "qHTS Assay for Activators of Human alpha-Glucosidase as a Po"
+  ],
+  [
+   1466,
+   199303,
+   10,
+   199293,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "qHTS Assay for Inhibitors of Human alpha-Glucosidase as a Po"
+  ],
+  [
+   2112,
+   236748,
+   16,
+   236732,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "qHTS Assay for Inhibitors and Activators of Human alpha-Gluc"
+  ],
+  [
+   2100,
+   304269,
+   1169,
+   303100,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "qHTS Assay for Inhibitors and Activators of Human alpha-Gluc"
+  ]
+ ],
+ "TUBB": [
+  [
+   2205,
+   195853,
+   1625,
+   194228,
+   "University of Pittsburgh Molecular Library Screening Center",
+   "HCS assay for microtubule stabilizers"
+  ]
+ ],
+ "KCNJ1": [
+  [
+   1918,
+   125296,
+   2464,
+   122832,
+   "Vanderbilt High Throughput Screening Facility",
+   "High throughput discovery of novel modulators of ROMK K+ cha"
+  ]
+ ],
+ "GLA": [
+  [
+   2107,
+   239498,
+   19,
+   239479,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "qHTS Assay for Inhibitors and Activators of Human alpha-Gala"
+  ]
+ ],
+ "HRAS": [
+  [
+   759,
+   194653,
+   267,
+   194386,
+   "NMMLSC",
+   "HTS to identify specific small molecule inhibitors of Ras an"
+  ]
+ ],
+ "RAC1": [
+  [
+   757,
+   194655,
+   521,
+   194134,
+   "NMMLSC",
+   "HTS to identify specific small molecule inhibitors of Ras an"
+  ],
+  [
+   764,
+   194653,
+   219,
+   194434,
+   "NMMLSC",
+   "HTS to identify specific small molecule inhibitors of Ras an"
+  ]
+ ],
+ "RGS12": [
+  [
+   880,
+   234161,
+   1029,
+   233132,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "qHTS Assay for Inhibitors of RGS12 GoLoco Motif Activity (Re"
+  ]
+ ],
+ "GNAI1": [
+  [
+   880,
+   234161,
+   1029,
+   233132,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "qHTS Assay for Inhibitors of RGS12 GoLoco Motif Activity (Re"
+  ]
+ ],
+ "NPBWR1": [
+  [
+   1861,
+   290893,
+   3132,
+   287761,
+   "The Scripps Research Institute Molecular Screening Center",
+   "Fluorescence-based primary cell-based high throughput screen"
+  ]
+ ],
+ "CYP1A2": [
+  [
+   1851,
+   17143,
+   11082,
+   6061,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "Cytochrome panel assay with activity outcomes"
+  ]
+ ],
+ "KLF5": [
+  [
+   1700,
+   290893,
+   672,
+   290221,
+   "The Scripps Research Institute Molecular Screening Center",
+   "Primary cell-based high throughput screening assay to identi"
+  ]
+ ],
+ "NPSR1": [
+  [
+   1461,
+   221370,
+   2314,
+   219056,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "qHTS Assay for Antagonists of the Neuropeptide S Receptor: c"
+  ]
+ ],
+ "NOX1": [
+  [
+   1792,
+   16000,
+   130,
+   15870,
+   "The Scripps Research Institute Molecular Screening Center",
+   "Luminescence-based primary cell-based high throughput screen"
+  ]
+ ],
+ "MEN1": [
+  [
+   1768,
+   266676,
+   615,
+   266061,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "qHTS Assay for Inhibitors Targeting the Menin-MLL Interactio"
+  ]
+ ],
+ "RELA": [
+  [
+   1239,
+   193297,
+   3101,
+   190196,
+   "SRMLSC",
+   "High Throughput Screen to Identify Compounds that increase e"
+  ],
+  [
+   438,
+   12277,
+   60,
+   12217,
+   "Columbia University Molecular Screening Center",
+   "Cellular assay for TNF alpha induced NFkappaB translocation"
+  ]
+ ],
+ "MAP4K2": [
+  [
+   1531,
+   289866,
+   3285,
+   286581,
+   "NMMLSC",
+   "Multiplex HTS Assay for Inhibitors of MEK Kinase PB1 Domains"
+  ],
+  [
+   1530,
+   289939,
+   1006,
+   288933,
+   "NMMLSC",
+   "Multiplex HTS Assay for Inhibitors of MEK Kinase PB1 Domains"
+  ]
+ ],
+ "MAP3K3": [
+  [
+   1529,
+   289974,
+   4159,
+   285815,
+   "NMMLSC",
+   "Multiplex HTS Assay for Inhibitors of MEK Kinase PB1 Domains"
+  ]
+ ],
+ "LMNA": [
+  [
+   1487,
+   198098,
+   27,
+   198071,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "qHTS Assay for Modulators of Lamin A Splicing"
+  ]
+ ],
+ "THRB": [
+  [
+   1479,
+   282587,
+   816,
+   281771,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "Total Fluorescence Counterscreen for Inhibitors of the Inter"
+  ],
+  [
+   1469,
+   282587,
+   183,
+   282404,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "qHTS for Inhibitors of the Interaction of Thyroid Hormone Re"
+  ]
+ ],
+ "MAPT": [
+  [
+   1468,
+   275712,
+   1071,
+   274641,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "qHTS for Inhibitors of Tau Fibril Formation, Fluorescence Po"
+  ],
+  [
+   1460,
+   271676,
+   5825,
+   265851,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "qHTS for Inhibitors of Tau Fibril Formation, Thioflavin T Bi"
+  ],
+  [
+   596,
+   70699,
+   1413,
+   69286,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "qHTS Assay for Tau Filament Binding"
+  ]
+ ],
+ "SMN2": [
+  [
+   1458,
+   211511,
+   5854,
+   205657,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "qHTS Assay for Enhancers of SMN2 Splice Variant Expression"
+  ]
+ ],
+ "SLC12A5": [
+  [
+   1456,
+   189275,
+   4127,
+   185148,
+   "Vanderbilt High Throughput Screening Facility",
+   "Identification of Novel Modulators of Cl- dependent Transpor"
+  ]
+ ],
+ "RAD51": [
+  [
+   1385,
+   198479,
+   169,
+   198310,
+   "PCMD",
+   "Homologous recombination - Rad 51"
+  ]
+ ],
+ "GNAO1": [
+  [
+   1441,
+   218702,
+   826,
+   217876,
+   "NMMLSC",
+   "Multiplexed high-throughput screen for small molecule regula"
+  ],
+  [
+   1439,
+   218702,
+   770,
+   217932,
+   "NMMLSC",
+   "Multiplexed high-throughput screen for small molecule regula"
+  ],
+  [
+   1423,
+   218702,
+   750,
+   217952,
+   "NMMLSC",
+   "Multiplexed high-throughput screen for small molecule regula"
+  ],
+  [
+   1415,
+   218702,
+   711,
+   217991,
+   "NMMLSC",
+   "Multiplexed high-throughput screen for small molecule regula"
+  ]
+ ],
+ "RGS16": [
+  [
+   1441,
+   218702,
+   826,
+   217876,
+   "NMMLSC",
+   "Multiplexed high-throughput screen for small molecule regula"
+  ]
+ ],
+ "RGS7": [
+  [
+   1439,
+   218702,
+   770,
+   217932,
+   "NMMLSC",
+   "Multiplexed high-throughput screen for small molecule regula"
+  ]
+ ],
+ "RGS8": [
+  [
+   1423,
+   218702,
+   750,
+   217952,
+   "NMMLSC",
+   "Multiplexed high-throughput screen for small molecule regula"
+  ]
+ ],
+ "KLK5": [
+  [
+   873,
+   214261,
+   1264,
+   212997,
+   "PCMD",
+   "Kallikrein 5 1536 HTS"
+  ]
+ ],
+ "PTGER2": [
+  [
+   1422,
+   256758,
+   1326,
+   255432,
+   "Emory University Molecular Libraries Screening Center",
+   "Inhibitors of the EP2 Prostaglandin E2 Receptor - Primary Sc"
+  ],
+  [
+   940,
+   262043,
+   2162,
+   259881,
+   "Emory University Molecular Libraries Screening Center",
+   "Modulators of the EP2 prostaglandin E2 receptor - Primary Sc"
+  ]
+ ],
+ "ABCG2": [
+  [
+   1325,
+   194480,
+   200,
+   194280,
+   "NMMLSC",
+   "High-throughput multiplex screening for ABC transporter inhi"
+  ]
+ ],
+ "F2": [
+  [
+   1046,
+   217250,
+   557,
+   216693,
+   "PCMD",
+   "Thrombin 1536 HTS"
+  ]
+ ],
+ "CTSG": [
+  [
+   581,
+   62105,
+   96,
+   62009,
+   "PCMD",
+   "Cathepsin G"
+  ]
+ ],
+ "C1S": [
+  [
+   538,
+   62137,
+   102,
+   62035,
+   "PCMD",
+   "Complement factor C1s"
+  ]
+ ],
+ "CTSS": [
+  [
+   501,
+   62029,
+   33,
+   61996,
+   "PCMD",
+   "Cathepsin S"
+  ]
+ ],
+ "CTSL": [
+  [
+   460,
+   57821,
+   100,
+   57721,
+   "PCMD",
+   "Cathepsin L"
+  ]
+ ],
+ "CTSB": [
+  [
+   453,
+   63332,
+   75,
+   63257,
+   "PCMD",
+   "Cathepsin B"
+  ],
+  [
+   488,
+   62108,
+   42,
+   62066,
+   "PCMD",
+   "Cathepsin B compound mixture screening "
+  ]
+ ],
+ "HSPA1A": [
+  [
+   1203,
+   196255,
+   82,
+   196173,
+   "The Scripps Research Institute Molecular Screening Center",
+   "Primary cell-based high-throughput screening assay to identi"
+  ]
+ ],
+ "YWHAG": [
+  [
+   422,
+   163857,
+   314,
+   163543,
+   "Emory University Molecular Libraries Screening Center",
+   "HTS for 14-3-3 protein interaction modulators"
+  ]
+ ],
+ "NCF1": [
+  [
+   1274,
+   217639,
+   1145,
+   216494,
+   "Emory University Molecular Libraries Screening Center",
+   "uHTS of small molecular inhibitors for p47phox, a regulatory"
+  ]
+ ],
+ "INS": [
+  [
+   1296,
+   128716,
+   1039,
+   127677,
+   "Columbia University Molecular Screening Center",
+   "Primary screen for compounds that activate Insulin promoter "
+  ],
+  [
+   1273,
+   127982,
+   1153,
+   126829,
+   "Columbia University Molecular Screening Center",
+   "Primary screen for compounds that inhibit Insulin promoter a"
+  ]
+ ],
+ "BCL2A1": [
+  [
+   1008,
+   194920,
+   237,
+   194683,
+   "NMMLSC",
+   "Multiplexed high-throughput screen for small molecule regula"
+  ]
+ ],
+ "HHV4tp2_gp31": [
+  [
+   1085,
+   218788,
+   928,
+   217860,
+   "Emory University Molecular Libraries Screening Center",
+   "uHTS for Small Molecule Inhibitiors of Epstein-Barr Virus In"
+  ]
+ ],
+ "S1PR1": [
+  [
+   1044,
+   15999,
+   243,
+   15756,
+   "The Scripps Research Institute Molecular Screening Center",
+   "Primary cell-based high-throughput screening assay to identi"
+  ],
+  [
+   449,
+   55727,
+   315,
+   55412,
+   "The Scripps Research Institute Molecular Screening Center",
+   "Primary HTS and Confirmation Assays for S1P1 Agonists and Ag"
+  ]
+ ],
+ "S1PR2": [
+  [
+   736,
+   96889,
+   207,
+   96682,
+   "The Scripps Research Institute Molecular Screening Center",
+   "Primary Cell-Based High-Throughput Screening to Identify Ant"
+  ],
+  [
+   729,
+   96889,
+   447,
+   96442,
+   "The Scripps Research Institute Molecular Screening Center",
+   "Primary Cell-Based High-Throughput Screening to Identify Ago"
+  ]
+ ],
+ "BAP1": [
+  [
+   436,
+   71537,
+   346,
+   71191,
+   "Emory University Molecular Libraries Screening Center",
+   "HTS for BAP1 Enzyme inhibitors"
+  ]
+ ],
+ "BCL2L2": [
+  [
+   952,
+   194920,
+   47,
+   194873,
+   "NMMLSC",
+   "Multiplexed high-throughput screen for small molecule regula"
+  ]
+ ],
+ "BCL2L10": [
+  [
+   951,
+   194920,
+   142,
+   194778,
+   "NMMLSC",
+   "Multiplexed high-throughput screen for small molecule regula"
+  ]
+ ],
+ "ABCC1": [
+  [
+   799,
+   138738,
+   843,
+   137895,
+   "SRMLSC",
+   "Identification of Molecular Probes that Activate MRP-1"
+  ]
+ ],
+ "VCAM1": [
+  [
+   848,
+   92911,
+   160,
+   92751,
+   "Columbia University Molecular Screening Center",
+   "Primary HTS assay during TNFalpha stimulated VCAM1 expressio"
+  ]
+ ],
+ "EPHB4": [
+  [
+   720,
+   96889,
+   143,
+   96746,
+   "The Scripps Research Institute Molecular Screening Center",
+   "Primary biochemical high-throughput screening assay for anta"
+  ]
+ ],
+ "HTR1E": [
+  [
+   574,
+   64925,
+   446,
+   64479,
+   "The Scripps Research Institute Molecular Screening Center",
+   "Primary Cell Based High Throughput Screening Assay for Agoni"
+  ],
+  [
+   571,
+   64925,
+   641,
+   64284,
+   "The Scripps Research Institute Molecular Screening Center",
+   "Primary Cell Based High Throughput Screening Assay for Antag"
+  ]
+ ],
+ "HSP90AB1": [
+  [
+   429,
+   63918,
+   223,
+   63695,
+   "Emory University Molecular Libraries Screening Center",
+   "HTS for Tumor Hsp90 Inhibitors"
+  ]
+ ],
+ "PTK2": [
+  [
+   727,
+   96889,
+   811,
+   96078,
+   "The Scripps Research Institute Molecular Screening Center",
+   "Primary biochemical high-throughput screening assay for inhi"
+  ]
+ ],
+ "PRKD1": [
+  [
+   797,
+   196173,
+   109,
+   196064,
+   "University of Pittsburgh Molecular Library Screening Center",
+   "Fluorescence polarization assay for PKD inhibitors"
+  ]
+ ],
+ "FPR1": [
+  [
+   440,
+   24304,
+   181,
+   24123,
+   "NMMLSC",
+   "Primary HTS Assay for Formylpeptide Receptor (FPR) Ligands a"
+  ]
+ ],
+ "MAPK10": [
+  [
+   746,
+   59805,
+   366,
+   59439,
+   "The Scripps Research Institute Molecular Screening Center",
+   "Primary biochemical high-throughput screening assay for inhi"
+  ]
+ ],
+ "ESR2": [
+  [
+   633,
+   86106,
+   1114,
+   84992,
+   "Emory University Molecular Libraries Screening Center",
+   "HTS for Estrogen Receptor-beta Coactivator Binding inhibitor"
+  ]
+ ],
+ "EPHX2": [
+  [
+   717,
+   90649,
+   38,
+   90611,
+   "Columbia University Molecular Screening Center",
+   "Novel sEH activators for the therapeutic treatment of hypert"
+  ],
+  [
+   707,
+   90649,
+   310,
+   90339,
+   "Columbia University Molecular Screening Center",
+   "Novel sEH inhibitors for the therapeutic treatment of hypert"
+  ]
+ ],
+ "HTR1A": [
+  [
+   612,
+   61609,
+   416,
+   61193,
+   "The Scripps Research Institute Molecular Screening Center",
+   "Primary HTS assay for 5-Hydroxytryptamine (Serotonin) Recept"
+  ],
+  [
+   567,
+   64925,
+   366,
+   64559,
+   "The Scripps Research Institute Molecular Screening Center",
+   "Primary HTS assay for 5-Hydroxytryptamine (Serotonin) Recept"
+  ]
+ ],
+ "ROCK2": [
+  [
+   604,
+   59805,
+   212,
+   59593,
+   "The Scripps Research Institute Molecular Screening Center",
+   "Primary biochemical high-throughput screening assay for inhi"
+  ]
+ ],
+ "RORA": [
+  [
+   560,
+   64925,
+   979,
+   63946,
+   "The Scripps Research Institute Molecular Screening Center",
+   "Primary Cell-based High Throughput Screening assay for activ"
+  ],
+  [
+   561,
+   64925,
+   278,
+   64647,
+   "The Scripps Research Institute Molecular Screening Center",
+   "Primary Cell-based High Throughput Screening assay for inhib"
+  ]
+ ],
+ "PRKACA": [
+  [
+   524,
+   64925,
+   94,
+   64831,
+   "The Scripps Research Institute Molecular Screening Center",
+   "Primary biochemical high-throughput screening assay for inhi"
+  ]
+ ],
+ "NR5A1": [
+  [
+   525,
+   64925,
+   359,
+   64566,
+   "The Scripps Research Institute Molecular Screening Center",
+   "Primary Cell-based High Throughput Screening assay for inhib"
+  ],
+  [
+   522,
+   64925,
+   1225,
+   63700,
+   "The Scripps Research Institute Molecular Screening Center",
+   "Primary Cell-based High Throughput Screening assay for activ"
+  ]
+ ],
+ "DUSP1": [
+  [
+   374,
+   65239,
+   100,
+   65139,
+   "University of Pittsburgh Molecular Library Screening Center",
+   "In vitro Primary HTS Assay for MKP-1"
+  ]
+ ],
+ "Mapk10": [
+  [
+   530,
+   11014,
+   36,
+   10978,
+   "National Center for Advancing Translational Sciences (NCATS)",
+   "JNK3 AlphaScreen Assay"
+  ]
+ ]
+}

@@ -1,0 +1,66 @@
+100 corridas usables · por condicion {'cell_swapped': 40, 'normal': 60} · 10 compuestos
+
+CONTROL de correccion: original Success 0.903333 MRR 0.804107 · matriz 0.903333 0.804107 -> IGUAL
+
+CONTROL positivo (sintetico: Success tiene que subir con la senal compartida):
+   sin senal  Success 0.467 (nulo 0.499) p=0.7243
+   debil      Success 1.000 (nulo 0.494) p=0.0033
+   fuerte     Success 1.000 (nulo 0.517) p=0.0033
+
+============================================================================================
+ATAQUE 1 · LONGITUD: si el tamano de la firma variara, podria ser el quien identifica
+============================================================================================
+tamano de firma: min 200 · mediana 200 · max 200 · exactamente 200: 100 de 100
+rho(tamano de firma, parecido con sus propias replicas) = +0.000
+rho(fichas generadas, parecido con sus propias replicas) = +0.119
+todas las firmas tienen el mismo tamano: la longitud no puede identificar nada aqui
+
+============================================================================================
+ATAQUE 2 · UN COMPUESTO QUE TIRA DEL CARRO
+============================================================================================
+compuesto        n  Success   su media de Jaccard dentro/fuera
+10692407        10    0.767   0.2402 / 0.1144
+16012574        10    1.000   0.2588 / 0.1244
+16745861        10    0.878   0.1997 / 0.0955
+2231873         10    0.911   0.2525 / 0.1228
+23723852        10    1.000   0.1994 / 0.0419
+298474          10    0.811   0.2188 / 0.1198
+4435623         10    0.811   0.1781 / 0.1154
+46903135        10    0.856   0.2719 / 0.1113
+904031          10    1.000   0.2645 / 0.0764
+940768          10    1.000   0.2003 / 0.0533
+
+dejando uno fuera (Success de los 9 restantes):
+   sin 10692407     Success 0.918
+   sin 16012574     Success 0.890
+   sin 16745861     Success 0.919
+   sin 2231873      Success 0.915
+   sin 23723852     Success 0.886
+   sin 298474       Success 0.915
+   sin 4435623      Success 0.924
+   sin 46903135     Success 0.904
+   sin 904031       Success 0.881
+   sin 940768       Success 0.881
+   -> el peor caso es quitar 904031: 0.881
+
+============================================================================================
+ATAQUE 3 · EL CORTE DE 200 GENES
+============================================================================================
+   top   50 (100 corridas): Success 0.894 (nulo 0.496) p=0.0005  MRR 0.749
+   top  100 (100 corridas): Success 0.900 (nulo 0.497) p=0.0005  MRR 0.785
+   top  200 (100 corridas): Success 0.903 (nulo 0.497) p=0.0005  MRR 0.804
+   top  400 (100 corridas): Success 0.899 (nulo 0.497) p=0.0005  MRR 0.784
+   top  800 ( 95 corridas): Success 0.903 (nulo 0.496) p=0.0005  MRR 0.776
+
+============================================================================================
+ATAQUE 4 · EL SIGNO: ¿identifica QUE genes nombra o HACIA DONDE los mueve?
+============================================================================================
+   firma SIN signo (solo que genes): Success 0.908 (nulo 0.497) p=0.0005
+   firma CON signo (la del preregistro): Success 0.903
+
+============================================================================================
+ATAQUE 5 · MEZCLAR CONDICIONES: el agregado puede esconder dos cosas distintas
+============================================================================================
+   cell_swapped    n= 40  Success 0.853 (nulo 0.497) p=0.0005
+   normal             n= 60  Success 0.983 (nulo 0.496) p=0.0005
+   las 100 juntas     n=100  Success 0.903

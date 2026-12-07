@@ -1,0 +1,150 @@
+{
+ "ventana": 1000,
+ "semilla": 20261206,
+ "datasets": {
+  "k562": {
+   "corridas": 40,
+   "cobertura": 0.40737221404598767,
+   "anotados": 0.9965575501476662,
+   "rho": 0.19249456798476863,
+   "rho_sd": 0.12347219853349838,
+   "nulo_media": 0.000493899571975166,
+   "nulo_media_ic95": [
+    -0.024501091349011052,
+    0.02333006943040917
+   ],
+   "cobertura_por_tramo": [
+    {
+     "tramo": "1-25",
+     "genes": 1000,
+     "cobertura": 0.573
+    },
+    {
+     "tramo": "26-50",
+     "genes": 1000,
+     "cobertura": 0.569
+    },
+    {
+     "tramo": "51-100",
+     "genes": 2000,
+     "cobertura": 0.564
+    },
+    {
+     "tramo": "101-200",
+     "genes": 4000,
+     "cobertura": 0.51575
+    },
+    {
+     "tramo": "201-400",
+     "genes": 7854,
+     "cobertura": 0.34237331296154827
+    },
+    {
+     "tramo": "401+",
+     "genes": 3522,
+     "cobertura": 0.26007950028392957
+    }
+   ],
+   "perfil": [
+    {
+     "tramo": "1-50",
+     "genes": 1142,
+     "puesto_medio_ventana": 296.95008756567427
+    },
+    {
+     "tramo": "51-100",
+     "genes": 1128,
+     "puesto_medio_ventana": 257.1427304964539
+    },
+    {
+     "tramo": "101-200",
+     "genes": 2063,
+     "puesto_medio_ventana": 301.63936015511393
+    },
+    {
+     "tramo": "201-400",
+     "genes": 2689,
+     "puesto_medio_ventana": 388.7073261435478
+    },
+    {
+     "tramo": "401-700",
+     "genes": 916,
+     "puesto_medio_ventana": 450.64519650655023
+    }
+   ],
+   "ventana_gastada": 0.19845
+  },
+  "tahoe": {
+   "corridas": 60,
+   "cobertura": 0.319489817990941,
+   "anotados": 0.9995986405509188,
+   "rho": 0.28218373179660194,
+   "rho_sd": 0.13023204139324795,
+   "nulo_media": 0.0006041934392791526,
+   "nulo_media_ic95": [
+    -0.022419447599530008,
+    0.024740658318805578
+   ],
+   "cobertura_por_tramo": [
+    {
+     "tramo": "1-25",
+     "genes": 1500,
+     "cobertura": 0.7366666666666667
+    },
+    {
+     "tramo": "26-50",
+     "genes": 1500,
+     "cobertura": 0.6666666666666666
+    },
+    {
+     "tramo": "51-100",
+     "genes": 3000,
+     "cobertura": 0.562
+    },
+    {
+     "tramo": "101-200",
+     "genes": 6000,
+     "cobertura": 0.3875
+    },
+    {
+     "tramo": "201-400",
+     "genes": 11998,
+     "cobertura": 0.21020170028338056
+    },
+    {
+     "tramo": "401+",
+     "genes": 6009,
+     "cobertura": 0.15876185721417874
+    }
+   ],
+   "perfil": [
+    {
+     "tramo": "1-50",
+     "genes": 2105,
+     "puesto_medio_ventana": 293.86745843230403
+    },
+    {
+     "tramo": "51-100",
+     "genes": 1686,
+     "puesto_medio_ventana": 396.5373665480427
+    },
+    {
+     "tramo": "101-200",
+     "genes": 2325,
+     "puesto_medio_ventana": 487.46365591397847
+    },
+    {
+     "tramo": "201-400",
+     "genes": 2522,
+     "puesto_medio_ventana": 537.8754956383823
+    },
+    {
+     "tramo": "401-700",
+     "genes": 954,
+     "puesto_medio_ventana": 472.8637316561845
+    }
+   ],
+   "ventana_gastada": 0.1598666666666667
+  }
+ }
+}

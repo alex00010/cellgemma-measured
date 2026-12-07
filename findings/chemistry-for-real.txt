@@ -1,0 +1,43 @@
+60 corridas `normal` usables · 10 compuestos
+CONTROL POSITIVO · Jaccard mismo compuesto 0.639 (n=150) contra distinto 0.166 (n=1620) · diferencia +0.472
+  -> por encima de 0,10: la medida tiene resolucion
+
+firmas de consenso (genes + en >= 4 de las replicas):
+  CID  10692407   235 genes  (6 replicas)
+  CID  16012574   246 genes  (6 replicas)
+  CID  16745861   166 genes  (6 replicas)
+  CID   2231873   229 genes  (6 replicas)
+  CID  23723852   169 genes  (6 replicas)
+  CID    298474   221 genes  (6 replicas)
+  CID   4435623   191 genes  (6 replicas)
+  CID  46903135   221 genes  (6 replicas)
+  CID    904031   304 genes  (6 replicas)
+  CID    940768   159 genes  (6 replicas)
+
+45 pares · Tanimoto Morgan r=2, 2048 bits · Jaccard de firmas de consenso
+  Tanimoto:  mediana 0.131  min 0.063  max 0.253
+  Jaccard:   mediana 0.190  min 0.009  max 0.622
+
+ESTADISTICO PRINCIPAL  Spearman(Tanimoto, Jaccard) = -0.068
+  nulo (10000 barajados): mediana -0.009 · IC95 -0.337 a +0.370 · p dos colas = 0.7347
+  Spearman PARCIAL quitando el tamano de la firma = +0.019
+  (Spearman(tamano, Jaccard) = +0.530)
+
+LECTURA (preregistro): rho DENTRO del nulo -> con estos datos no se puede decir que
+lea chemistry. El 0,903 de identity queda compatible con recordar el CID. Y OJO: con
+10 compuestos, ausencia de prueba no es prueba de ausencia.
+
+los 5 pares mas parecidos quimicamente:
+  CID  16745861 /   4435623  Tanimoto 0.253  Jaccard 0.253
+  CID    904031 /    940768  Tanimoto 0.227  Jaccard 0.286
+  CID   2231873 /    904031  Tanimoto 0.206  Jaccard 0.206
+  CID   2231873 /   4435623  Tanimoto 0.200  Jaccard 0.443
+  CID  16745861 /   2231873  Tanimoto 0.179  Jaccard 0.190
+los 5 pares de firmas mas parecidas:
+  CID  16012574 /    298474  Tanimoto 0.122  Jaccard 0.622
+  CID   2231873 /    298474  Tanimoto 0.103  Jaccard 0.552
+  CID  16012574 /   2231873  Tanimoto 0.148  Jaccard 0.537
+  CID  10692407 /  16012574  Tanimoto 0.063  Jaccard 0.537
+  CID  10692407 /    298474  Tanimoto 0.103  Jaccard 0.515
+
+-> resultados/quimica_de_verdad.json

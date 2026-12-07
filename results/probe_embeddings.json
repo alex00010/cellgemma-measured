@@ -1,0 +1,162 @@
+{
+ "ribosomal grande": {
+  "n": 10,
+  "coseno_dentro": 0.10290955752134323,
+  "nulo_media": -0.00042566750561559276,
+  "percentil": 100.0,
+  "p": 0.0004997501249375312,
+  "veredicto": "clear structure"
+ },
+ "ribosomal pequeno": {
+  "n": 10,
+  "coseno_dentro": 0.10825681686401367,
+  "nulo_media": -0.0006972195578343588,
+  "percentil": 100.0,
+  "p": 0.0004997501249375312,
+  "veredicto": "clear structure"
+ },
+ "histonas": {
+  "n": 8,
+  "coseno_dentro": 0.03595499321818352,
+  "nulo_media": -0.0004302768205641314,
+  "percentil": 99.8,
+  "p": 0.0024987506246876563,
+  "veredicto": "some"
+ },
+ "interferon": {
+  "n": 10,
+  "coseno_dentro": 0.134689062833786,
+  "nulo_media": -0.0005638717123515562,
+  "percentil": 100.0,
+  "p": 0.0004997501249375312,
+  "veredicto": "clear structure"
+ },
+ "HOX": {
+  "n": 8,
+  "coseno_dentro": 0.041253846138715744,
+  "nulo_media": -0.0008626038590961276,
+  "percentil": 99.95,
+  "p": 0.0009995002498750624,
+  "veredicto": "clear structure"
+ },
+ "colagenos": {
+  "n": 8,
+  "coseno_dentro": 0.056628912687301636,
+  "nulo_media": -0.0005416487182361607,
+  "percentil": 100.0,
+  "p": 0.0004997501249375312,
+  "veredicto": "clear structure"
+ },
+ "globinas": {
+  "n": 8,
+  "coseno_dentro": 0.06382996588945389,
+  "nulo_media": -0.0005709507230649251,
+  "percentil": 100.0,
+  "p": 0.0004997501249375312,
+  "veredicto": "clear structure"
+ },
+ "ZNF (same prefix, disparate function)": {
+  "n": 8,
+  "coseno_dentro": 0.011253328993916512,
+  "nulo_media": -0.0005387106084322113,
+  "percentil": 96.55,
+  "p": 0.03498250874562719,
+  "veredicto": "some"
+ },
+ "TMEM (same prefix, disparate)": {
+  "n": 7,
+  "coseno_dentro": 0.022364987060427666,
+  "nulo_media": -0.0007649236033257694,
+  "percentil": 99.55000000000001,
+  "p": 0.004997501249375313,
+  "veredicto": "some"
+ },
+ "glycolysis (pathway, no prefix)": {
+  "n": 9,
+  "coseno_dentro": 0.07597283273935318,
+  "nulo_media": -0.0005368709102267531,
+  "percentil": 100.0,
+  "p": 0.0004997501249375312,
+  "veredicto": "clear structure"
+ },
+ "cholesterol (pathway, no prefix)": {
+  "n": 9,
+  "coseno_dentro": 0.11353103071451187,
+  "nulo_media": -0.0006128859021546945,
+  "percentil": 100.0,
+  "p": 0.0004997501249375312,
+  "veredicto": "clear structure"
+ },
+ "proteasome (no real common prefix)": {
+  "n": 6,
+  "coseno_dentro": 0.06710661947727203,
+  "nulo_media": -0.000523288648558264,
+  "percentil": 99.95,
+  "p": 0.0009995002498750624,
+  "veredicto": "clear structure"
+ },
+ "mielina": {
+  "n": 8,
+  "coseno_dentro": 0.014578309841454029,
+  "nulo_media": -0.0006410025683522064,
+  "percentil": 98.5,
+  "p": 0.015492253873063468,
+  "veredicto": "some"
+ },
+ "vesicula sinaptica": {
+  "n": 8,
+  "coseno_dentro": 0.02096686139702797,
+  "nulo_media": -0.0005733915397103147,
+  "percentil": 99.5,
+  "p": 0.005497251374312844,
+  "veredicto": "some"
+ },
+ "receptor glutamato": {
+  "n": 8,
+  "coseno_dentro": 0.041494060307741165,
+  "nulo_media": -0.0004401144342464249,
+  "percentil": 99.9,
+  "p": 0.0014992503748125937,
+  "veredicto": "some"
+ },
+ "subunidad GABA-A": {
+  "n": 7,
+  "coseno_dentro": 0.039674062281847,
+  "nulo_media": -0.0008579393461603217,
+  "percentil": 99.85000000000001,
+  "p": 0.001999000499750125,
+  "veredicto": "some"
+ },
+ "neurofilamento": {
+  "n": 6,
+  "coseno_dentro": 0.020082823932170868,
+  "nulo_media": -0.0005851441002760111,
+  "percentil": 98.7,
+  "p": 0.013493253373313344,
+  "veredicto": "some"
+ },
+ "canal de sodio": {
+  "n": 6,
+  "coseno_dentro": 0.025211501866579056,
+  "nulo_media": -0.0007938344929025333,
+  "percentil": 99.4,
+  "p": 0.006496751624187906,
+  "veredicto": "some"
+ },
+ "neural": {
+  "n": 16,
+  "coseno_dentro": 0.012946084141731262,
+  "nulo_media": -0.000528838355317248,
+  "percentil": 99.7,
+  "p": 0.0034982508745627187,
+  "veredicto": "some"
+ },
+ "neurodegeneracion": {
+  "n": 16,
+  "coseno_dentro": 0.00908015575259924,
+  "nulo_media": -0.0006538845505111795,
+  "percentil": 98.9,
+  "p": 0.011494252873563218,
+  "veredicto": "some"
+ }
+}

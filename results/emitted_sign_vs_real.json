@@ -1,0 +1,25 @@
+{
+ "corridas": 112,
+ "genes": 2038,
+ "min_corridas": 10,
+ "results": {
+  "K562 REAL (Norman, nuestro)": {
+   "genes": 1718,
+   "coincide": 0.6903376018626309,
+   "esperado": 0.5125087920680977,
+   "p": 1.0436953700162949e-50
+  },
+  "su propio prior k562 (control +)": {
+   "genes": 1960,
+   "coincide": 0.6903061224489796,
+   "esperado": 0.49150458142440645,
+   "p": 4.669540232147684e-71
+  },
+  "cerebro (control -)": {
+   "genes": 1847,
+   "coincide": 0.5240931239848403,
+   "esperado": 0.5040650358839998,
+   "p": 0.044703428082258745
+  }
+ }
+}

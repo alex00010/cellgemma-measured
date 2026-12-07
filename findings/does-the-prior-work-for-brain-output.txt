@@ -1,0 +1,17 @@
+embedding (19720, 2560) · 19720 genes · 13578 comunes a las 4 dianas
+
+diana           R2 fuera  Spearman  R2 baraj  rho baraj
+--------------------------------------------------------
+tahoe              0.835     0.934    -0.265      0.010
+k562               0.313     0.692    -0.309     -0.003
+norman             0.314     0.618    -0.353      0.006
+CEREBRO            0.052     0.386    -0.280     -0.002
+expresion basal (confusor)     0.653     0.640    -0.318      0.011
+
+caida de CEREBRO respecto a tahoe: +0.548
+caida maxima entre las del ENTRENAMIENTO (k562, norman): +0.316
+VEREDICTO POR EL CRITERIO PREREGISTRADO: EL CRITERIO NO SE INTERPRETA: las dianas del entrenamiento ya caen mucho entre si, la sonda mide 'parecido a tahoe'
+
+referencia del confusor (predecir la EXPRESION basal): rho 0.640
+
+-> resultados/el_prior_sirve_para_cerebro.json

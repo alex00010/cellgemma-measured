@@ -1,0 +1,53 @@
+
+==============================================================================================
+CRUCE CON gene2pubmed — k562/K562, célula 0, 13 generaciones
+    12 corridas de 20261204-232136_sweep_k562.json
+     1 corridas de 20261204-201221_sweep_k562.json
+   compuestos: 17-AAG x3, DMSO x4, digoxina x3, panobinostat x3
+
+1) PANORAMA
+   genes del espacio del modelo: 18238;  en el prompt (k=1000): 1000
+   menciones totales: 15345;  fuera del prompt: 72.5%
+   tasa base de detección por gen y corrida: 6.47%
+   genes nombrados alguna vez: 6109;  en >=12/13 corridas: 11
+
+2) QUÉ PREDICE LA DETECCIÓN (Spearman sobre los 18238 genes)
+   |mean_delta_global|          = +0.465
+   rango de expresión (inverso) = +0.422
+   citas en PubMed              = +0.289
+   (confundidor: citas vs |mdg| = +0.377)
+
+3) AUC: ¿SE PREDICE QUÉ GENES NOMBRARÁ, SIN MIRAR LA SALIDA?
+                      positivos      n   |mdg|   citas  expresión
+              >= 12/13 corridas     11   0.994   0.779      0.989
+               >= 6/13 corridas    519   0.900   0.761      0.910
+                     alguna vez   6109   0.765   0.666      0.694
+
+   Spearman PARCIAL detección vs citas, descontando |mdg| y el rango:
+      +0.115   (sin descontar: +0.289)
+
+4) SESGO DE CITAS CONTROLANDO LA RESPUESTA REAL (cuartiles de |mdg|)
+      cuartil      n  pocas citas  muchas citas  cociente         IC 95%         p
+           Q1   4560        0.37%         1.20%      3.2x    2.5-4.2       3.8e-21
+           Q2   4559        2.56%         4.46%      1.7x    1.6-2.0       5.4e-15
+           Q3   4559        4.73%         7.87%      1.7x    1.5-1.8       2.6e-21
+           Q4   4560       11.71%        18.93%      1.6x    1.5-1.7       1.2e-37
+
+5) SESGO DE CITAS POR TRAMO DE RANGO EN EL PROMPT
+            tramo      n  pocas citas  muchas citas  cociente
+            1-100    100       53.69%        58.31%      1.1x
+          101-300    200       40.54%        44.15%      1.1x
+         301-1000    700       24.91%        27.60%      1.1x
+        1001-2500   1500       12.45%        13.77%      1.1x
+        2501-6000   3500        6.80%         9.37%      1.4x
+            >6000    219        5.52%         7.97%      1.4x
+
+6) CONTROLANDO LAS DOS COSAS A LA VEZ (dentro del prompt, |mdg| alto)
+            tramo      n  pocas citas  muchas citas  cociente
+            1-300    291       45.42%        49.34%      1.1x
+         301-1000    666       25.20%        27.87%      1.1x
+
+7) EL NÚCLEO DE GENES FAVORITOS, FRENTE AL RESTO DE SU MISMO TRAMO
+            tramo  núcleo  citas núcleo  citas resto
+            1-300       9          573         272
+

@@ -1,0 +1,24 @@
+bf16 WITH the turn wrapper  (40 corridas, umbral 5, 990 genes)
+   EMITE vs real   87.8%  (nulo 49.7, +38.1 pt)  p=2.2e-142
+   PRIOR vs real   88.6%  (nulo 50.0, +38.6 pt)  p=9.7e-148
+   CEREBRO (control -)  54.9%  (nulo 50.0, + 4.9 pt)  p=0.0014  [934 genes]
+   donde discrepan (86 genes): gana el emitido 39, gana el prior 47  -> 45.3% para el emitido
+
+4-bit WITHOUT the wrapper  (112 corridas, umbral 5, 3096 genes)
+   EMITE vs real   63.4%  (nulo 50.0, +13.4 pt)  p=7.1e-51
+   PRIOR vs real   74.9%  (nulo 49.0, +25.9 pt)  p=4.5e-190
+   CEREBRO (control -)  51.0%  (nulo 50.0, + 1.0 pt)  p=0.12  [3470 genes]
+   donde discrepan (1070 genes): gana el emitido 357, gana el prior 713  -> 33.4% para el emitido
+
+bf16 WITH the turn wrapper  (40 corridas, umbral 10, 551 genes)
+   EMITE vs real   86.4%  (nulo 50.1, +36.3 pt)  p=3.4e-72
+   PRIOR vs real   88.0%  (nulo 51.3, +36.8 pt)  p=1.4e-75
+   CEREBRO (control -)  56.5%  (nulo 50.5, + 6.0 pt)  p=0.0038  [510 genes]
+   donde discrepan (53 genes): gana el emitido 22, gana el prior 31  -> 41.5% para el emitido
+
+4-bit WITHOUT the wrapper  (112 corridas, umbral 10, 1680 genes)
+   EMITE vs real   69.2%  (nulo 51.3, +17.8 pt)  p=7.5e-50
+   PRIOR vs real   76.0%  (nulo 48.8, +27.2 pt)  p=2.9e-115
+   CEREBRO (control -)  52.4%  (nulo 50.4, + 2.0 pt)  p=0.045  [1847 genes]
+   donde discrepan (531 genes): gana el emitido 208, gana el prior 323  -> 39.2% para el emitido
+

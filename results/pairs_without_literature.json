@@ -1,0 +1,138 @@
+{
+ "ensayo": "chemistry-sin-literatura",
+ "fecha": "2026-12-06",
+ "dosis_um": 10.0,
+ "replicas": 6,
+ "tokens": 1024,
+ "temperatura": 0.7,
+ "semilla_seleccion": 20261206,
+ "todos_activos_atxn2": true,
+ "ninguno_en_tahoe100m": true,
+ "ninguno_con_nombre_pubchem": true,
+ "ninguno_usado_antes": true,
+ "tanimoto_dentro": [
+  0.413,
+  0.4308,
+  0.4384,
+  0.5902,
+  0.5909,
+  0.5915,
+  0.7031,
+  0.7162,
+  0.7361,
+  0.7742,
+  0.8095,
+  0.8167
+ ],
+ "sha256_cids": "3468e4faf8aace69f76e95369a926537f244ac562e017967bf5564da3cb4e99a",
+ "parejas": [
+  {
+   "banda": "0.30-0.45",
+   "tanimoto": 0.413,
+   "a": 53299516,
+   "b": 56603524,
+   "smiles_a": "CCCCNC1=C(N=C2N1C=C(C=C2)C)C3=CC(=C(C=C3)OC)SC4CCCCC4.C(=O)(C(F)(F)F)O",
+   "smiles_b": "COC1=CC=C(C=C1)C2=C(C=CC(=C2)C3=C(N4C=CC=CC4=N3)NCC5=CC=CC=C5)OC.C(=O)(C(F)(F)F)O",
+   "pareja": "P01"
+  },
+  {
+   "banda": "0.30-0.45",
+   "tanimoto": 0.4308,
+   "a": 135498005,
+   "b": 6897174,
+   "smiles_a": "CC1=CC(=NC(=N1)SC)OCC(=O)N/N=C/C2=CC=CC=C2O",
+   "smiles_b": "C1=CC=C(C=C1)OCC(=O)N/N=C/C2=CC=CC3=C2N=CC=C3",
+   "pareja": "P02"
+  },
+  {
+   "banda": "0.30-0.45",
+   "tanimoto": 0.4384,
+   "a": 135401349,
+   "b": 135505315,
+   "smiles_a": "COC1=CC=CC=C1N(CC(=O)N/N=C/C2=C(C=CC3=CC=CC=C32)O)S(=O)(=O)C",
+   "smiles_b": "C1=CC=C2C(=C1)C=CC(=C2/C=N/NC(=O)CCSC3=NC4=CC=CC=C4S3)O",
+   "pareja": "P03"
+  },
+  {
+   "banda": "0.45-0.60",
+   "tanimoto": 0.5902,
+   "a": 135468566,
+   "b": 135512438,
+   "smiles_a": "CC1=CC(=NC2=CC=CC=C12)SCC(=O)N/N=C/C3=C(C=C(C=C3)O)O",
+   "smiles_b": "CC1=CC(=C(C=C1Br)C)SCC(=O)N/N=C/C2=C(C=C(C=C2)O)O",
+   "pareja": "P04"
+  },
+  {
+   "banda": "0.45-0.60",
+   "tanimoto": 0.5909,
+   "a": 7314608,
+   "b": 8219205,
+   "smiles_a": "CC1=CC(=C(C=C1)C)/C=C/C(=O)C2=C(C(=O)C=CC=C2)O",
+   "smiles_b": "C1=CC=C(C(=C1)/C=C/C(=O)C2=C(C(=O)C=CC=C2)O)Cl",
+   "pareja": "P05"
+  },
+  {
+   "banda": "0.45-0.60",
+   "tanimoto": 0.5915,
+   "a": 1335223,
+   "b": 1346792,
+   "smiles_a": "CCC1=CC=C(C=C1)/C=C\\2/C(=O)N(C(=S)S2)CCCC(=O)NC3=CC=CC=N3",
+   "smiles_b": "CC1=CC=C(C=C1)/C=C\\2/C(=O)N(C(=S)S2)CCCC(=O)NC3=CN=CC=C3",
+   "pareja": "P06"
+  },
+  {
+   "banda": "0.60-0.75",
+   "tanimoto": 0.7031,
+   "a": 53300859,
+   "b": 53300860,
+   "smiles_a": "CC1=C(C=CC(=C1)OCCCN2CCC(CC2)C(C3=CC=CC=C3)(C4=CC=CC=C4)O)Br.C(=O)(C(F)(F)F)O",
+   "smiles_b": "C1CCC2=C(C1)C=CC(=C2)OCCCN3CCC(CC3)C(C4=CC=CC=C4)(C5=CC=CC=C5)O.C(=O)(C(F)(F)F)O",
+   "pareja": "P07"
+  },
+  {
+   "banda": "0.60-0.75",
+   "tanimoto": 0.7162,
+   "a": 16031865,
+   "b": 16031868,
+   "smiles_a": "CC(=O)N1CCCC2=C1C=CC(=C2)S(=O)(=O)N3CCCC(C3)C(=O)N4CCN(CC4)C5=CC=CC=C5OC",
+   "smiles_b": "CC(=O)N1CCCC2=C1C=CC(=C2)S(=O)(=O)N3CCCC(C3)C(=O)N4CCN(CC4)C5=CC(=CC=C5)Cl",
+   "pareja": "P08"
+  },
+  {
+   "banda": "0.60-0.75",
+   "tanimoto": 0.7361,
+   "a": 135871457,
+   "b": 135871474,
+   "smiles_a": "CC1=C([C@@H](NC(=NCC2=CC(=CC=C2)C(F)(F)F)N1CC3=CC=CC=C3)C4=CC(=CC=C4)C(F)(F)F)C(=O)OC",
+   "smiles_b": "CC1=C([C@@H](NC(=NCCC2=CC=CC=N2)N1CC3=CC=CC=C3)C4=CC(=CC=C4)C(F)(F)F)C(=O)OC",
+   "pareja": "P09"
+  },
+  {
+   "banda": "0.75-1.01",
+   "tanimoto": 0.7742,
+   "a": 135401294,
+   "b": 135521587,
+   "smiles_a": "CC1=CC(=C(C=C1)C(C)C)OCC2=CC=C(C=C2)C(=O)N/N=C/C3=C(C(=CC=C3)O)O",
+   "smiles_b": "CC1=CC(=C(C=C1)C(C)C)OCC2=CC=C(C=C2)C(=O)N/N=C/C3=C(C=C(C=C3)O)O",
+   "pareja": "P10"
+  },
+  {
+   "banda": "0.75-1.01",
+   "tanimoto": 0.8095,
+   "a": 46902324,
+   "b": 46902325,
+   "smiles_a": "C[C@@H]([C@@H]1CN2CCC3=C([C@@H]2C[C@@H]1N(C)C(=O)NC4=CC(=CC(=C4)Cl)Cl)NC5=C3C=C(C=C5)C6=CC7=C(C=C6)OCO7)O",
+   "smiles_b": "C[C@@H]([C@@H]1CN2CCC3=C([C@@H]2C[C@@H]1N(C)C(=O)NC4=CC=C(C=C4)OC)NC5=C3C=C(C=C5)C6=CC7=C(C=C6)OCO7)O",
+   "pareja": "P11"
+  },
+  {
+   "banda": "0.75-1.01",
+   "tanimoto": 0.8167,
+   "a": 44142441,
+   "b": 44142442,
+   "smiles_a": "CN1C=NC=C1C2=C(C3=C(N2C)C=CC(=C3)C4=CN=C(C=C4)OC)C#CC5=CC(=CC(=C5)OC)OC",
+   "smiles_b": "CN1C=NC=C1C2=C(C3=C(N2C)C=CC(=C3)C4=CN=C(N=C4)OC)C#CC5=CC(=CC(=C5)OC)OC",
+   "pareja": "P12"
+  }
+ ]
+}

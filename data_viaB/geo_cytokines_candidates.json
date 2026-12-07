@@ -1,0 +1,1102 @@
+[
+ {
+  "gse": "GSE351949",
+  "titulo": "Elucidation of the anti-neuroinflammatory effect of M4FQA in HMC3 cells",
+  "resumen": "These study demonstrate that M4FQA attenuates LPS-induced microglial inflammation through coordinated modulation of NF-κB-associated transcriptional networks and suggest that interaction with the TLR4/MD-2 system may contribute to its anti-inflammatory activity. M4FQA therefore emerges as a promising CQA-derived therapeutic candidate for further investigation in the treatment of neuroinflammatory disorders. Pretreatment of 1µM M4FQA significantly attenuated LPS-induced expression of the pro-inflammatory cytokines TNF-α, IL-1β, and IL-6. Transcriptomic analysis demonstrated that pretreatment of M4FQA markedly modulated the LPS-induced transcriptional profile, with prominent regulation of genes associated with NF-κB-related inflammatory signaling, cytokine and chemokine responses, cellular homeostasis, and MAPK-associated pathways. M4FQA also reduced the expression of NF-κB-associated infl",
+  "tipo": "Expression profiling by array",
+  "n": 12,
+  "fecha": "2026/10/30",
+  "supp": "CEL, CHP",
+  "taxon": "Homo sapiens",
+  "pares": [
+   "TNF/microglia",
+   "IL1B/microglia"
+  ]
+ },
+ {
+  "gse": "GSE318503",
+  "titulo": "Mechanisms of HIV-1-induced inflammation during active replication in human microglia",
+  "resumen": "Microglia are the main targets for HIV-1 infection in the central nervous system (CNS) being considered an important contributor to neuroinflammation in people living with HIV (PLWH). Still, the mechanisms leading to inflammatory responses of microglia during HIV-1 infection remain elusive. Here, we show that active HIV-1 replication in human microglia is not associated with a classical antiviral response but rather with the induction of a subset of inflammatory mediators including IL-8 and IL-11 albeit through different mechanisms. As such, while IL-8 was induced by the activation of NF-κB signaling pathway through the accessory protein Nef, expression of IL-11 relied on a cellular response triggered by sensing the Rev-dependent transcripts and the induction of the MAVS signaling. These data highlight the complex interplay of inflammatory responses during active HIV-1 replication, provi",
+  "tipo": "Expression profiling by high throughput sequencing",
+  "n": 10,
+  "fecha": "2026/09/02",
+  "supp": "TXT",
+  "taxon": "Homo sapiens",
+  "pares": [
+   "TNF/microglia"
+  ]
+ },
+ {
+  "gse": "GSE313768",
+  "titulo": "Temporal regulation of human reactive astrocytes reveals their capacity for antigen presentation",
+  "resumen": "Astrocytes adapt to injury and disease by entering reactive states with altered gene expression, morphology, and function, but we still do not know how these states evolve over time in human cells or whether they acquire immune effector properties. Using human cortical organoids (hCOs) and primary fetal cortical tissue, we mapped the temporal dynamics and plasticity of inflammatory human astrocytes. Brief and prolonged exposure to inflammatory cytokines elicited robust, time-dependent changes in astrocyte transcriptomes and chromatin accessibility, and these exposures produced distinct acute and chronic reactive signatures. Despite these widespread genomic alterations, astrocytes that experienced either acute or chronic cytokine exposure reverted to a quiescent gene expression and chromatin state within days of cytokine withdrawal, which demonstrates a high degree of plasticity. Chronic ",
+  "tipo": "Expression profiling by high throughput sequencing",
+  "n": 115,
+  "fecha": "2026/04/15",
+  "supp": "CSV, MTX, TSV, TXT",
+  "taxon": "Homo sapiens",
+  "pares": [
+   "TNF/microglia",
+   "TNF/astrocito",
+   "IFNG/microglia",
+   "IFNG/astrocito"
+  ]
+ },
+ {
+  "gse": "GSE282494",
+  "titulo": "The Parkinson’s disease associated LRRK2-G2019S variant restricts serine metabolism leading to microglia inflammation and dopaminergic neuron degeneration",
+  "resumen": "A mounting body of evidence reveals that inflammation is a major hallmark in the pathophysiology of Parkinson’s disease (PD). Notably, microglia are key players in orchestrating neuroinflammatory signalling pathways in the brain. However, the molecular mechanisms underlying the microglial response in the dopaminergic neuron degeneration remain unclear. In this study, we investigated the role of the PD-associated LRRK2-G2019S variant in microglial neurotoxicity that potentially drives the loss of dopaminergic neurons. Using PD patient-specific induced pluripotent stem cell-based models, we showed that microglia harbouring the LRRK2-G2019S mutation exhibited increased activation markers, phagocytic capacity, and secretion of inflammatory cytokines such as TNF-α. This was linked to metabolic dysregulation, including higher levels of glycolysis and a reduction in serine biosynthesis. These o",
+  "tipo": "Expression profiling by high throughput sequencing",
+  "n": 8,
+  "fecha": "2025/10/31",
+  "supp": "TXT",
+  "taxon": "Homo sapiens",
+  "pares": [
+   "TNF/microglia"
+  ]
+ },
+ {
+  "gse": "GSE307689",
+  "titulo": "Transcriptomic Insights into the Host Response to MPXV Infection in Human Neuronal Cells",
+  "resumen": "The Monkeypox virus (MPXV) is a neurotropic zoonotic pathogen, as evidenced by neurological symptoms in patients and its demonstrated neuroinvasive potential in both in vitro and in vivo models. However, the host responses and mechanisms underlying MPXV-induced neural damage remain poorly understood. To address this gap, we performed transcriptomic profiling and functional validation across three human neuronal cell lines (U87MG, SH-SY5Y, and HMC3) to investigate MPXV-induced molecular alterations. Among these cell types, U87MG cells exhibited the most pronounced transcriptional changes. Specifically, MPXV infection activated the MAPK signaling pathway (ERK1/2 and p38) and elicited a strong pro-inflammatory response, characterized by elevated TNF-α, IL-16, IL-17, and IL-1β. In parallel, immune evasion signatures were detected, including upregulation of MOGS, DICER1, and VPS13A, along wit",
+  "tipo": "Expression profiling by high throughput sequencing",
+  "n": 18,
+  "fecha": "2025/09/18",
+  "supp": "XLSX",
+  "taxon": "Homo sapiens",
+  "pares": [
+   "TNF/microglia",
+   "TNF/astrocito",
+   "IL1B/microglia",
+   "IL1B/astrocito"
+  ]
+ },
+ {
+  "gse": "GSE291361",
+  "titulo": "Differential impact of inflammatory microglia signals and chronic HIV-1 Tat exposure on A1-like polarization of astrocytes",
+  "resumen": "In the context of neurodegeneration, activated microglia facilitate inflammation via secretion of TNF-α, IL-1α, and C1q. Astrocytes exposed to this signaling array polarize to a reactive inflammatory phenotype, termed A1 or A1-like. Astrocytes are essential for neuronal survival, synaptic support, and blood-brain barrier (BBB) function, but A1-like astrocytes upregulate inflammatory gene expression, downregulate neurotrophic factors, and secrete neurotoxic signals. The consequences of A1-like polarization on BBB function are unknown but may have etiological implications for some diseases. Frequently identified by upregulation of complement component 3 (C3), A1-like astrocytes have been characterized in neurodegenerative disorders like Alzheimer’s disease, with polarization correlated with disease progression and severity. However, the role of A1-like astrocytes in neurodegeneration assoc",
+  "tipo": "Expression profiling by high throughput sequencing",
+  "n": 24,
+  "fecha": "2025/06/25",
+  "supp": "TSV",
+  "taxon": "Homo sapiens",
+  "pares": [
+   "TNF/microglia",
+   "TNF/astrocito"
+  ]
+ },
+ {
+  "gse": "GSE276245",
+  "titulo": "Polo like kinase 2 (PLK2) promotes microglial activation via regulation of the HSP90α/IKKβ pathway [II]",
+  "resumen": "Microglial overactivation is actively involved in the pathogenesis of neurodegenerative diseases. Polo-like kinase 2 (PLK2) is a serine/threonine protein kinase associated with the regulation of synaptic plasticity and centriole duplication. Here, we identified PLK2 as an important early response gene in lipopolysaccharide (LPS)-stimulated microglial cells. Knockdown or inhibition of PLK2 remarkably attenuated LPS-induced expression of pro-inflammatory factors such as IL-1β, IL-6, COX2, TNF-α,and iNOS in microglial cells via suppressing the IKKβ-NF-κB signaling pathway.Notably, overexpression of PLK2 induced expression of pro-inflammatory factors and NF-κB transcriptional activation in the absence of inflammatory stimuli. Mechanistically,co-immunoprecipitation experiments revealed association between PLK2 and IKKβ, whereas GST pull-down assay showed no direct interaction between PLK2 and",
+  "tipo": "Expression profiling by high throughput sequencing",
+  "n": 9,
+  "fecha": "2024/09/04",
+  "supp": "TXT",
+  "taxon": "Homo sapiens",
+  "pares": [
+   "TNF/microglia",
+   "IL1B/microglia"
+  ]
+ },
+ {
+  "gse": "GSE218732",
+  "titulo": "Droplet-based forward genetic screening of astrocyte-microglia communication mechanisms",
+  "resumen": "SPEACC-seq is a novel high-throughput method which enables forward genetic screens to identify cell-cell interaction mechanisms that uncovered an astrocyte-microglia regulatory circuit mediated by amphiregulin and IL33-ST2. signaling. Cell-cell interactions in the central nervous system (CNS) play central roles in neurologic diseases. However, little is known about the specific molecular pathways involved, and methods for their systematic identification are limited. For example, several factors mediate microglia-astrocyte interactions that promote CNS pathology, but less is known about regulatory interactions that limit tissue pathology. Here we report the development of SPEACC-seq (Stimulation, Perturbation, and Encapsulation of interACting Cells followed by Sequencing), a forward genetic screening platform which combines genome-wide CRISPR/Cas9 perturbations, cell co-culture in picolit",
+  "tipo": "Expression profiling by high throughput sequencing",
+  "n": 73,
+  "fecha": "2023/11/23",
+  "supp": "TXT",
+  "taxon": "Homo sapiens; Mus musculus",
+  "pares": [
+   "TNF/microglia",
+   "TNF/astrocito",
+   "IL1B/microglia",
+   "IL1B/astrocito"
+  ]
+ },
+ {
+  "gse": "GSE228520",
+  "titulo": "Protein Amount in Conditioned Medium of MenSCs",
+  "resumen": "Protein microarray containing 1000  factors was used to detect protein components in the conditioned media of MenSCs. Select the protein with high expression content, and the enrichment result shows that it is related to inflammatory response, negative regulation of apoptotic process, microglial cell activation, negative regulation of TNF-α production, and innate immune response. These biological processes may partly explain the therapeutic functions of MenSCs on promoting the survival of DAergic neurons and anti-inflammation by regulating microglia polarization.",
+  "tipo": "Protein profiling by protein array",
+  "n": 2,
+  "fecha": "2023/04/03",
+  "supp": "TXT",
+  "taxon": "Homo sapiens",
+  "pares": [
+   "TNF/microglia"
+  ]
+ },
+ {
+  "gse": "GSE212248",
+  "titulo": "Enhanced Innate Response In RB1 deficient Microglia Derived From Retinoblastoma Patient",
+  "resumen": "Retinoblastoma (Rb), the most prevalent intraocular malignant tumor in children with global survival rate less than 30%, is mainly caused by the deficiency of the tumor suppressor RB1. A line of evidence have shown that local inflammation and immune escape play important roles in the occurrence of Rb, however the underlying mechanism remains unclear. We hypothesize that the unique neuroimmune cell type, retinal microglia, has a vital role in the Rb pathogenesis. In this study, we differentiated microglia cells (iMGs) from established induced pluripotent stem cells (iPSCs) derived from a retinoblastoma patient with the defined RB1 mutations. We investigated the function of RB1 in innate immune response of microglia and found that the expression of interleukins and chemokines, especially interleukin 6 and TNF-α, were highly upregulated in LPS-stimulated RB1 deficient iMGs, which enhanced i",
+  "tipo": "Expression profiling by high throughput sequencing",
+  "n": 24,
+  "fecha": "2022/12/31",
+  "supp": "XLS",
+  "taxon": "Homo sapiens",
+  "pares": [
+   "TNF/microglia"
+  ]
+ },
+ {
+  "gse": "GSE218513",
+  "titulo": "Effect of treatment with A11 (20 M) on human iPS derived microglia under inflammatory conditions",
+  "resumen": "Investigation of the anti-inflammatory effects of A11 Performed after a two day treatment of A11, with and without co-treatment with IFNγ, TNFɑ, TGFβ and LPS",
+  "tipo": "Expression profiling by high throughput sequencing",
+  "n": 34,
+  "fecha": "2022/11/28",
+  "supp": "CSV",
+  "taxon": "Homo sapiens",
+  "pares": [
+   "TNF/microglia",
+   "TGFB1/microglia",
+   "IFNG/microglia"
+  ]
+ },
+ {
+  "gse": "GSE200779",
+  "titulo": "Pro-inflammatory cytokine stimulation of human cortical spheroids containing neuroectoderm-derived and mesoderm-derived cell types",
+  "resumen": "Three-dimensional (3D) human brain spheroids are instrumental to study central nervous system (CNS) development and (dys)functioning. Yet, in current brain spheroid models the limited variety of cell types hampers an integrated exploration of CNS (disease) mechanisms. In this study, we developed a five-months culture protocol that reproducibly generates H9 embryonic stem cell-derived human cortical spheroids (hCSs) comprising not only neuroectoderm-derived neural progenitor populations, mature excitatory and inhibitory neurons, astrocytes and oligodendrocyte (precursor) cells, but also mesoderm-derived microglia and endothelial cell populations. We then set out to explore the effects of stimulating our hCSs for three time periods with the cytokines TNFα and IL-1β. We use transcriptome-wide RNA-sequencing (RNA-seq) analysis to show that the major process induced by TNFα as well as by IL-1",
+  "tipo": "Expression profiling by high throughput sequencing",
+  "n": 9,
+  "fecha": "2022/05/02",
+  "supp": "TXT",
+  "taxon": "Homo sapiens",
+  "pares": [
+   "TNF/microglia",
+   "TNF/astrocito",
+   "IL1B/microglia",
+   "IL1B/astrocito",
+   "TGFB1/microglia",
+   "TGFB1/astrocito"
+  ]
+ },
+ {
+  "gse": "GSE143686",
+  "titulo": "Neuroinflammation and EIF2 signaling persist despite antiretroviral treatment in an HiPSC tri-culture model of HIV infection [scRNA-seq]",
+  "resumen": "HIV-Associated Neurocognitive Disorders (HAND) affect over half of HIV-infected  individuals, despite antiretroviral therapy (ART). Therapeutically targetable  mechanisms underlying HAND remain elusive, partly due to a lack of a proper model.  We developed a human-induced pluripotent stem cell (HiPSC) based model,  independently differentiating HiPSCs into neurons, astrocytes, and microglia, and  systematically combining to generate a tri-culture with or without HIV-infection and  ART. Single cell RNAseq analysis on tri-cultures with HIV-infected microglia revealed  inflammatory signatures in the microglia and EIF2 signaling in all three cell types.  Treatment with the antiretroviral compound EFZ mostly resolved these signatures.  However, EFZ increased RhoGDI and CD40 signaling in the HIV-infected microglia.  This activation was associated with a persistent increase in TNFa production b",
+  "tipo": "Expression profiling by high throughput sequencing",
+  "n": 5,
+  "fecha": "2020/04/27",
+  "supp": "MTX, TSV",
+  "taxon": "Homo sapiens",
+  "pares": [
+   "TNF/microglia",
+   "TNF/astrocito"
+  ]
+ },
+ {
+  "gse": "GSE143685",
+  "titulo": "Neuroinflammation and EIF2 signaling persist despite antiretroviral treatment in an HiPSC tri-culture model of HIV infection [bulk RNA-seq]",
+  "resumen": "HIV-Associated Neurocognitive Disorders (HAND) affect over half of HIV-infected  individuals, despite antiretroviral therapy (ART). Therapeutically targetable  mechanisms underlying HAND remain elusive, partly due to a lack of a proper model.  We developed a human-induced pluripotent stem cell (HiPSC) based model,  independently differentiating HiPSCs into neurons, astrocytes, and microglia, and  systematically combining to generate a tri-culture with or without HIV-infection and  ART. Single cell RNAseq analysis on tri-cultures with HIV-infected microglia revealed  inflammatory signatures in the microglia and EIF2 signaling in all three cell types.  Treatment with the antiretroviral compound EFZ mostly resolved these signatures.  However, EFZ increased RhoGDI and CD40 signaling in the HIV-infected microglia.  This activation was associated with a persistent increase in TNFa production b",
+  "tipo": "Expression profiling by high throughput sequencing",
+  "n": 16,
+  "fecha": "2020/04/27",
+  "supp": "CSV",
+  "taxon": "Homo sapiens",
+  "pares": [
+   "TNF/microglia",
+   "TNF/astrocito"
+  ]
+ },
+ {
+  "gse": "GSE135511",
+  "titulo": "Gene expression profiling of multiple sclerosis brain samples",
+  "resumen": "Recent studies of cortical pathology in secondary progressive multiple sclerosis have shown that a more severe clinical course and the presence of extended subpial grey matter lesions with significant neuronal/glial loss and microglial activation are associated with meningeal inflammation, including the presence of lymphoid-like structures in the subarachnoid space in a proportion of cases.   To investigate the molecular consequences of pro-inflammatory and cytotoxic molecules diffusing from the meninges into the underlying grey matter, we carried out gene expression profiling analysis of the motor cortex from 20 post-mortem multiple sclerosis brains with and without substantial meningeal inflammation and 10 non-neurological controls.    Gene expression profiling of grey matter lesions and normal appearing grey matter not only confirmed the substantial pathological cell changes, which we",
+  "tipo": "Expression profiling by array",
+  "n": 50,
+  "fecha": "2019/12/17",
+  "supp": "TXT",
+  "taxon": "Homo sapiens",
+  "pares": [
+   "TNF/microglia"
+  ]
+ },
+ {
+  "gse": "GSE311451",
+  "titulo": "Engineered in vitro microvascular model of the blood-brain-tumor barrier to probe vascular biology of pediatric diffuse midline glioma",
+  "resumen": "Diffuse midline glioma (DMG) is a highly aggressive pediatric brain tumor that is difficult to treat because the blood-brain-tumor barrier (BBTB) prevents most drugs from reaching the tumor.  A major obstacle for understanding this tumor-vascular niche is the lack of a perfusable vascular model of DMG. To address this, we have established an in vitro model of the DMG-BBTB, comprised of a co-culture of patient-derived DMG tumor cells, primary human brain microvascular endothelial cells, astrocytes, and vascular pericytes, embedded in a fibrin matrix within a microfluidic chip. We report the development and characterization of self-assembled microvascular networks, with consistent vasculature development across a range of tumor cell densities. Perfusion studies showed no significant alterations in vascular permeability when tumor cells were present. To elucidate transcriptomic changes, we ",
+  "tipo": "Expression profiling by high throughput sequencing",
+  "n": 6,
+  "fecha": "2026/10/15",
+  "supp": "RDS, TAR",
+  "taxon": "Homo sapiens",
+  "pares": [
+   "TNF/astrocito"
+  ]
+ },
+ {
+  "gse": "GSE316338",
+  "titulo": "Human spinal cord organoids recapitulate developmental and disease-associated oligodendrocyte lineage signatures [scRNA-Seq]",
+  "resumen": "Human spinal organoids (hSpO), assembloids (human cortical organoid assembled to hSpO and 3D human muscle), and assembloids treated with cytokine cocktail TNF-α, IL-1α, and C1q (TIC) were dissociated. All dissociations were enriched for either astrocytes or oligodendrocytes through immunopanning, then sequenced.",
+  "tipo": "Expression profiling by high throughput sequencing",
+  "n": 10,
+  "fecha": "2026/06/01",
+  "supp": "MTX, RDS, TSV",
+  "taxon": "Homo sapiens",
+  "pares": [
+   "TNF/astrocito"
+  ]
+ },
+ {
+  "gse": "GSE243254",
+  "titulo": "Addressing human astrogliosis in a human iPSC-derived 3D CNS model",
+  "resumen": "Astrogliosis is an inflammatory process by which astrocytes undergo morphological, transcriptional, and functional changes that primarily contribute to tissue healing and restore CNS homeostasis as a response to neuroinflammation. However, excessive astrocyte activation causes neuronal death, immune cell activation and infiltration, and chronic neuroinflammation. The advent of human induced pluripotent stem cell (hiPSC)-derived three-dimensional (3D) models has aided research of complex CNS processes by generating complex structures of neural cells able to decode the molecular mechanisms that trigger and sustain astrocyte activation and drive microenvironment remodeling in the human CNS. Despite depicting interactions between different brain cell types and their microenvironment, the lack of reproducibility, and immature/activated cell phenotypes typical of these models limit their utili",
+  "tipo": "Expression profiling by high throughput sequencing",
+  "n": 20,
+  "fecha": "2025/07/02",
+  "supp": "CSV",
+  "taxon": "Homo sapiens",
+  "pares": [
+   "TNF/astrocito"
+  ]
+ },
+ {
+  "gse": "GSE279308",
+  "titulo": "Direct effects of prolonged TNF-α and IL-6 exposure on neural activity in human iPSC-derived neuron-astrocyte co-cultures",
+  "resumen": "In a concentration-response study, we have employed a human-relevant brain microphysiological system (bMPS), containing human-iPSC derived glutamatergic and GABAergic neurons co-cultured with primary human astrocytes, to monitor and detect the changes in the electrical activity of engineered human iPSC-derived neural networks to increasing concentrations of tumor necrosis factor alpha (TNF). Transcriptomic analysis was conducted at day 7 of exposure to evaluate gene expression changes that could have contributed to how neurons communicated following TNF exposure.",
+  "tipo": "Expression profiling by high throughput sequencing",
+  "n": 31,
+  "fecha": "2025/03/05",
+  "supp": "TXT",
+  "taxon": "Homo sapiens",
+  "pares": [
+   "TNF/astrocito"
+  ]
+ },
+ {
+  "gse": "GSE264511",
+  "titulo": "Astrocytes Originated from Neural Stem Cells Drive Regenerative Remodeling of Pathologic CSPGs in Spinal Cord Injury",
+  "resumen": "Neural degeneration is a hallmark of spinal cord injury (SCI). Multipotent neural precursor cells (NPCs) have the potential to reconstruct the damaged neuron-glia network due to their tri-lineage capacity to generate neurons, astrocytes and oligodendrocytes. However, astrogenesis is the predominant fate of resident or transplanted NPCs in the SCI milieu adding to the abundant number of residents astrocytes in the lesion. How NPC-derived astrocytes respond to the inflammatory milieu of SCI, and the mechanisms by which they contribute to the post-injury recovery processes remain largely unknown. Here, we uncover that activated NPC-derived astrocytes exhibit distinct molecular signature that is immune modulatory and foster neurogenesis, neuronal maturity and synaptogenesis. Mechanistically, NPC-derived astrocytes perform regenerative matrix remodeling by clearing the inhibitory chondroitin ",
+  "tipo": "Expression profiling by high throughput sequencing",
+  "n": 14,
+  "fecha": "2024/09/20",
+  "supp": "TXT",
+  "taxon": "Homo sapiens",
+  "pares": [
+   "TNF/astrocito"
+  ]
+ },
+ {
+  "gse": "GSE239320",
+  "titulo": "An Efficient Direct Conversion Strategy to Generate Functional Astrocytes from Human Adult Fibroblasts",
+  "resumen": "Direct reprogramming approaches offer an attractive alternative to stem-cell-derived models, allowing the retention of epigenetic information and age-associated cellular phenotypes. To explore such age-related phenotypes, several groups have generated multiple neuronal subtypes, neural progenitor cells, oligodendrocytes, and other cell types directly from fibroblasts. Other groups have had success at the efficient conversion of embryonic fibroblasts to astrocytes but have not yet achieved similar conversion efficiency for adult human fibroblasts. In order to generate astrocytes for the study of age-related diseases, we developed an improved direct conversion strategy employing a combination of small molecules to activate specific pathways that induce trans-differentiation of human adult fibroblasts to astrocytes. We demonstrate that this method produces mature GFAP+/S100β+ cells at high ",
+  "tipo": "Expression profiling by high throughput sequencing",
+  "n": 9,
+  "fecha": "2024/08/31",
+  "supp": "TXT",
+  "taxon": "Homo sapiens",
+  "pares": [
+   "TNF/astrocito"
+  ]
+ },
+ {
+  "gse": "GSE126750",
+  "titulo": "Transcriptome analysis of senescent and reactive human fetal astrocytes",
+  "resumen": "Senescence was recently linked to neurodegeneration. Senescent as well as reactive astrocytes were detected in Parkinson’s disease postmortem brains. This study aimed to determine differences and similarities between senescent and reactive astrocytes. Astrocytes were treated with the stressors hydrogen peroxide or rotenone to induce senescence or with the cytokines TNFa+IL1a or with IL1b to induce reactivity in astrocytes. Comparing the transcriptome of senescent and reactive astrocytes revealed a set of genes specific to senescent astrocytes together with genes regulated in a similar way in both astrocyte states.",
+  "tipo": "Expression profiling by high throughput sequencing",
+  "n": 15,
+  "fecha": "2021/06/09",
+  "supp": "CSV",
+  "taxon": "Homo sapiens",
+  "pares": [
+   "TNF/astrocito",
+   "IL1B/astrocito"
+  ]
+ },
+ {
+  "gse": "GSE166769",
+  "titulo": "Control (healthy) iPSC-derived astrocytes treated with: Media (control) or aSYN F110 10uM",
+  "resumen": "The overall goal was to identify changes in gene expression following treatment with aSYN F110 compared to control (untreated). Alpha-synuclein (αSYN) protein has been observed in reactive astrocytes in PD patients’ brains, raising the question of how αSYN, neuroinflammation, and astrocytes interact in PD pathogenesis. Here, we examined the cellular changes triggered by tumor necrosis factor alpha (TNFα) and different αSYN species in astrocytes derived from induced pluripotent stem cells. Human astrocytes treated with TNFα displayed a strong reactive pro-inflammatory phenotype with upregulation of pro-inflammatory gene networks, activation of the NF-kB pathway, and release of pro-inflammatory cytokines, whereas those treated with high molecular weight αSYN fibrils acquired a reactive antigen (cross-)presenting phenotype with upregulation of MHC genes and increased HLA-DR/DQ/DP and HLA-F ",
+  "tipo": "Expression profiling by array",
+  "n": 8,
+  "fecha": "2021/02/16",
+  "supp": "CEL, XLSX",
+  "taxon": "Homo sapiens",
+  "pares": [
+   "TNF/astrocito"
+  ]
+ },
+ {
+  "gse": "GSE166768",
+  "titulo": "Control (healthy) iPSC-derived astrocytes treated with: Media (control), TNFa 100ug/ml, Monomeric aSYN 10uM, or Fibril aSYN 10uM",
+  "resumen": "The overall goal was to identify changes in gene expression following treatment with TNFa, monomeric, or fibril aSYN compared to control (untreated). Alpha-synuclein (αSYN) protein has been observed in reactive astrocytes in PD patients’ brains, raising the question of how αSYN, neuroinflammation, and astrocytes interact in PD pathogenesis. Here, we examined the cellular changes triggered by tumor necrosis factor alpha (TNFα) and different αSYN species in astrocytes derived from induced pluripotent stem cells. Human astrocytes treated with TNFα displayed a strong reactive pro-inflammatory phenotype with upregulation of pro-inflammatory gene networks, activation of the NF-kB pathway, and release of pro-inflammatory cytokines, whereas those treated with high molecular weight αSYN fibrils acquired a reactive antigen (cross-)presenting phenotype with upregulation of MHC genes and increased H",
+  "tipo": "Expression profiling by array",
+  "n": 16,
+  "fecha": "2021/02/16",
+  "supp": "CEL, XLSX",
+  "taxon": "Homo sapiens",
+  "pares": [
+   "TNF/astrocito"
+  ]
+ },
+ {
+  "gse": "GSE120411",
+  "titulo": "Human induced pluripotent stem cell-derived astrocytes are differentially activated by multiple sclerosis-associated cytokines",
+  "resumen": "Recent studies highlighted the importance of astrocytes in neuroinflammatory diseases, interacting closely with other CNS cells but also with the immune system. However, due to the difficulty in obtaining human astrocytes, their role in these pathologies is still poorly characterized. Here, we develop a new serum-free protocol to differentiate human iPSCs into astrocytes. Gene expression and functional assays show that our protocol consistently yields a highly enriched population of resting mature astrocytes across the thirteen hiPSC lines differentiated. Using this new model, we first highlight the importance of serum-free media for astrocyte culture to generate resting astrocytes. Second, we assess the astrocytic response to IL-1β, TNFα and IL-6, all cytokines important in neuroinflammation, such as multiple sclerosis. Our study reveals very specific profiles of reactive astrocytes dep",
+  "tipo": "Expression profiling by high throughput sequencing",
+  "n": 48,
+  "fecha": "2018/11/01",
+  "supp": "TXT",
+  "taxon": "Homo sapiens",
+  "pares": [
+   "TNF/astrocito",
+   "IL1B/astrocito"
+  ]
+ },
+ {
+  "gse": "GSE313917",
+  "titulo": "Complement Protease C1s Drives Immunosuppression in Mesenchymal Glioblastoma by Rewiring Microglia Metabolism",
+  "resumen": "The mesenchymal (MES) subtype of glioblastoma (GBM) exhibits a highly immunosuppressive tumor microenvironment (TME) and poor prognosis, but the underlying mechanism remains largely unclear. Herein, we demonstrate that the MES-GBM cells-derived complement protease C1s plays a crucial role in suppressing anti-tumor immunity and fostering resistance to immunotherapy in GBM. Complement components C1s and C1r are highly expressed in MES-GBM via the IL-1β/NF-κB signaling pathway. C1s binds to FGFR1 on microglial cells and cleaves FGF2, thereby inhibiting the FGFR1 pathway. This inhibition promotes mitochondrial oxidative phosphorylation and M2 microglial polarization. Depletion of C1s in MES-GBM cells restores CD8+ T cell anti-tumor immunity and inhibits GBM tumorigenesis. Furthermore, the inhibition of C1s with BCX1470 reduces tumor growth and enhances GBM sensitivity to anti-PD-L1 immunothe",
+  "tipo": "Expression profiling by high throughput sequencing",
+  "n": 6,
+  "fecha": "2026/07/01",
+  "supp": "CSV",
+  "taxon": "Homo sapiens",
+  "pares": [
+   "IL1B/microglia"
+  ]
+ },
+ {
+  "gse": "GSE299859",
+  "titulo": "Targeting the STING-NFκB Pathway via BTK Inhibition: A Dual-Mechanism Therapeutic Strategy Mitigating Neuronal and Microglial Dysfunction in Amyotrophic Lateral Sclerosis [RNA-seq]",
+  "resumen": "Amyotrophic lateral sclerosis (ALS) is a devastating neurodegenerative disorder with limited therapeutic interventions. We identified the cGAS-STING-NFκB pathway as a dual therapeutic target that combats both neuronal degeneration and neurotoxic glial activity in ALS. Utilizing SOD1-mutant human iPSC-differentiated motor neurons(hiPSC-MNs) and microglia(hiPSC-MGs), we demonstrated that ALS hiPSC-MGs displayed a pronounced proinflammatory phenotype, characterized by significant inflammatory marker elevation (NLRP3 increased 0.66-fold, secreted IL-1β elevated 2.85-fold compared to controls) and compromised phagocytic capacity (48% reduction in bioparticle uptake). Concurrently, ALS hiPSC-MNs exhibit DNA damage, activating STING-NFκB signaling and triggering caspase-3-mediated apoptosis. Notably, co-culture experiments revealed that inflammatory hiPSC-MGs substantially increased neuronal ap",
+  "tipo": "Expression profiling by high throughput sequencing",
+  "n": 6,
+  "fecha": "2026/06/13",
+  "supp": "XLS",
+  "taxon": "Homo sapiens",
+  "pares": [
+   "IL1B/microglia"
+  ]
+ },
+ {
+  "gse": "GSE299856",
+  "titulo": "Targeting the STING-NFκB Pathway via BTK Inhibition: A Dual-Mechanism Therapeutic Strategy Mitigating Neuronal and Microglial Dysfunction in Amyotrophic Lateral Sclerosis [scRNA-seq]",
+  "resumen": "Amyotrophic lateral sclerosis (ALS) is a devastating neurodegenerative disorder with limited therapeutic interventions. We identified the cGAS-STING-NFκB pathway as a dual therapeutic target that combats both neuronal degeneration and neurotoxic glial activity in ALS. Utilizing SOD1-mutant human iPSC-differentiated motor neurons(hiPSC-MNs) and microglia(hiPSC-MGs), we demonstrated that ALS hiPSC-MGs displayed a pronounced proinflammatory phenotype, characterized by significant inflammatory marker elevation (NLRP3 increased 0.66-fold, secreted IL-1β elevated 2.85-fold compared to controls) and compromised phagocytic capacity (48% reduction in bioparticle uptake). Concurrently, ALS hiPSC-MNs exhibit DNA damage, activating STING-NFκB signaling and triggering caspase-3-mediated apoptosis. Notably, co-culture experiments revealed that inflammatory hiPSC-MGs substantially increased neuronal ap",
+  "tipo": "Expression profiling by high throughput sequencing",
+  "n": 6,
+  "fecha": "2026/06/13",
+  "supp": "MTX, TSV",
+  "taxon": "Homo sapiens",
+  "pares": [
+   "IL1B/microglia"
+  ]
+ },
+ {
+  "gse": "GSE307512",
+  "titulo": "Single-nucleus transcriptomics reveals sepsis-related neurovascular dysfunction in the human hippocampus",
+  "resumen": "Sepsis is increasingly recognized as a major precipitant of long-term cognitive impairment, yet the cellular mechanisms underlying hippocampal vulnerability remain elusive. Using single-nucleus RNA sequencing of human hippocampal tissues from sepsis and control patients, we identied profound neurovascular alterations involving 21 distinct cell populations. Notably, astrocytes and microglia exhibited marked polarization: Astrocyte 2 showed simultaneous upregulation of neurotoxic A1 and neuroprotective A2 gene signatures in sepsis, whereas Astrocyte 1 displayed reduced A1 activity and a relatively quiescent pro le. In parallel, Microglia 2 demonstrated a prominent M1-like in ammatory signature, including elevated expression of HLA-DRA, IL1B, and TNF, while Microglia 1 downregulated both M1 and M2 markers, suggesting a hypo-responsive state. Intercellular communication analysis revealed int",
+  "tipo": "Expression profiling by high throughput sequencing",
+  "n": 6,
+  "fecha": "2025/09/11",
+  "supp": "RDS",
+  "taxon": "Homo sapiens",
+  "pares": [
+   "IL1B/microglia",
+   "IL1B/astrocito"
+  ]
+ },
+ {
+  "gse": "GSE271810",
+  "titulo": "Modeling Hereditary Diffuse Leukoencephalopathy with Axonal Spheroids using microglia-sufficient brain organoids",
+  "resumen": "Hereditary diffuse leukoencephalopathy with axonal spheroids (HDLS) is a rare, fatal, adult-onset neurodegenerative disease that is most often caused by mutations affecting the Colony Stimulating factor-1 Receptor (CSF-1R). To understand how CSF-1R-mutation affects human microglia – the specialized brain-resident macrophages of the central nervous system – and the downstream consequences for neuronal cells, we used a macrophage and forebrain organoid co-culture system based on induced pluripotent stem cells generated from two patients with HDLS, with CSF-1R gene-corrected isogenic organoids as controls. Macrophages derived from iPSC (iMacs) of patients exhibited a metabolic shift towards the glycolytic pathway and reduced CSF-1 sensitivity, which was associated with higher levels of IL-1β production and an activated inflammatory phenotype. Bulk RNA sequencing revealed that iMacs adopt a ",
+  "tipo": "Expression profiling by high throughput sequencing",
+  "n": 32,
+  "fecha": "2024/12/31",
+  "supp": "XLSX",
+  "taxon": "Homo sapiens",
+  "pares": [
+   "IL1B/microglia"
+  ]
+ },
+ {
+  "gse": "GSE200354",
+  "titulo": "RNA-sequencing analysis of pro-inflammatory cytokine stimulation of HMC3 microglia and HOG oligodendroglioma cell lines",
+  "resumen": "Here we have stimulated human fetal microglia HMC3 cells and human oligodendroglioma HOG cells with LPS for 24 hours and subsequently with a combination of TNFα and IL-1β for 24 hours , and analyzed their transcriptome-wide response to compare the responsivity of the two cell lines to the pro-inflammatory stimuli.",
+  "tipo": "Expression profiling by high throughput sequencing",
+  "n": 4,
+  "fecha": "2022/05/02",
+  "supp": "TXT",
+  "taxon": "Homo sapiens",
+  "pares": [
+   "IL1B/microglia"
+  ]
+ },
+ {
+  "gse": "GSE193161",
+  "titulo": "In-depth molecular profiling specifies human retinal microglia identity",
+  "resumen": "Microglia are the tissue-resident macrophages of the retina and brain, being critically involved in organ development, tissue homeostasis, and response to cellular damage. Until now, little is known about the transcriptional profile of human retinal microglia and how they differentiate from peripheral monocytes, as well as from brain microglia. Additionally, the degree to which mice are suitable models for human retinal microglia is still not clear. The present study applies fluorescence-activated cell sorting to isolate human retinal microglia from enucleated eyes and compares their transcriptional profile with that of whole retinal tissue, as well as classical, intermediate and non-classical monocytes. In addition, human retinal microglia are compared to murine retinal microglia, isolated from at least two-years old Cx3cr1GFP/+ mice, as well as human brain microglia obtained from the l",
+  "tipo": "Expression profiling by high throughput sequencing",
+  "n": 48,
+  "fecha": "2022/03/04",
+  "supp": "CSV",
+  "taxon": "Homo sapiens",
+  "pares": [
+   "IL1B/microglia"
+  ]
+ },
+ {
+  "gse": "GSE187452",
+  "titulo": "Transcriptomic and functional analysis of Ab1-42 oligomer-stimulated human monocyte-derived microglia-like cells",
+  "resumen": "Dysregulation of microglial function contributes to Alzheimer’s disease (AD) pathogenesis. Several genetic and transcriptome studies have revealed microglia specific genetic risk factors, and changes in microglia expression profiles in AD pathogenesis, viz. the human-Alzheimer’s microglia/myeloid (HAM) profile in AD patients and the disease-associated microglia profile (DAM) in AD mouse models. The transcriptional changes involve genes in immune and inflammatory pathways, and in pathways associated with Aβ clearance. Aβ oligomers have been suggested to be the initial trigger of microglia activation in AD. To study the direct response to Aβ oligomers exposure, we assessed changes in gene expression in an in vitro model for microglia, the human monocyte-derived microglial-like (MDMi) cells. We confirmed the initiation of an inflammatory profile following LPS stimulation, based on increased",
+  "tipo": "Expression profiling by high throughput sequencing",
+  "n": 40,
+  "fecha": "2022/01/09",
+  "supp": "TSV",
+  "taxon": "Homo sapiens",
+  "pares": [
+   "IL1B/microglia",
+   "IL1B/astrocito"
+  ]
+ },
+ {
+  "gse": "GSE290343",
+  "titulo": "Caloric restriction mimetic 2-deoxyglucose alters metabolic and transcriptomic phenotype in association with changes in chromatin accessibility in human astrocytes [RNA-Seq]",
+  "resumen": "Caloric restriction and ketogenic diets may modify the progression of neurological disorders, including HIV-associated neurological disorders and Alzheimer’s disease, in part by influencing astrocyte function. This study examines how metabolic substrate availability affects metabolic processes and gene expression in human astrocytes. We exposed astrocytes to the glycolysis inhibitor 2-deoxyglucose (2-DG) prior to stimulation with interleukin-1β and measured extracellular flux using the Seahorse ® platform. We next analyzed gene expression and chromatin accessibility changes using RNA-sequencing and ATAC-sequencing, respectively. Finally, we tested the effects of glucose deprivation and the ketone body β-hydroxybutyrate (BHB) on inflammatory gene expression. 2-DG reduced oxygen consumption rate and extracellular acidification rate in the presence of IL-1β, while concomitantly decreasing e",
+  "tipo": "Expression profiling by high throughput sequencing",
+  "n": 8,
+  "fecha": "2025/06/16",
+  "supp": "TXT",
+  "taxon": "Homo sapiens",
+  "pares": [
+   "IL1B/astrocito"
+  ]
+ },
+ {
+  "gse": "GSE290342",
+  "titulo": "Caloric restriction mimetic 2-deoxyglucose alters metabolic and transcriptomic phenotype in association with changes in chromatin accessibility in human astrocytes [ATAC-Seq]",
+  "resumen": "Caloric restriction and ketogenic diets may modify the progression of neurological disorders, including HIV-associated neurological disorders and Alzheimer’s disease, in part by influencing astrocyte function. This study examines how metabolic substrate availability affects metabolic processes and gene expression in human astrocytes. We exposed astrocytes to the glycolysis inhibitor 2-deoxyglucose (2-DG) prior to stimulation with interleukin-1β and measured extracellular flux using the Seahorse ® platform. We next analyzed gene expression and chromatin accessibility changes using RNA-sequencing and ATAC-sequencing, respectively. Finally, we tested the effects of glucose deprivation and the ketone body β-hydroxybutyrate (BHB) on inflammatory gene expression. 2-DG reduced oxygen consumption rate and extracellular acidification rate in the presence of IL-1β, while concomitantly decreasing e",
+  "tipo": "Genome binding/occupancy profiling by high throughput sequencing",
+  "n": 12,
+  "fecha": "2025/06/16",
+  "supp": "TXT",
+  "taxon": "Homo sapiens",
+  "pares": [
+   "IL1B/astrocito"
+  ]
+ },
+ {
+  "gse": "GSE201555",
+  "titulo": "Transcriptional analysis of primary astrocytes from human fœtal brain inflamed or not with IL-1 beta and subsequently exposed to IL-27",
+  "resumen": "To examine the broad impact of IL-27 on human astrocytes, we performed a microarray analysis assessing >20,000 well annotated genes on primary astrocytes culture from four fetal brain donors. Astrocytes were inflamed or not using human recombinant IL-1 beta (20 ng/mL) befor being exposed or not to human recombinant IL-27 (100 ng/mL). Our goal was to investigate the impact of interleukin-27 on the gene expression profil of human astrocytes",
+  "tipo": "Expression profiling by array",
+  "n": 16,
+  "fecha": "2022/09/15",
+  "supp": "CEL",
+  "taxon": "Homo sapiens",
+  "pares": [
+   "IL1B/astrocito"
+  ]
+ },
+ {
+  "gse": "GSE157509",
+  "titulo": "Increased IL-6 and altered inflammatory response in bipolar disorder patient-derived astrocytes",
+  "resumen": "The goals of this study are to examine responses to inflammation in astrocytes from  induced pluripotent stem cells derived from healthy controls and bipolar disorder patients. We examine the transcriptomic inflmmatory signature of generated astrocytes following Il1Beta exposure in BD vs. control Results: BD-patient astrocytes show a unique inflammatory response with differentially regulated genes.",
+  "tipo": "Expression profiling by high throughput sequencing",
+  "n": 33,
+  "fecha": "2021/03/19",
+  "supp": "TXT",
+  "taxon": "Homo sapiens",
+  "pares": [
+   "IL1B/astrocito"
+  ]
+ },
+ {
+  "gse": "GSE160092",
+  "titulo": "The cannabinoid agonist WIN55,212-2 (WIN) suppresses the inflammation-associated transcriptional response of astrocytes to interleukin 1 beta",
+  "resumen": "Accumulating evidence suggest that the endocannabinoid system is an attractive target to attenuate inflammatory responses that are implicated in neurodegeneration. Alterations in astrocytic functions play a crucial role in neuroinflammation as a consequence of the loss of their neuroprotective role or the gain of their toxic inflammatory properties. In this study, we explore the possible immunosuppressive action of the cannabinoid receptor agonist WIN55,212-2 using an in vitro model of primary human astrocytes that are activated by the pro-inflammatory cytokine interleukin 1 beta (IL1B). Genome-wide transcriptomic analysis using RNA-seq revealed that the pretreatment of astrocytic cultures with WIN55, 212-2 prevents the transcriptional activation of pro-inflammatory genes induced by IL1B. We report the immunosuppressive function of WIN55,212-2 in replicates RNA samples that were extracte",
+  "tipo": "Expression profiling by high throughput sequencing",
+  "n": 8,
+  "fecha": "2021/01/01",
+  "supp": "TXT",
+  "taxon": "Homo sapiens",
+  "pares": [
+   "IL1B/astrocito"
+  ]
+ },
+ {
+  "gse": "GSE306820",
+  "titulo": "Generation and characterization of iPSC derived microglia from blood derived PBMCs for in vitro modeling of stimuli-specific neuroimmune responses",
+  "resumen": "Microglia are highly specialized brain immune cells which express several genes known to influence the risk of developing Alzheimer’s disease. While interest in harnessing the potential neuroprotective functions of microglia using targeted therapeutics is high, it remains challenging to test emerging tool molecules for their potential biological effects in physiologically relevant model systems. Here we describe the generation of iPS cell lines from donor somatic cells (PBMCs) using non-integrating episomal reprogramming vectors for the downstream stepwise differentiation of iPSC-derived microglia (iMG). We find that our stepwise differentiation protocol reproducibly generates iMG expressing several microglia signature genes. Moreover, these iMG are highly morphologically and transcriptionally dynamic. We challenge iMG with diverse stimuli and find that iMG respond to myelin debris by ro",
+  "tipo": "Expression profiling by high throughput sequencing",
+  "n": 16,
+  "fecha": "2025/09/02",
+  "supp": "CSV, TXT",
+  "taxon": "Homo sapiens",
+  "pares": [
+   "IL4/microglia"
+  ]
+ },
+ {
+  "gse": "GSE273912",
+  "titulo": "Cytokine exposure of human macrophages induces disease-associated microglia transcriptional signatures",
+  "resumen": "Myeloid cells including brain-resident macrophages (microglia) and peripheral macrophages play a crucial role in various pathological conditions, including neurodegenerative diseases such as Alzheimer's disease (AD). They adapt to extracellular stimuli by acquiring various transcriptional states. Understanding of how these states are regulated is limited due to a lack of tools that enable robust reprogramming toward disease-associated phenotypes. In this study, we investigated the effects of a cytokine mix, including interleukin-4 (IL-4), colony stimulating factor 1 (CSF1/M-CSF), interleukin 34 (IL-34) and transforming growth factor beta (TGFβ), on human THP-1 macrophages to elucidate their potential reprogramming towards disease-associated phenotypes and subsequential functional changes. Our results indicate that treatment with the cytokine mix led to significant transcriptomic changes,",
+  "tipo": "Expression profiling by high throughput sequencing",
+  "n": 4,
+  "fecha": "2025/06/23",
+  "supp": "MTX, TSV",
+  "taxon": "Homo sapiens",
+  "pares": [
+   "IL4/microglia",
+   "TGFB1/microglia"
+  ]
+ },
+ {
+  "gse": "GSE273482",
+  "titulo": "Cytokine exposure of human macrophages induces disease-associated microglia transcriptional signatures",
+  "resumen": "Myeloid cells including brain-resident macrophages (microglia) and peripheral macrophages play a crucial role in various pathological conditions, including neurodegenerative diseases such as Alzheimer's disease (AD). They adapt to extracellular stimuli by acquiring various transcriptional states. Understanding of how these states are regulated is limited due to a lack of tools that enable robust reprogramming toward disease-associated phenotypes. In this study, we investigated the effects of a cytokine mix, including interleukin-4 (IL-4), colony stimulating factor 1 (CSF1/M-CSF), interleukin 34 (IL-34) and transforming growth factor beta (TGFβ), on human THP-1 macrophages to elucidate their potential reprogramming towards disease-associated phenotypes and subsequential functional changes. Our results indicate that treatment with the cytokine mix led to significant transcriptomic changes,",
+  "tipo": "Expression profiling by high throughput sequencing",
+  "n": 16,
+  "fecha": "2024/09/01",
+  "supp": "TXT",
+  "taxon": "Homo sapiens",
+  "pares": [
+   "IL4/microglia",
+   "TGFB1/microglia"
+  ]
+ },
+ {
+  "gse": "GSE207629",
+  "titulo": "Functional characterization of Alzheimer´s disease genetic variants in microglia",
+  "resumen": "Alzheimer’s disease (AD) is an age-related neurodegenerative progressive disorder affecting 10% of people over 65. Less than 5% of patients have known causal genetic mutations while the exact cause of AD for the majority of patients, especially the late onset form, is unknown. Large scale epigenomic studies revealed that disease associated SNPs are highly enriched in cell-type-specific cis-regulatory elements. In AD, SNPs are more significantly enriched in the regulatory regions of myeloid lineages rather than the neuronal cells. However, how AD SNPs affect microglia enhancers, and more interestingly differentially affect state-specific enhancers such as activated upon stimulation, e.g. viral infection, remain largely unexplored. In this study we identified cis-regulatory elements in both resting and IFN-beta stimulated microglia and further functionally characterized how regulatory SNPs",
+  "tipo": "Expression profiling by high throughput sequencing",
+  "n": 4,
+  "fecha": "2023/07/31",
+  "supp": "MTX, TSV",
+  "taxon": "Homo sapiens",
+  "pares": [
+   "IL4/microglia"
+  ]
+ },
+ {
+  "gse": "GSE76737",
+  "titulo": "Expression data from polarized adult human microglia and macrophages",
+  "resumen": "This SuperSeries is composed of the SubSeries listed below.",
+  "tipo": "Expression profiling by array",
+  "n": 30,
+  "fecha": "2016/02/01",
+  "supp": "CEL, CHP",
+  "taxon": "Homo sapiens",
+  "pares": [
+   "IL4/microglia",
+   "IL10/microglia"
+  ]
+ },
+ {
+  "gse": "GSE76736",
+  "titulo": "Expression data from polarized adult human macrophages",
+  "resumen": "Myeloid cells are prominent cellular constituents of the CNS. Under physiologic conditions, these include microglia within the parenchyma and systemic compartment derived macrophages localized to the perivascular spaces. Defining the relative distribution and functions of microglia versus blood-derived macrophages in the CNS parenchyma under pathologic conditions remains a challenge due to limitations in being able to distinguish these cell types. Approaches to distinguishing microglia and macrophages in experimental models include use of chimeric and parabiotic animals and molecular genetic techniques to selectively differentially label or delete a specific cell type. The current report will compare gene expression of human microglia and macrophages under distinct states of activation or “polarization” and relate these to their roles in tissue injury and protection /repair in the centra",
+  "tipo": "Expression profiling by array",
+  "n": 15,
+  "fecha": "2016/02/01",
+  "supp": "CEL, CHP",
+  "taxon": "Homo sapiens",
+  "pares": [
+   "IL4/microglia",
+   "IL10/microglia",
+   "TGFB1/microglia"
+  ]
+ },
+ {
+  "gse": "GSE76734",
+  "titulo": "Expression data from polarized adult human microglia",
+  "resumen": "Myeloid cells are prominent cellular constituents of the CNS. Under physiologic conditions, these include microglia within the parenchyma and systemic compartment derived macrophages localized to the perivascular spaces. Defining the relative distribution and functions of microglia versus blood-derived macrophages in the CNS parenchyma under pathologic conditions remains a challenge due to limitations in being able to distinguish these cell types. Approaches to distinguishing microglia and macrophages in experimental models include use of chimeric and parabiotic animals and molecular genetic techniques to selectively differentially label or delete a specific cell type. The current report will compare gene expression of human microglia and macrophages under distinct states of activation or “polarization” and relate these to their roles in tissue injury and protection /repair in the centra",
+  "tipo": "Expression profiling by array",
+  "n": 15,
+  "fecha": "2016/02/01",
+  "supp": "CEL, CHP",
+  "taxon": "Homo sapiens",
+  "pares": [
+   "IL4/microglia",
+   "IL10/microglia",
+   "TGFB1/microglia"
+  ]
+ },
+ {
+  "gse": "GSE299790",
+  "titulo": "Human microglia remove intraneuronal a-synuclein aggregates in a stem cell model of Parkinson’s disease [scRNA-Seq]",
+  "resumen": "Microglia are the primary immune cells of the brain but their role in Parkinson’s disease is not fully understood. Although most studies suggest that chronic microglial activation is toxic to neurons, they also exert beneficial functions in the early stages of neuronal pathology that are not yet well defined. We used iPSC modelling to investigate how human microglia respond to α-synuclein aggregation that forms de novo in human dopaminergic neurons with α-synuclein gene triplication or is triggered by fibrils.  We found that microglia cleared Ser129 phosphorylated α-synuclein aggregates without exacerbating neurotoxicity, using a contact-dependent mechanism involving selective phagocytosis (i.e. trogocytosis) of neuronal sub-compartments that is independent of TREM2 or phosphotidylserine. In the presence of intraneuronal α-synuclein aggregates, microglia exhibited morphological changes a",
+  "tipo": "Expression profiling by high throughput sequencing",
+  "n": 8,
+  "fecha": "2026/10/16",
+  "supp": "TAR",
+  "taxon": "Homo sapiens",
+  "pares": [
+   "IL10/microglia"
+  ]
+ },
+ {
+  "gse": "GSE299369",
+  "titulo": "Human microglia remove intraneuronal a-synuclein aggregates in a stem cell model of Parkinson’s disease [bulk RNA-Seq]",
+  "resumen": "Microglia are the primary immune cells of the brain but their role in Parkinson’s disease is not fully understood. Although most studies suggest that chronic microglial activation is toxic to neurons, they also exert beneficial functions in the early stages of neuronal pathology that are not yet well defined. We used iPSC modelling to investigate how human microglia respond to α-synuclein aggregation that forms de novo in human dopaminergic neurons with α-synuclein gene triplication or is triggered by fibrils.  We found that microglia cleared Ser129 phosphorylated α-synuclein aggregates without exacerbating neurotoxicity, using a contact-dependent mechanism involving selective phagocytosis (i.e. trogocytosis) of neuronal sub-compartments that is independent of TREM2 or phosphotidylserine. In the presence of intraneuronal α-synuclein aggregates, microglia exhibited morphological changes a",
+  "tipo": "Expression profiling by high throughput sequencing",
+  "n": 6,
+  "fecha": "2026/10/07",
+  "supp": "H5, TSV",
+  "taxon": "Homo sapiens",
+  "pares": [
+   "IL10/microglia"
+  ]
+ },
+ {
+  "gse": "GSE290525",
+  "titulo": "Human microglia remove intraneuronal a-synuclein aggregates in a stem cell model of Parkinson’s disease",
+  "resumen": "Microglia are the primary immune cells of the brain but their role in Parkinson’s disease is not fully understood. Although most studies suggest that chronic microglial activation is toxic to neurons, they also exert beneficial functions in the early stages of neuronal pathology that are not yet well defined. We used iPSC modelling to investigate how human microglia respond to α-synuclein aggregation that forms de novo in human dopaminergic neurons with α-synuclein gene triplication or is triggered by fibrils.  We found that microglia cleared Ser129 phosphorylated α-synuclein aggregates without exacerbating neurotoxicity, using a contact-dependent mechanism involving selective phagocytosis (i.e. trogocytosis) of neuronal sub-compartments that is independent of TREM2 or phosphotidylserine. In the presence of intraneuronal α-synuclein aggregates, microglia exhibited morphological changes a",
+  "tipo": "Expression profiling by high throughput sequencing",
+  "n": 6,
+  "fecha": "2026/07/15",
+  "supp": "H5",
+  "taxon": "Homo sapiens",
+  "pares": [
+   "IL10/microglia"
+  ]
+ },
+ {
+  "gse": "GSE278224",
+  "titulo": "Acute IL-6 exposure triggers canonical IL6Ra signaling in hiPSC microglia, but not neural progenitor cells",
+  "resumen": "Background: Prenatal exposure to elevated interleukin (IL)-6 levels is associated with increased risk for psychiatric disorders with a putative neurodevelopmental origin, such as schizophrenia (SZ), autism spectrum condition (ASC) and bipolar disorder (BD). Although rodent models provide causal evidence for this association, we lack a detailed understanding of the cellular and molecular mechanisms in human model systems. To close this gap, we characterized the response of human induced pluripotent stem cell (hiPSC-)derived microglia-like cells (MGL) and neural progenitor cells (NPCs) to IL-6 in monoculture. Results: We observed that human forebrain NPCs did not respond to acute IL-6 exposure in monoculture at both protein and transcript levels due to the absence of IL6R expression and soluble (s)IL6Ra secretion. By contrast, acute IL-6 exposure resulted in STAT3 phosphorylation and incre",
+  "tipo": "Expression profiling by high throughput sequencing",
+  "n": 6,
+  "fecha": "2024/09/30",
+  "supp": "TXT",
+  "taxon": "Homo sapiens",
+  "pares": [
+   "IL10/microglia"
+  ]
+ },
+ {
+  "gse": "GSE94744",
+  "titulo": "Microglia and the immune response to a human temporal lobe seizure",
+  "resumen": "Inflammatory processes and cells of the immune system including brain-resident microglia are activated in the epilepsies. We examined shape, transcriptomic profile and expression of microglial markers in tissue from the temporal lobe of epileptic patients. In the basal state, transcripts and pathways associated with the anti-inflammatory cytokine IL10, were up-regulated in the tissue from more sclerotic regions.  We found that seizures also induce dynamic immune responses and change microglial phenotype. A pseudo-temporal ordering of the delay between the last seizure and tissue and analysis, based on immediate early gene expression, indicated an initial and local, innate immune response. At longer pseudo-time delays, infiltration of extra-cerebral cells, principally T-cells, contributed to the immune response. Ictal-like activity or ADP application in slices reproduced microglial activa",
+  "tipo": "Expression profiling by high throughput sequencing",
+  "n": 44,
+  "fecha": "2022/03/18",
+  "supp": "TSV",
+  "taxon": "Homo sapiens",
+  "pares": [
+   "IL10/microglia"
+  ]
+ },
+ {
+  "gse": "GSE306202",
+  "titulo": "Modeling Stimulus-Induced Stress Responses in Microglia-like Cells Using a Commercial iPSC-dCas9-KRAB Line",
+  "resumen": "This study investigates microglial responses to amyloid-beta (Aβ) and lipopolysaccharide (LPS) using human induced pluripotent stem cell (iPSC)-derived microglia-like cells (iMGLs). iMGLs were exposed to either Aβ or LPS and profiled by single-cell RNA sequencing (scRNA-seq) using the 10x Genomics platform. Transcriptomic analysis revealed both shared and stimulus-specific microglial activation states, characterized by inflammatory signaling, cell death pathways, and lipid metabolism. In parallel, a CRISPR-based pooled survival screen was performed to identify genes critical for microglial survival. Guide RNA representation was measured at multiple differentiation time points (days 12, 24, 36, and 45) to infer gene essentiality during iMGL development. Together, these datasets provide insights into the molecular programs driving microglial stress responses and survival under neuroinflamm",
+  "tipo": "Expression profiling by high throughput sequencing",
+  "n": 3,
+  "fecha": "2026/05/29",
+  "supp": "MTX, TSV",
+  "taxon": "Homo sapiens",
+  "pares": [
+   "TGFB1/microglia"
+  ]
+ },
+ {
+  "gse": "GSE306200",
+  "titulo": "Modeling Stimulus-Induced Stress Responses in Microglia-like Cells Using a Commercial iPSC-dCas9-KRAB Line",
+  "resumen": "This study investigates microglial responses to amyloid-beta (Aβ) and lipopolysaccharide (LPS) using human induced pluripotent stem cell (iPSC)-derived microglia-like cells (iMGLs). iMGLs were exposed to either Aβ or LPS and profiled by single-cell RNA sequencing (scRNA-seq) using the 10x Genomics platform. Transcriptomic analysis revealed both shared and stimulus-specific microglial activation states, characterized by inflammatory signaling, cell death pathways, and lipid metabolism. In parallel, a CRISPR-based pooled survival screen was performed to identify genes critical for microglial survival. Guide RNA representation was measured at multiple differentiation time points (days 12, 24, 36, and 45) to infer gene essentiality during iMGL development. Together, these datasets provide insights into the molecular programs driving microglial stress responses and survival under neuroinflamm",
+  "tipo": "Other",
+  "n": 5,
+  "fecha": "2026/05/29",
+  "supp": "CSV",
+  "taxon": "Homo sapiens",
+  "pares": [
+   "TGFB1/microglia"
+  ]
+ },
+ {
+  "gse": "GSE328042",
+  "titulo": "RNA-seq profiling of iPSC-derived microglia (iMicroglia) with wild-type or GPNMB knockout genotype",
+  "resumen": "Glycoprotein nonmetastatic melanoma B (GPNMB) is critical to cellular uptake of pathological forms of alpha-synuclein (aSyn), the hallmark disease protein in Parkinson's Disease (PD). Here, we demonstrate that the non-membrane-anchored, extracellular domain of GPNMB can function in a non-cell-autonomous manner. In human brain, GPNMB is widely expressed in neurons and microglia. In induced pluripotent stem cell-derived microglia (iMicroglia), GPNMB expression and secretion increase with exposure to apoptotic neurons. In the aSyn fibril-seeded model of PD, iMicroglia-derived GPNMB enhances neuronal aSyn uptake and development of aSyn pathology, including in GPNMB knockout neurons. This dataset contains bulk RNA-seq data from iPSC-derived microglia (iMicroglia) differentiated using the Brownjohn protocol from isogenic GPNMB wild-type (WT) and GPNMB knockout (KO) iPSC lines (3 biological rep",
+  "tipo": "Expression profiling by high throughput sequencing",
+  "n": 6,
+  "fecha": "2026/05/06",
+  "supp": "CSV, TSV",
+  "taxon": "Homo sapiens",
+  "pares": [
+   "TGFB1/microglia"
+  ]
+ },
+ {
+  "gse": "GSE321698",
+  "titulo": "Targeted Cellular Micropharmacies Deliver Therapeutic Agents to the Brain",
+  "resumen": "The systemic administration of therapeutic agents, particularly large, charged molecules such as antibodies, has limited efficacy in treating central nervous system (CNS) disorders. In addition, the slow progression of neurodegenerative diseases makes repeated intrathecal injections unfeasible. Alzheimer’s disease is characterized by the accumulation of Aβ amyloid plaques. Microglia contribute to the clearance of Aβ, but are inhibited by the expression of CD33. Therefore, antibody blocking of CD33 may enhance the phagocytosis of Aβ by microglial cells, slowing AD progression. Here, we use cells as “targeted cellular micropharmacies” that are retained in the CNS to deliver therapeutic proteins directly into the brain. To achieve this, we genetically engineered CD4 T-cells to express: (1) a chimeric antigen receptor against GD2 to retain the cells into the brain, (2) ectopic FoxP3 to reduc",
+  "tipo": "Expression profiling by high throughput sequencing",
+  "n": 2,
+  "fecha": "2026/03/17",
+  "supp": "XLSX",
+  "taxon": "Homo sapiens",
+  "pares": [
+   "TGFB1/microglia"
+  ]
+ },
+ {
+  "gse": "GSE300841",
+  "titulo": "Deciphering the functional impact of Alzheimer’s Disease-associated variants in resting and proinflammatory immune cells [crispr]",
+  "resumen": "Genome-wide association studies have identified loci associated with Alzheimer’s Disease (AD), but identifying the exact causal variants and genes at each locus is challenging due to linkage disequilibrium and their largely non-coding nature. To address this, we performed a massively parallel reporter assay of 3,576 AD-associated variants in THP-1 macrophages in both resting and proinflammatory states and identified 47 expression-modulating variants (emVars). To understand the endogenous chromatin context of emVars, we built an activity-by-contact model using epigenomic maps of macrophage inflammation and inferred condition-specific enhancer-promoter pairs. Intersection of emVars with enhancer-promoter pairs and microglia expression quantitative trait loci allowed us to connect 39 emVars to 76 putative AD risk genes enriched for AD-associated molecular signatures. CRISPR-mediated validat",
+  "tipo": "Expression profiling by high throughput sequencing",
+  "n": 116,
+  "fecha": "2025/07/02",
+  "supp": "CSV",
+  "taxon": "Homo sapiens",
+  "pares": [
+   "TGFB1/microglia"
+  ]
+ },
+ {
+  "gse": "GSE250616",
+  "titulo": "Cannabinoid Receptor 2 Agonists Attenuate HIV Replication and Inflammatory Activation in HIV-infected Myeloid Cells",
+  "resumen": "Emerging evidence suggests brain-resident myeloid cells, including macrophages and microglia, provide a reservoir for HIV infection in the central nervous system (CNS), and their inflammatory activation is a proposed pathogenic mechanism in HIV-associated neurocognitive disorders (HAND). We investigated whether cannabinoid receptor 2 (CB2), an immunomodulatory receptor expressed in myeloid cells, regulates viral replication and inflammation in HIV-infected macrophages and microglia. Using the synthetic CB2-specific agonist, JWH-133, we found that CB2 activation reduces HIV replication in primary human monocyte-derived macrophages (MDMs) and human iPSC-derived microglia (iMg) at differing doses, corresponding to the basal expression of CNR2 and related endocannabinoid transcripts in each cell type. Direct CB2 agonism via JWH-133 broadly reduced cytokine release from HIV-infected MDMs, but",
+  "tipo": "Expression profiling by high throughput sequencing",
+  "n": 16,
+  "fecha": "2025/01/22",
+  "supp": "TXT",
+  "taxon": "Homo sapiens",
+  "pares": [
+   "TGFB1/microglia"
+  ]
+ },
+ {
+  "gse": "GSE166207",
+  "titulo": "DNA methylation changes in glial cells implicate functional changes in oligodendrocytes, astrocytes and microglial cells in the normal appearing white matter of Multiple Sclerosis patients",
+  "resumen": "Background. Multiple Sclerosis is a chronic inflammatory disease of the central nervous system (CNS) characterized by autoimmune demyelination and subsequent neuro-axonal degeneration. Despite major progress in deciphering MS immunopathogenesis and treating early stages of disease, CNS-confined processes underpinning later progressive form of MS remain elusive, alluding to the poor accessibility to the target organ. We and others have demonstrated the reliability of profiling DNA methylation, a stable epigenetic marker of genome activity, in neuronal nuclei or bulk tissue to capture relevant molecular changes underlying MS neuropathology. In this study, we examined DNA methylation changes occurring in the normal appearing white matter (NAWM) glial cells of MS patients in comparison to white matter (WM) of non-neurological controls (NNC).  Results. We profiled DNA methylation in NeuN-nega",
+  "tipo": "Methylation profiling by genome tiling array",
+  "n": 44,
+  "fecha": "2022/02/10",
+  "supp": "IDAT, TXT",
+  "taxon": "Homo sapiens",
+  "pares": [
+   "TGFB1/microglia",
+   "TGFB1/astrocito"
+  ]
+ },
+ {
+  "gse": "GSE159333",
+  "titulo": "Expression data of iPS microglia treated with TREM2 agonist antibody",
+  "resumen": "Loss-of-function variants of triggering receptor expressed on myeloid cells 2 (TREM2) increase the risk of developing Alzheimer's disease (AD). The mechanism through which TREM2 contributes to the disease (TREM2 activation vs inactivation) is largely unknown. Here, we analyzed changes in a gene set downstream of TREM2 to determine whether TREM2 signaling is modified by AD progression. We generated an anti-human TREM2 agonistic antibody and defined TREM2 activation in terms of the downstream expression changes induced by this antibody in microglia developed from human induced pluripotent stem cells (iPSC). Differentially expressed genes (DEGs) following TREM2 activation were compared with the gene set extracted from microglial single nuclear RNA sequencing data of patients with AD, using gene set enrichment analysis. We isolated an anti-TREM2-specific agonistic antibody, Hyb87, from anti-",
+  "tipo": "Expression profiling by high throughput sequencing",
+  "n": 9,
+  "fecha": "2021/09/15",
+  "supp": "TXT",
+  "taxon": "Homo sapiens",
+  "pares": [
+   "TGFB1/microglia"
+  ]
+ },
+ {
+  "gse": "GSE178317",
+  "titulo": "A CRISPRi/a platform in iPSC-derived microglia uncovers regulators of disease states",
+  "resumen": "Microglia are emerging as key drivers of neurological diseases. However, we lack a systematic understanding of the underlying mechanisms. Here, we present a screening platform that enables the systematic elucidation of functional consequences of genetic alterations in human iPSC-derived microglia. We developed a protocol based on the inducible expression of six transcription factors, which generates microglia-like cells in an efficient eight-day protocol which was confirmed by bulk RNA sequencing. We established inducible CRISPR interference and activation in this system and conducted three screens targeting the “druggable genome” that uncovered genes controlling microglia survival, activation and phagocytosis, including neurodegeneration-associated genes. A screen with single-cell RNA sequencing readout revealed that these microglia adopt a spectrum of states mirroring those observed in",
+  "tipo": "Expression profiling by high throughput sequencing; Other",
+  "n": 26,
+  "fecha": "2021/06/17",
+  "supp": "CSV, H5",
+  "taxon": "Homo sapiens",
+  "pares": [
+   "TGFB1/microglia"
+  ]
+ },
+ {
+  "gse": "GSE148986",
+  "titulo": "Vitamin D regulates MerTK-dependent phagocytosis in human myeloid cells",
+  "resumen": "Vitamin D deficiency is a major environmental risk factor for the development of multiple sclerosis (MS).  The major circulating metabolite of vitamin D (25OHD) is converted to the active form (calcitriol) by the hydroxylase enzyme CYP27B1. In MS lesions the tyrosine kinase MerTK expressed by microglia and macrophages regulates phagocytosis of myelin debris and apoptotic cells that can accumulate and inhibit tissue repair and remyelination. We show that calcitriol downregulates MerTK mRNA and protein expression in primary adult human microglia and monocyte-derived macrophages, thereby inhibiting myelin phagocytosis and apoptotic cell clearance. Proinflammatory myeloid cells express high levels of CYP27B1 compared to homeostatic (TGFb-treated) myeloid cells. Only proinflammatory cells in the presence of TNF-a generate calcitriol from 25OHD, resulting in repression of MerTK expression and ",
+  "tipo": "Expression profiling by high throughput sequencing",
+  "n": 24,
+  "fecha": "2020/04/21",
+  "supp": "XLSX",
+  "taxon": "Homo sapiens",
+  "pares": [
+   "TGFB1/microglia"
+  ]
+ },
+ {
+  "gse": "GSE72886",
+  "titulo": "Histone acetylation H2BK20ac marks cell-state specific active regulatory elements",
+  "resumen": "Characterisation of different histone modifications is crucial to understand gene regulation. In order to study the most predictive histone modification for active enhancers we created unbiased set of enhancers and used machine learning approach. Our approach revealed an unconventional histone modification H2BK20ac as most efficient marker of active enhancers. H2BK20ac also showed superior coverage of tissue specific active enhancers in complex invivo samples. Adding H2BK20ac to set of conventional histone modifications lead to identification of new chromatin state which could be active enhancers. H2BK20ac tends to occur only at cell-type specific active promoters and showed higher specificity for related disease mutations than H3K27ac and other histone modifications. Using transient state of BV2 microglia cells after lipopolysaccharide based activation, we found that H2BK20ac also marks",
+  "tipo": "Expression profiling by high throughput sequencing; Genome binding/occupancy profiling by high throughput sequencing",
+  "n": 23,
+  "fecha": "2016/02/25",
+  "supp": "TXT, WIG",
+  "taxon": "Homo sapiens; Mus musculus",
+  "pares": [
+   "TGFB1/microglia"
+  ]
+ },
+ {
+  "gse": "GSE157779",
+  "titulo": "Targeting of glioma stem-like cells with a parthenolide derivative ACT001 through inhibition of AEBP1/PI3K/AKT signaling",
+  "resumen": "Glioblastoma (GBM) is the most lethal primary brain tumor in adults with a median survival of around 15 months. A potential treatment strategy involves targeting glioma stem-like cells (GSCs) that are able to initiate, maintain, and repopulate the tumor mass. Here, we identify ACT001, a parthenolide derivative, targeting GSCs through regulation of adipocyte enhancer binding protein 1 (AEBP1) signaling.GSCs exhibit high response to ACT001 in compared with normal human astrocytes. AEBP1 is a putative target of ACT001 by RNA-Seq analysis, which expression associates with prognosis of GBM patients. Knockdown of AEBP1 inhibits GSC proliferation whereas ectopic expression of AEBP1 increases GSC proliferation and xenograft tumor growth. AEBP1 overexpression also attenuates ATC001-inhibited GSC orthotopic xenograft tumor growth. Treatment with ACT001 or PI3K inhibitor or AEBP1 depletion decrease",
+  "tipo": "Expression profiling by high throughput sequencing",
+  "n": 3,
+  "fecha": "2020/09/11",
+  "supp": "XLSX",
+  "taxon": "Homo sapiens",
+  "pares": [
+   "TGFB1/astrocito"
+  ]
+ },
+ {
+  "gse": "GSE309355",
+  "titulo": "Inflammatory signaling differentially changes chromatin accessibility and gene expression of the PD-associated kinase LRRK2 between human and mice [snRNA-Seq human]",
+  "resumen": "The genomic locus that encodes the Leucine-rich repeat kinase 2 (LRRK2) gene is highly pleomorphic, being associated with both Parkinson’s disease (PD) and Crohn’s disease (CD). As well as coding variants that are associated with risk of PD and CD and act as gain of function kinase mutations increasing phosphorylation of RAB substrates, non-coding variants in the promoter region of LRRK2 increase expression of the gene, notably in immune cells. If regulation of LRRK2 expression is a causal contributor to age-related diseases, it would therefore be important to understand the mechanism(s) by which LRRK2 is regulated, particularly in the context of inflammation. We were able to show that interferon-ɣ exposure induces robust LRRK2 activation in human iPSC-derived microglia through mechanisms that involve signaling of the Janus-activated Kinase complex to phosphorylate STAT1 which then binds",
+  "tipo": "Expression profiling by high throughput sequencing",
+  "n": 4,
+  "fecha": "2026/03/26",
+  "supp": "RDATA",
+  "taxon": "Homo sapiens",
+  "pares": [
+   "IFNG/microglia"
+  ]
+ },
+ {
+  "gse": "GSE309354",
+  "titulo": "Inflammatory signaling differentially changes chromatin accessibility and gene expression of the PD- associated kinase LRRK2 between human and mice [multiome]",
+  "resumen": "The genomic locus that encodes the Leucine-rich repeat kinase 2 (LRRK2) gene is highly pleomorphic, being associated with both Parkinson’s disease (PD) and Crohn’s disease (CD). As well as coding variants that are associated with risk of PD and CD and act as gain of function kinase mutations increasing phosphorylation of RAB substrates, non-coding variants in the promoter region of LRRK2 increase expression of the gene, notably in immune cells. If regulation of LRRK2 expression is a causal contributor to age-related diseases, it would therefore be important to understand the mechanism(s) by which LRRK2 is regulated, particularly in the context of inflammation. We were able to show that interferon-ɣ exposure induces robust LRRK2 activation in human iPSC-derived microglia through mechanisms that involve signaling of the Janus-activated Kinase complex to phosphorylate STAT1 which then binds",
+  "tipo": "Expression profiling by high throughput sequencing; Genome binding/occupancy profiling by high throughput sequencing",
+  "n": 24,
+  "fecha": "2026/03/26",
+  "supp": "BIGWIG, H5, TSV",
+  "taxon": "Homo sapiens",
+  "pares": [
+   "IFNG/microglia"
+  ]
+ },
+ {
+  "gse": "GSE309352",
+  "titulo": "Inflammatory signaling differentially changes chromatin accessibility and gene expression of the PD- associated kinase LRRK2 between human and mice [ChIP-Seq]",
+  "resumen": "The genomic locus that encodes the Leucine-rich repeat kinase 2 (LRRK2) gene is highly pleomorphic, being associated with both Parkinson’s disease (PD) and Crohn’s disease (CD). As well as coding variants that are associated with risk of PD and CD and act as gain of function kinase mutations increasing phosphorylation of RAB substrates, non-coding variants in the promoter region of LRRK2 increase expression of the gene, notably in immune cells. If regulation of LRRK2 expression is a causal contributor to age-related diseases, it would therefore be important to understand the mechanism(s) by which LRRK2 is regulated, particularly in the context of inflammation. We were able to show that interferon-ɣ exposure induces robust LRRK2 activation in human iPSC-derived microglia through mechanisms that involve signaling of the Janus-activated Kinase complex to phosphorylate STAT1 which then binds",
+  "tipo": "Genome binding/occupancy profiling by high throughput sequencing",
+  "n": 14,
+  "fecha": "2026/03/26",
+  "supp": "BIGWIG",
+  "taxon": "Homo sapiens",
+  "pares": [
+   "IFNG/microglia"
+  ]
+ },
+ {
+  "gse": "GSE289806",
+  "titulo": "Effect of interferon gamma on wild type and SORL1 knockout iPSC-derived microglia",
+  "resumen": "This study investigates the transcriptomic response of wild-type (WT) and SORL1 knockout (KO) iPSC-derived microglia following treatment. For microglia differentiation protocol please see PMID: 38600587.  Bulk RNA sequencing was performed to assess gene expression changes induced by a 48-hour treatment with 10 ng/ml of IFN-γ. The study aims to explore the role of SORL1 in microglial function and its potential impact on neuroinflammatory or neurodegenerative pathways. Differential gene expression analysis will help identify pathways regulated by SORL1 deficiency in response to external stimuli.",
+  "tipo": "Expression profiling by high throughput sequencing",
+  "n": 6,
+  "fecha": "2026/02/17",
+  "supp": "TXT",
+  "taxon": "Homo sapiens",
+  "pares": [
+   "IFNG/microglia"
+  ]
+ },
+ {
+  "gse": "GSE311382",
+  "titulo": "Human microglia differentially respond to ß-amyloid, tau, and combined Alzheimer's disease pathologies in vivo",
+  "resumen": "Recent studies have identified important species-dependent differences in the response of microglia to beta-amyloid pathology. Yet, whether human microglia also interact differently with the pathognomonic combination of amyloid and tau pathologies that occurs in Alzheimer’s Disease (AD) remains unclear. We generated a xenotolerant mouse model of AD that develops both plaque and tangle pathologies, transplanted stem cell derived microglial progenitors and examined the interactions between human microglia and AD pathologies with scRNA sequencing, immunohistochemistry, and in vitro modeling. Combined amyloid and tau pathologies induced robust type-I interferon and proinflammatory cytokine responses, as well as an increased adoption of a distinct “rod” morphology in human microglia. The Rod morphology could be induced with type-I interferon treatment in vitro. We provide new insights into hu",
+  "tipo": "Expression profiling by high throughput sequencing",
+  "n": 16,
+  "fecha": "2025/11/29",
+  "supp": "TSV",
+  "taxon": "Homo sapiens",
+  "pares": [
+   "IFNG/microglia"
+  ]
+ },
+ {
+  "gse": "GSE301269",
+  "titulo": "Comparison of expression profiles of Control and CDDO-Im treatment microglia under IFN-gamma or Amyloid beta stimulation",
+  "resumen": "Alzheimer’s disease (AD) is characterized by amyloid-beta (Amyloid beta) plaques and neurofibrillary tangles, accompanied by elevated oxidative stress and inflammation. Microglia, the resident macrophages in the brain, play a key protective role by clearing plaques and damaged neurons. NRF2 (Nuclear factor erythroid 2-related factor 2) is a master regulator of cytoprotection against oxidative stress, whose activation alleviates oxidative damage, neuroinflammation, and cognitive deficits in AD models. However, direct targets of NRF2 in microglia remain unclear. In this study, we demonstrate that NRF2 activation by CDDO-Im significantly suppresses inflammation in human microglial cells (HMC3) stimulated by IFN-gamma or Amyloid beta. Through integrative RNA-sequencing and ChIP-sequencing analysis of NRF2, we identified five representative NRF2 directly target genes involved in inflammation ",
+  "tipo": "Expression profiling by high throughput sequencing",
+  "n": 24,
+  "fecha": "2025/11/27",
+  "supp": "TABULAR",
+  "taxon": "Homo sapiens",
+  "pares": [
+   "IFNG/microglia"
+  ]
+ },
+ {
+  "gse": "GSE300540",
+  "titulo": "NRF2 binding in HMC3 human microglia",
+  "resumen": "Alzheimer’s disease (AD) is characterized by amyloid-beta (Aβ) plaques and neurofibrillary tangles, accompanied by elevated oxidative stress and inflammation. Microglia, the resident macrophages in the brain, play a key protective role by clearing plaques and damaged neurons. NRF2 (Nuclear factor erythroid 2-related factor 2) is a master regulator of cytoprotection against oxidative stress, whose activation alleviates oxidative damage, neuroinflammation, and cognitive deficits in AD models. However, direct targets of NRF2 in microglia remain unclear. In this study, we demonstrate that NRF2 activation by CDDO-Im significantly suppresses inflammation in human microglial cells (HMC3) stimulated by IFN-γ or Aβ. Through integrative RNA-sequencing and ChIP-sequencing analysis of NRF2, we identified five representative NRF2 directly target genes involved in inflammation (e.g., IL6, CDK6) and an",
+  "tipo": "Genome binding/occupancy profiling by high throughput sequencing",
+  "n": 6,
+  "fecha": "2025/11/27",
+  "supp": "BED",
+  "taxon": "Homo sapiens",
+  "pares": [
+   "IFNG/microglia"
+  ]
+ },
+ {
+  "gse": "GSE255658",
+  "titulo": "Effects of lipopolysaccharide (LPS) or interferon gamma (IFNy) treatment on wild type or PILRA knock-out iPSC-derived human microglia after 24 hours",
+  "resumen": "To study the effect of PILRA loss-of-function immune signaling pathways, we treated wildtype and PILRA knock-out (KO) iPSC-derived microglia (iMGs) with lipopolysaccharide (LPS) or interferon gamma (IFNy) for 24 hours and performed bulk RNA-seq analysis.",
+  "tipo": "Expression profiling by high throughput sequencing",
+  "n": 30,
+  "fecha": "2025/11/20",
+  "supp": "XLSX",
+  "taxon": "Homo sapiens",
+  "pares": [
+   "IFNG/microglia",
+   "IFNG/astrocito"
+  ]
+ },
+ {
+  "gse": "GSE299831",
+  "titulo": "KOLF2.1J iTF-Microglia: A standardized platform to study microglial transcriptional regulatory networks in CNS disease [RNA-seq]",
+  "resumen": "Understanding transcriptional regulatory networks (TRNs) in microglia is key to uncovering mechanisms driving central nervous system (CNS) disorders. Human iPSC-derived models offer a tractable system for studying microglia, yet variability between lines has limited reproducibility. Here, we use the standardized KOLF2.1J iTF line to rapidly generate microglia-like cells (iTF-Microglia) and profile TRNs under homeostatic and inflammatory conditions. iTF-Microglia closely resemble primary brain microglia at both transcriptomic and epigenomic levels. Integrative analyses reveal microglia-enriched candidate cis-regulatory elements (cCREs) and dynamic enhancer remodeling upon differentiation and LPS+IFNG stimulation, involving key transcription factors (TFs) including NF-kB, IRF, and STAT families. TRNs active in iTF-Microglia are enriched for genetic variants linked to Alzheimer’s disease an",
+  "tipo": "Expression profiling by high throughput sequencing",
+  "n": 12,
+  "fecha": "2025/09/10",
+  "supp": "TXT",
+  "taxon": "Homo sapiens",
+  "pares": [
+   "IFNG/microglia"
+  ]
+ },
+ {
+  "gse": "GSE299830",
+  "titulo": "KOLF2.1J iTF-Microglia: A standardized platform to study microglial transcriptional regulatory networks in CNS disease [Hi-C]",
+  "resumen": "Understanding transcriptional regulatory networks (TRNs) in microglia is key to uncovering mechanisms driving central nervous system (CNS) disorders. Human iPSC-derived models offer a tractable system for studying microglia, yet variability between lines has limited reproducibility. Here, we use the standardized KOLF2.1J iTF line to rapidly generate microglia-like cells (iTF-Microglia) and profile TRNs under homeostatic and inflammatory conditions. iTF-Microglia closely resemble primary brain microglia at both transcriptomic and epigenomic levels. Integrative analyses reveal microglia-enriched candidate cis-regulatory elements (cCREs) and dynamic enhancer remodeling upon differentiation and LPS+IFNG stimulation, involving key transcription factors (TFs) including NF-kB, IRF, and STAT families. TRNs active in iTF-Microglia are enriched for genetic variants linked to Alzheimer’s disease an",
+  "tipo": "Other",
+  "n": 6,
+  "fecha": "2025/09/10",
+  "supp": "BEDPE, HIC",
+  "taxon": "Homo sapiens",
+  "pares": [
+   "IFNG/microglia"
+  ]
+ },
+ {
+  "gse": "GSE299829",
+  "titulo": "KOLF2.1J iTF-Microglia: A standardized platform to study microglial transcriptional regulatory networks in CNS disease [ChIP-seq]",
+  "resumen": "Understanding transcriptional regulatory networks (TRNs) in microglia is key to uncovering mechanisms driving central nervous system (CNS) disorders. Human iPSC-derived models offer a tractable system for studying microglia, yet variability between lines has limited reproducibility. Here, we use the standardized KOLF2.1J iTF line to rapidly generate microglia-like cells (iTF-Microglia) and profile TRNs under homeostatic and inflammatory conditions. iTF-Microglia closely resemble primary brain microglia at both transcriptomic and epigenomic levels. Integrative analyses reveal microglia-enriched candidate cis-regulatory elements (cCREs) and dynamic enhancer remodeling upon differentiation and LPS+IFNG stimulation, involving key transcription factors (TFs) including NF-kB, IRF, and STAT families. TRNs active in iTF-Microglia are enriched for genetic variants linked to Alzheimer’s disease an",
+  "tipo": "Genome binding/occupancy profiling by high throughput sequencing",
+  "n": 12,
+  "fecha": "2025/09/10",
+  "supp": "BIGWIG, NARROWPEAK",
+  "taxon": "Homo sapiens",
+  "pares": [
+   "IFNG/microglia"
+  ]
+ },
+ {
+  "gse": "GSE299828",
+  "titulo": "KOLF2.1J iTF-Microglia: A standardized platform to study microglial transcriptional regulatory networks in CNS disease [ATAC-seq]",
+  "resumen": "Understanding transcriptional regulatory networks (TRNs) in microglia is key to uncovering mechanisms driving central nervous system (CNS) disorders. Human iPSC-derived models offer a tractable system for studying microglia, yet variability between lines has limited reproducibility. Here, we use the standardized KOLF2.1J iTF line to rapidly generate microglia-like cells (iTF-Microglia) and profile TRNs under homeostatic and inflammatory conditions. iTF-Microglia closely resemble primary brain microglia at both transcriptomic and epigenomic levels. Integrative analyses reveal microglia-enriched candidate cis-regulatory elements (cCREs) and dynamic enhancer remodeling upon differentiation and LPS+IFNG stimulation, involving key transcription factors (TFs) including NF-kB, IRF, and STAT families. TRNs active in iTF-Microglia are enriched for genetic variants linked to Alzheimer’s disease an",
+  "tipo": "Genome binding/occupancy profiling by high throughput sequencing",
+  "n": 6,
+  "fecha": "2025/09/10",
+  "supp": "BIGWIG, NARROWPEAK",
+  "taxon": "Homo sapiens",
+  "pares": [
+   "IFNG/microglia"
+  ]
+ },
+ {
+  "gse": "GSE287853",
+  "titulo": "Iterative transcription factor screening enables rapid generation of microglia-like cells from human iPSC - TFiMGLs are responsive to disease-relevant stimuli",
+  "resumen": "Differentiation of induced pluripotent stem cells (iPSCs) into specialized cell types is essential for uncovering cell-type specific molecular mechanisms and interrogating cellular function. Transcription factor (TF) screens have enabled efficient production of a few cell types; however, engineering cell types that require complex TF combinations remains challenging. Here, we report an iterative, high-throughput single-cell TF screening method that enables identification of TF combinations for specialized cell differentiation, which we validated by differentiating human microglia-like cells. We found that the expression of six TFs, SPI1, CEBPA, FLI1, MEF2C, CEBPB, and IRF8, is sufficient to differentiate human iPSC into cells with transcriptional and functional similarity to primary human microglia within 4 days.",
+  "tipo": "Expression profiling by high throughput sequencing",
+  "n": 12,
+  "fecha": "2025/03/23",
+  "supp": "CSV",
+  "taxon": "Homo sapiens",
+  "pares": [
+   "IFNG/microglia"
+  ]
+ },
+ {
+  "gse": "GSE281452",
+  "titulo": "A microglia-containing cerebral organoid model to study early life immune challenges [scRNA-seq]",
+  "resumen": "Prenatal infections and activation of the maternal immune system have been proposed to contribute to causing neurodevelopmental disorders (NDDs), chronic conditions often linked to brain abnormalities. Microglia are the resident immune cells of the brain and play a key role in neurodevelopment. Disruption of microglial functions can lead to brain abnormalities and increase the risk of developing NDDs. How the maternal as well as the fetal immune system affect human neurodevelopment and contribute to NDDs remains unclear. An important reason for this knowledge gap is the fact that the impact of exposure to prenatal risk factors has been challenging to study in the human context. Here, we characterized a model of cerebral organoids (CO) with integrated microglia (COiMg). These organoids express typical microglial markers and respond to inflammatory stimuli. The presence of microglia influe",
+  "tipo": "Expression profiling by high throughput sequencing",
+  "n": 4,
+  "fecha": "2025/01/29",
+  "supp": "CSV, H5",
+  "taxon": "Homo sapiens",
+  "pares": [
+   "IFNG/microglia"
+  ]
+ },
+ {
+  "gse": "GSE281451",
+  "titulo": "A microglia-containing cerebral organoid model to study early life immune challenges [Bulk RNA-seq]",
+  "resumen": "Prenatal infections and activation of the maternal immune system have been proposed to contribute to causing neurodevelopmental disorders (NDDs), chronic conditions often linked to brain abnormalities. Microglia are the resident immune cells of the brain and play a key role in neurodevelopment. Disruption of microglial functions can lead to brain abnormalities and increase the risk of developing NDDs. How the maternal as well as the fetal immune system affect human neurodevelopment and contribute to NDDs remains unclear. An important reason for this knowledge gap is the fact that the impact of exposure to prenatal risk factors has been challenging to study in the human context. Here, we characterized a model of cerebral organoids (CO) with integrated microglia (COiMg). These organoids express typical microglial markers and respond to inflammatory stimuli. The presence of microglia influe",
+  "tipo": "Expression profiling by high throughput sequencing",
+  "n": 54,
+  "fecha": "2025/01/29",
+  "supp": "RDATA",
+  "taxon": "Homo sapiens",
+  "pares": [
+   "IFNG/microglia"
+  ]
+ },
+ {
+  "gse": "GSE277636",
+  "titulo": "Uptake of alpha-synuclein preformed fibrils is suppressed by inflammation and induces an aberrant phenotype in human microglia",
+  "resumen": "To detect the microglial mRNA signature whilst phagocytosing alphasynuclein preformed fibrils (αSyn PFFs) with or without inflammatory stimulus, we treated the healthy control microglia with IFNγ (20ng/ml) 28h and αSyn PFFs (0.5µM) 4h",
+  "tipo": "Expression profiling by high throughput sequencing",
+  "n": 24,
+  "fecha": "2024/10/22",
+  "supp": "TXT",
+  "taxon": "Homo sapiens",
+  "pares": [
+   "IFNG/microglia"
+  ]
+ },
+ {
+  "gse": "GSE240907",
+  "titulo": "LRRK2 G2019S variant triggers transcriptional changes in Parkinson’s disease human myeloid cells under pro-inflammatory environment",
+  "resumen": "The G2019S mutation in the LRRk2 gene is a major Parkinson’s disease risk factor. We studied its effect on microglial activity and found that it remains inactive under normal conditions but strongly affects gene regulation when exposed to inflammation such as LPS and IFNg. The mutation increases lipid metabolism and phagolysosomal genes in microglia, enhancing their ability to clear myelin debris. It also disrupts cell cycle genes, decreasing proliferation and E2F4 regular.These findings reveal G2019S’s significant impact on myeloid cell gene activity during inflammation, highlighting lipid imbalance as a key factor in functional disruptions.",
+  "tipo": "Expression profiling by high throughput sequencing",
+  "n": 27,
+  "fecha": "2023/09/30",
+  "supp": "TXT",
+  "taxon": "Homo sapiens",
+  "pares": [
+   "IFNG/microglia"
+  ]
+ },
+ {
+  "gse": "GSE186301",
+  "titulo": "LPS causes a transcriptional shift in iPSC-microglia similar to an activated state from genetic mouse models of AD",
+  "resumen": "Alzheimer’s disease (AD) is the most common form of dementia and risk-influencing genetics implicates microglia and neuroimmunity in the pathogenesis of AD. iPSC-microglia are increasingly used as a model of AD but the relevance of common immune stimuli to model AD is unclear. We performed a detailed cross-comparison over time on the effects of combinatory stimulation of iPSC-microglia, and in particular their relevance to AD. We used single cell RNA-seq to measure the transcriptional response of iPSC-microglia after 24 and 48h of stimulation with PGE2 or LPS+IFN-γ either alone or in combination with ATPγS. We observed a shared core transcriptional response of iPSC-microglia to ATPγS and to LPS+IFN-γ, suggestive of a convergent mechanism of action. Across all conditions we observed a significant overlap and functional links to genes that change their expression levels in human microglia ",
+  "tipo": "Expression profiling by high throughput sequencing",
+  "n": 10,
+  "fecha": "2021/10/23",
+  "supp": "TXT",
+  "taxon": "Homo sapiens",
+  "pares": [
+   "IFNG/microglia"
+  ]
+ },
+ {
+  "gse": "GSE1432",
+  "titulo": "Transcriptional Response of Human Microglial Cells to Interferon-gamma",
+  "resumen": "Microglial cells are resident macrophages in the central nervous system (CNS) and play a pivotal role in the innate and adaptive immune responses against microbial infections. The immune functions of microglia are regulated by a milieu of cytokines including interferon (IFN)-gamma. We here performed a series of experiments to acertain the transcriptional profile of human fetal microglial cells at 1, 6, and 24 h after IFN-gamma treatment.  Primary human microglial cells were either untreated or treated with 200u/ml IFN-gamma.  Affymetrix U133A chips were utilized.  Four different tissue samples (B18, O, W, and Y20) were analyzed at the three time points. Keywords = Microglia Keywords = Interferon-gamma Keywords: time-course",
+  "tipo": "Expression profiling by array",
+  "n": 24,
+  "fecha": "2004/12/25",
+  "supp": "",
+  "taxon": "Homo sapiens",
+  "pares": [
+   "IFNG/microglia"
+  ]
+ },
+ {
+  "gse": "GSE5079",
+  "titulo": "A toxicogenomic profile of Mn  in Human Astrocytes",
+  "resumen": "Exposure of adult humans to manganese (Mn) has long been known to cause neurotoxicity.  Recent evidence also suggests that exposure of children to Mn is associated with developmental neurotoxicity.  Astrocytes are critical for the proper functioning of the nervous system, and they play active roles in neurogenesis, synaptogenesis and synaptic neurotransmission.  In this report, to help elucidate the molecular events underlying Mn neurotoxicity, we systematically identified the molecular targets of Mn in primary human astrocytes by using microarray gene expression profiling and computational data analysis algorithms.  We found that Mn altered the expression of diverse genes ranging from those encoding cytokines and transporters to signal transducers and transcriptional regulators.  Particularly, 28 genes encoding proinflammatory chemokines, cytokines and related functions were up-regulate",
+  "tipo": "Expression profiling by array",
+  "n": 6,
+  "fecha": "2007/06/14",
+  "supp": "",
+  "taxon": "Homo sapiens",
+  "pares": [
+   "IFNG/astrocito"
+  ]
+ }
+]

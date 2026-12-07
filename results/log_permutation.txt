@@ -1,0 +1,38 @@
+Dispositivo: cpu
+Loading weights:   0%|          | 0/665 [00:00<?, ?it/s]Loading weights:   1%|1         | 8/665 [00:00<00:14, 44.60it/s]Loading weights:   3%|2         | 19/665 [00:00<00:09, 64.96it/s]Loading weights:   4%|3         | 26/665 [00:00<00:11, 55.11it/s]Loading weights:   5%|4         | 32/665 [00:00<00:12, 50.62it/s]Loading weights:   6%|5         | 38/665 [00:00<00:17, 35.71it/s]Loading weights:   6%|6         | 43/665 [00:01<00:17, 34.77it/s]Loading weights:   7%|7         | 47/665 [00:01<00:17, 34.51it/s]Loading weights:   8%|8         | 54/665 [00:01<00:16, 36.16it/s]Loading weights:   9%|8         | 58/665 [00:01<00:18, 33.10it/s]Loading weights:  10%|9         | 64/665 [00:01<00:16, 37.11it/s]Loading weights:  10%|#         | 68/665 [00:01<00:21, 27.73it/s]Loading weights:  11%|#         | 72/665 [00:02<00:23, 25.66it/s]Loading weights:  11%|#1        | 76/665 [00:02<00:22, 25.80it/s]Loading weights:  13%|#2        | 86/665 [00:02<00:14, 40.04it/s]Loading weights:  14%|#3        | 91/665 [00:02<00:18, 30.23it/s]Loading weights:  14%|#4        | 95/665 [00:02<00:20, 27.60it/s]Loading weights:  15%|#5        | 101/665 [00:02<00:17, 32.00it/s]Loading weights:  16%|#5        | 106/665 [00:03<00:20, 27.87it/s]Loading weights:  17%|#6        | 111/665 [00:03<00:19, 27.95it/s]Loading weights:  17%|#7        | 116/665 [00:03<00:17, 31.94it/s]Loading weights:  18%|#8        | 120/665 [00:03<00:23, 23.47it/s]Loading weights:  19%|#8        | 125/665 [00:03<00:21, 24.71it/s]Loading weights:  21%|##1       | 140/665 [00:04<00:12, 40.39it/s]Loading weights:  22%|##1       | 146/665 [00:04<00:13, 37.83it/s]Loading weights:  23%|##2       | 151/665 [00:04<00:16, 31.98it/s]Loading weights:  23%|##3       | 155/665 [00:04<00:20, 25.44it/s]Loading weights:  24%|##3       | 158/665 [00:04<00:20, 24.96it/s]Loading weights:  24%|##4       | 161/665 [00:05<00:19, 25.43it/s]Loading weights:  25%|##4       | 165/665 [00:05<00:20, 24.29it/s]Loading weights:  25%|##5       | 168/665 [00:05<00:23, 21.34it/s]Loading weights:  26%|##5       | 171/665 [00:05<00:25, 19.56it/s]Loading weights:  28%|##7       | 183/665 [00:05<00:15, 31.42it/s]Loading weights:  29%|##8       | 192/665 [00:06<00:12, 38.07it/s]Loading weights:  29%|##9       | 196/665 [00:06<00:15, 29.61it/s]Loading weights:  30%|###       | 202/665 [00:06<00:14, 31.18it/s]Loading weights:  32%|###2      | 213/665 [00:06<00:11, 39.27it/s]Loading weights:  34%|###4      | 227/665 [00:06<00:08, 49.33it/s]Loading weights:  35%|###5      | 233/665 [00:06<00:08, 50.84it/s]Loading weights: 100%|##########| 665/665 [00:06<00:00, 95.99it/s]
+Modelo cargado en 23 s
+[1/6] DMSO r1 semilla=981826402: 4096 tok en 1658s, lista=2048, cerró=False
+[2/6] 17-AAG r1 semilla=1329547853: 4096 tok en 1580s, lista=2048, cerró=False
+[3/6] DMSO r2 semilla=981834321: 4096 tok en 1498s, lista=2048, cerró=False
+[4/6] 17-AAG r2 semilla=1329555772: 4096 tok en 1498s, lista=2048, cerró=False
+[5/6] DMSO r3 semilla=981842240: 4096 tok en 1543s, lista=2045, cerró=False
+[6/6] 17-AAG r3 semilla=1329563691: 4096 tok en 1472s, lista=2048, cerró=False
+
+Saved to results/20261204-204648_permutation.json
+
+==============================================================================================
+CONTROL DE PERMUTACIÓN — 20261204-204648_permutation.json
+tahoe/A549, célula 0, 6 generaciones con etiquetas barajadas
+
+1) ¿MANDA EL PROMPT O LA MEMORIA?
+   genes PRESENTES en el prompt barajado (nombres al azar):  7.77%  (466/6000)
+   genes AUSENTES del prompt barajado:                       8.41%  (9444/112320)
+   genes del TOP-300 REAL de la célula, cuando el barajado los deja fuera: 26.89%
+   (sin permutar, los del top-300 real se nombraban en el ~20 % de las ocasiones)
+
+2) ¿PERSISTE EL SESGO DE CITAS CON LAS ETIQUETAS BARAJADAS?
+   Spearman detección vs citas          = +0.310
+   Spearman detección vs |mean_delta|   = +0.444
+
+    cuartil |mdg|     n  pocas citas  muchas citas  cociente
+               Q1  4930        0.61%         2.08%      3.4x
+               Q2  4930        3.26%         6.04%      1.9x
+               Q3  4930        6.80%        11.12%      1.6x
+               Q4  4930       15.25%        21.89%      1.4x
+   SIN permutar (11 corridas, los mismos cuartiles): Q3 2,3x, Q4 2,3x
+
+3) ¿SON LOS MISMOS GENES QUE SIN PERMUTAR?
+   núcleo sin permutar: 176   núcleo permutado: 121   comparten: 47
+   esperado por azar: 1.1
+   mediana de citas de los compartidos: 272
+   ejemplos: ['APLP2', 'BCAP31', 'CAMLG', 'CCDC9', 'CHMP4B', 'EEF1G', 'EIF3A', 'HADHA', 'HNRNPA1', 'HNRNPDL', 'HNRNPH3', 'HTATSF1', 'MT2A', 'MYL6', 'NACA', 'PA2G4', 'PLEC', 'PNN', 'PPP1R15A', 'PSMA7', 'RACK1', 'RPL13A', 'RPL17', 'RPL18', 'RPL21', 'RPL23', 'RPL26', 'RPL3', 'RPL36', 'RPL37']

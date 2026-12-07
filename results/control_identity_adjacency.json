@@ -1,0 +1,9 @@
+{
+ "corridas": 60,
+ "compuestos": 10,
+ "condicion": "normal",
+ "consecutivas_distintas": 59,
+ "de": 59,
+ "success_verdadera": 0.9833333333333333,
+ "success_bloques_contiguos": 0.2574074074074074
+}

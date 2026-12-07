@@ -1,0 +1,11 @@
+El mismo control de confusor, aplicado a los decodificadores del modelo
+(expresion = la celula control que el modelo distribuye; delta = su mean_delta_global)
+
+k562   propios (eritroide (LMC))          bruto  92.2  ->  dentro de su decil de expresion  66.3  (7 genes)
+k562   neurales                           bruto  25.2  ->  dentro de su decil de expresion  38.0  (15 genes)
+       spearman |delta| vs expresion: +0.533
+
+tahoe  propios (epitelio pulmonar (A549)) bruto  78.5  ->  dentro de su decil de expresion  72.1  (7 genes)
+tahoe  neurales                           bruto  52.3  ->  dentro de su decil de expresion  66.7  (16 genes)
+       spearman |delta| vs expresion: +0.571
+

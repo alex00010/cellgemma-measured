@@ -1,0 +1,46 @@
+{
+ "sello": "3468e4faf8aace69f76e95369a926537f244ac562e017967bf5564da3cb4e99a",
+ "corridas": 144,
+ "replicas_min": 6,
+ "mayoria": 4,
+ "control_firma": {
+  "dentro": 0.4993188010899182,
+  "fuera": 0.15227272727272728
+ },
+ "estadisticos": {
+  "crudo": {
+   "rho": 0.09294874631259094,
+   "lo": -0.18768544873607906,
+   "hi": 0.22689348549515492,
+   "p": 0.38166183381661833,
+   "fuera": false
+  },
+  "no size": {
+   "rho": 0.0930255521613897,
+   "lo": -0.17245799322069869,
+   "hi": 0.2127691209621332,
+   "p": 0.33756624337566243,
+   "fuera": false
+  },
+  "no closeness": {
+   "rho": 0.11658741073540924,
+   "lo": -0.1891851668149019,
+   "hi": 0.2236512674337602,
+   "p": 0.27087291270872915,
+   "fuera": false
+  },
+  "neither": {
+   "rho": 0.09787104891069703,
+   "lo": -0.17528947579079757,
+   "hi": 0.20545029400983272,
+   "p": 0.3116688331166883,
+   "fuera": false
+  }
+ },
+ "lectura": "DOES NOT REPLICATE: rho within the null. The +0,382 of 06/12 did not hold in an independent set and THE CHEMISTRY HEADLINE IS WITHDRAWN. With ~80 % power, this is still compatible with a smaller real effect.",
+ "secundarios": {
+  "tanimoto_menor_030": 0.008489113855546333,
+  "sobre_12_parejas": 0.5384615384615384,
+  "jaccard_tipico_entre": 0.1826846948742995
+ }
+}

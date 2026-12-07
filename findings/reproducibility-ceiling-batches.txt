@@ -1,0 +1,14 @@
+181 perturbaciones con las dos medidas
+La reproducibilidad SUBE con la fuerza del knockdown?  Spearman r_tot vs |delta diana| = +0.075
+   knockdown flojo  n= 45  r_tot mediano +0.000  |delta diana| mediano 0.014
+   medio            n= 45  r_tot mediano +0.013  |delta diana| mediano 0.111
+   fuerte           n= 46  r_tot mediano -0.001  |delta diana| mediano 0.267
+
+Los casos raros, por lote (un lote solo = efecto de lote, no biologia):
+   FRMD4A     n= 241  lotes 1:65 2:57 3:57 4:62
+   NTRK2      n= 178  lotes 1:46 2:34 3:43 4:55
+   EEF2       n= 194  lotes 1:55 2:45 3:37 4:57
+   GOLIM4     n= 182  lotes 1:48 2:50 3:31 4:53
+   CELF1      n= 149  lotes 1:38 2:35 3:31 4:45
+   control    n= 437  lotes 1:121 2:113 3:83 4:120
+   ADAM10     n= 181  lotes 1:47 2:43 3:46 4:45

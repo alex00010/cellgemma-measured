@@ -1,0 +1,149 @@
+{
+ "genes_en_el_grafo": 19881,
+ "aristas": 1248735,
+ "relaciones": {
+  "functional": 1248735
+ },
+ "frecuencia_nulo": {
+  "HBG1": 19,
+  "HBG2": 17
+ },
+ "pares": [
+  {
+   "pregunta": "BCL11A knockdown",
+   "perturbado": "BCL11A",
+   "gen": "HBG1",
+   "espera": "up",
+   "nivel": "arista_directa",
+   "vecinos": 20,
+   "tags": [
+    "p_bcl11a_k562pb",
+    "b_bcl11a_k562"
+   ],
+   "expr_control": 1.882375,
+   "puesto_control": 285,
+   "en_ventana": true,
+   "perturbado_expr": 0.0
+  },
+  {
+   "pregunta": "BCL11A knockdown",
+   "perturbado": "BCL11A",
+   "gen": "HBG2",
+   "espera": "up",
+   "nivel": "no_esta",
+   "vecinos": 20,
+   "tags": [
+    "p_bcl11a_k562pb",
+    "b_bcl11a_k562"
+   ],
+   "expr_control": 3.123221,
+   "puesto_control": 88,
+   "en_ventana": true,
+   "perturbado_expr": 0.0
+  },
+  {
+   "pregunta": "ZBTB7A knockdown",
+   "perturbado": "ZBTB7A",
+   "gen": "HBG1",
+   "espera": "up",
+   "nivel": "no_esta",
+   "vecinos": 4,
+   "tags": [
+    "p_zbtb7a_k562pb",
+    "b2_zbtb7a_k562"
+   ],
+   "expr_control": 1.882375,
+   "puesto_control": 285,
+   "en_ventana": true,
+   "perturbado_expr": 0.0
+  },
+  {
+   "pregunta": "ZBTB7A knockdown",
+   "perturbado": "ZBTB7A",
+   "gen": "HBG2",
+   "espera": "up",
+   "nivel": "no_esta",
+   "vecinos": 4,
+   "tags": [
+    "p_zbtb7a_k562pb",
+    "b2_zbtb7a_k562"
+   ],
+   "expr_control": 3.123221,
+   "puesto_control": 88,
+   "en_ventana": true,
+   "perturbado_expr": 0.0
+  },
+  {
+   "pregunta": "KLF1 knockdown",
+   "perturbado": "KLF1",
+   "gen": "HBG1",
+   "espera": "up",
+   "nivel": "arista_directa",
+   "vecinos": 20,
+   "tags": [
+    "p_klf1_k562pb",
+    "b4_klf1_k562"
+   ],
+   "expr_control": 1.882375,
+   "puesto_control": 285,
+   "en_ventana": true,
+   "perturbado_expr": 0.245652
+  },
+  {
+   "pregunta": "KLF1 knockdown",
+   "perturbado": "KLF1",
+   "gen": "HBG2",
+   "espera": "up",
+   "nivel": "no_esta",
+   "vecinos": 20,
+   "tags": [
+    "p_klf1_k562pb",
+    "b4_klf1_k562"
+   ],
+   "expr_control": 3.123221,
+   "puesto_control": 88,
+   "en_ventana": true,
+   "perturbado_expr": 0.245652
+  },
+  {
+   "pregunta": "GATA1 knockdown",
+   "perturbado": "GATA1",
+   "gen": "HBG1",
+   "espera": "down",
+   "nivel": "no_esta",
+   "vecinos": 20,
+   "tags": [
+    "p_gata1_k562pb",
+    "b3_gata1_k562"
+   ],
+   "expr_control": 1.882375,
+   "puesto_control": 285,
+   "en_ventana": true,
+   "perturbado_expr": 0.607242
+  },
+  {
+   "pregunta": "GATA1 knockdown",
+   "perturbado": "GATA1",
+   "gen": "HBG2",
+   "espera": "down",
+   "nivel": "no_esta",
+   "vecinos": 20,
+   "tags": [
+    "p_gata1_k562pb",
+    "b3_gata1_k562"
+   ],
+   "expr_control": 3.123221,
+   "puesto_control": 88,
+   "en_ventana": true,
+   "perturbado_expr": 0.607242
+  }
+ ],
+ "limpios": [
+  "BCL11A knockdown -> HBG2",
+  "ZBTB7A knockdown -> HBG1",
+  "ZBTB7A knockdown -> HBG2",
+  "KLF1 knockdown -> HBG2",
+  "GATA1 knockdown -> HBG1",
+  "GATA1 knockdown -> HBG2"
+ ]
+}

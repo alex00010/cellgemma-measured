@@ -1,0 +1,11 @@
+=== cell_swapped (celula k562, 40 corridas) ===
+  todos los genes          A-B media  -1.72 pt  mediana  -1.81  A>B 13/40  p=0.0385
+  solo los "+" (subidas)   A-B media  -4.35 pt  mediana  -4.02  A>B 0/40  p=1.82e-12
+  solo los "-" (bajadas)   A-B media  +2.62 pt  mediana  +2.22  A>B 38/40  p=1.49e-09
+
+=== normal (celula tahoe, 60 corridas) ===
+  todos los genes          A-B media  -2.17 pt  mediana  -2.44  A>B 12/60  p=3.18e-06
+  solo los "+" (subidas)   A-B media  -2.38 pt  mediana  -2.22  A>B 8/60  p=5.21e-09
+  solo los "-" (bajadas)   A-B media  +0.21 pt  mediana  -0.29  A>B 27/60  p=0.519
+
+Reference for the badly invoked lot (only "+", 4-bit): A-B = +3,56 pt, 72/96, p=9,7e-07

@@ -1,0 +1,47 @@
+14 vectores: dong, emeraldbay, hepg2, jurkat, k562, l1000, norman, parse, rpe1, sciplex, tahoe, tisch, vcc, CEREBRO*
+(* the brain one we built ourselves with public data, it does not ship with the model)
+
+SPEARMAN between the vectors (common genes):
+             dong emeral  hepg2 jurkat   k562  l1000 norman  parse   rpe1 sciple  tahoe  tisch    vcc CEREBR
+dong            .  -0.02   0.03   0.07   0.06  -0.08   0.01   0.20  -0.03  -0.00   0.03  -0.04  -0.05  -0.00
+emeraldbay  -0.02      .  -0.02   0.01   0.04   0.03   0.01  -0.10   0.01  -0.00   0.02  -0.07  -0.05   0.03
+hepg2        0.03  -0.02      .   0.39   0.43  -0.04   0.27   0.06   0.52  -0.00   0.04   0.05   0.23  -0.00
+jurkat       0.07   0.01   0.39      .   0.57  -0.05   0.34   0.16   0.35   0.01   0.02   0.06   0.24  -0.01
+k562         0.06   0.04   0.43   0.57      .  -0.05   0.51   0.11   0.39   0.01   0.02  -0.00   0.27   0.01
+l1000       -0.08   0.03  -0.04  -0.05  -0.05      .   0.05  -0.19   0.02   0.00  -0.09   0.11   0.03   0.02
+norman       0.01   0.01   0.27   0.34   0.51   0.05      .   0.03   0.32   0.02  -0.07   0.10   0.25   0.02
+parse        0.20  -0.10   0.06   0.16   0.11  -0.19   0.03      .  -0.02  -0.00   0.08   0.00   0.00  -0.02
+rpe1        -0.03   0.01   0.52   0.35   0.39   0.02   0.32  -0.02      .   0.00  -0.00   0.10   0.27  -0.00
+sciplex     -0.00  -0.00  -0.00   0.01   0.01   0.00   0.02  -0.00   0.00      .   0.01  -0.01   0.00  -0.01
+tahoe        0.03   0.02   0.04   0.02   0.02  -0.09  -0.07   0.08  -0.00   0.01      .  -0.07  -0.04  -0.00
+tisch       -0.04  -0.07   0.05   0.06  -0.00   0.11   0.10   0.00   0.10  -0.01  -0.07      .   0.06  -0.01
+vcc         -0.05  -0.05   0.23   0.24   0.27   0.03   0.25   0.00   0.27   0.00  -0.04   0.06      .   0.02
+CEREBRO*    -0.00   0.03  -0.00  -0.01   0.01   0.02   0.02  -0.02  -0.00  -0.01  -0.00  -0.01   0.02      .
+
+91 parejas � mediana +0.013 � min -0.190 � max +0.573
+nulo (un vector barajado, 30 parejas): mediana +0.000 � sd 0.008
+
+And the BRAIN one against each (the tissue that is NOT among the 13):
+   emeraldbay   +0.032   (14418 genes comunes)
+   l1000        +0.024   (10004 genes comunes)
+   vcc          +0.020   (14054 genes comunes)
+   norman       +0.020   (13610 genes comunes)
+   k562         +0.011   (13604 genes comunes)
+   rpe1         -0.001   (13604 genes comunes)
+   dong         -0.003   (13036 genes comunes)
+   tahoe        -0.003   (14418 genes comunes)
+   hepg2        -0.004   (13604 genes comunes)
+   tisch        -0.006   (14388 genes comunes)
+   sciplex      -0.008   (14294 genes comunes)
+   jurkat       -0.008   (13604 genes comunes)
+   parse        -0.021   (14257 genes comunes)
+
+WITH SIZE CONTROLLED (within each decile of mean |delta| of the pair):
+   k562       vs tahoe      bruto +0.016  ->  por deciles +0.037
+   k562       vs hepg2      bruto +0.425  ->  por deciles +0.013
+   tahoe      vs vcc        bruto -0.041  ->  por deciles -0.005
+   CEREBRO*   vs k562       bruto +0.011  ->  por deciles +0.020
+   CEREBRO*   vs tahoe      bruto -0.003  ->  por deciles +0.000
+   CEREBRO*   vs l1000      bruto +0.024  ->  por deciles +0.053
+
+-> results/are_the_decoders_alike.json

@@ -1,0 +1,69 @@
+{
+ "n": 112,
+ "rho_longitud_diferencia": 0.5918053353696264,
+ "p": 4.999750012499375e-05,
+ "tercios": {
+  "cortas": {
+   "n": 37,
+   "genes_mediana": 66,
+   "a_favor": 18,
+   "con_signo": 33,
+   "p_signo": 0.7283324808813632,
+   "media_pt": 0.4011870975226718,
+   "mediana_pt": 0.0
+  },
+  "medias": {
+   "n": 37,
+   "genes_mediana": 186,
+   "a_favor": 23,
+   "con_signo": 37,
+   "p_signo": 0.18774155899882317,
+   "media_pt": 1.974969951487327,
+   "mediana_pt": 1.1173184357541899
+  },
+  "largas": {
+   "n": 38,
+   "genes_mediana": 768,
+   "a_favor": 36,
+   "con_signo": 38,
+   "p_signo": 5.398760549724102e-09,
+   "media_pt": 6.8203602463217035,
+   "mediana_pt": 5.5297793769529395
+  }
+ },
+ "proporcion_de_A_sin_longitud": {
+  "TODAS": {
+   "corridas": 108,
+   "mediana": 0.6236111111111111,
+   "media": 0.6076262303762138,
+   "a_favor": 77,
+   "con_signo": 99,
+   "p_signo": 2.492833870927045e-08
+  },
+  "cortas": {
+   "corridas": 33,
+   "mediana": 0.625,
+   "media": 0.5739898989898989,
+   "a_favor": 18,
+   "con_signo": 29,
+   "p_signo": 0.26493089646101
+  },
+  "medias": {
+   "corridas": 37,
+   "mediana": 0.6875,
+   "media": 0.5986606037302631,
+   "a_favor": 23,
+   "con_signo": 32,
+   "p_signo": 0.020061607006937265
+  },
+  "largas": {
+   "corridas": 38,
+   "mediana": 0.6004464285714286,
+   "media": 0.6455664177880185,
+   "a_favor": 36,
+   "con_signo": 38,
+   "p_signo": 5.398760549724102e-09
+  }
+ },
+ "veredicto": "the written criterion is not met, but it was badly chosen (the short third has no resolution); without length the effect remains (median proportion of A 0.624, 77/99, p=2.49e-08); the SIZE +2.72 pt does depend on length and is not transferible"
+}

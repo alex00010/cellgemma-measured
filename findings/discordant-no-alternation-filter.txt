@@ -1,0 +1,6 @@
+filtro VIEJO (alternancia<0,95)          corridas  96 medibles  81  A-B media  +3.20 pt  mediana  +1.65  A>B 57/80  p=0.000183
+filtro BUENO (>=50 % genes distintos)    corridas 112 medibles  97  A-B media  +3.56 pt  mediana  +2.22  A>B 72/96  p=9.7e-07
+sin filtro ninguno                       corridas 112 medibles  97  A-B media  +3.56 pt  mediana  +2.22  A>B 72/96  p=9.7e-07
+
+Recordatorio: el resultado preregistrado de aquel analysis es +2,72 pt, 62/92, p=0,0011,
+con el filtro viejo y con las listas A/B SIN restringir a los genes comunes de las dos celulas.

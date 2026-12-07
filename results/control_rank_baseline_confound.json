@@ -1,0 +1,44 @@
+{
+ "tahoe": {
+  "corridas": 60,
+  "subidos": {
+   "genes": 16781,
+   "rho_puesto_basal": -0.3450970689257454,
+   "rho_delta_puesto": -0.9500582350778412,
+   "rho_delta_basal": 0.24998234810339298,
+   "parcial_delta_puesto": -0.9552111951944874,
+   "parcial_delta_basal": -0.19133915892133996,
+   "manda": "puesto"
+  },
+  "bajados": {
+   "genes": 13678,
+   "rho_puesto_basal": -0.4406015653878201,
+   "rho_delta_puesto": 0.9188284271777676,
+   "rho_delta_basal": -0.5563426795987452,
+   "parcial_delta_puesto": 0.9083171052960187,
+   "parcial_delta_basal": -0.3879390997735331,
+   "manda": "puesto"
+  }
+ },
+ "k562": {
+  "corridas": 40,
+  "subidos": {
+   "genes": 11109,
+   "rho_puesto_basal": -0.35134798504511194,
+   "rho_delta_puesto": -0.6697678258765357,
+   "rho_delta_basal": 0.18610299526554033,
+   "parcial_delta_puesto": -0.6644927497425827,
+   "parcial_delta_basal": -0.036346287693892095,
+   "manda": "puesto"
+  },
+  "bajados": {
+   "genes": 8570,
+   "rho_puesto_basal": -0.4387473020946926,
+   "rho_delta_puesto": 0.904808833047839,
+   "rho_delta_basal": -0.3424764770734359,
+   "parcial_delta_puesto": 0.8856181066139119,
+   "parcial_delta_basal": 0.13113139934684112,
+   "manda": "puesto"
+  }
+ }
+}

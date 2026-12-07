@@ -1,0 +1,38 @@
+{
+ "comunes": 13578,
+ "results": {
+  "tahoe": {
+   "r2": 0.8353432859158005,
+   "rho": 0.9337032572593137,
+   "r2_baraj": -0.26514631581069614,
+   "rho_baraj": 0.00950194138755906
+  },
+  "k562": {
+   "r2": 0.3133678055517687,
+   "rho": 0.6915505852550006,
+   "r2_baraj": -0.3087019222707692,
+   "rho_baraj": -0.0031612979221220644
+  },
+  "norman": {
+   "r2": 0.3136844229622896,
+   "rho": 0.6176725508717845,
+   "r2_baraj": -0.3525594027908514,
+   "rho_baraj": 0.006414613436554003
+  },
+  "CEREBRO": {
+   "r2": 0.05172031445391423,
+   "rho": 0.3855891565589002,
+   "r2_baraj": -0.27988813017152925,
+   "rho_baraj": -0.002112495862477126
+  },
+  "expresion basal (confusor)": {
+   "r2": 0.6528188801029662,
+   "rho": 0.6395522033717025,
+   "r2_baraj": -0.3178405942491749,
+   "rho_baraj": 0.010540579232029335
+  }
+ },
+ "caida_cerebro": 0.5481141007004136,
+ "caida_entrenamiento": 0.31603070638752917,
+ "veredicto": "EL CRITERIO NO SE INTERPRETA: las dianas del entrenamiento ya caen mucho entre si, la sonda mide 'parecido a tahoe'"
+}

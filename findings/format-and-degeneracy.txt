@@ -1,0 +1,6 @@
+lote                              n  genes med  alternancia  degen>=0,95  fichas med
+4-bit k562 NO wrapper          112        190        0.000           16          -1
+bf16 k562 WITH wrapper         40        501        1.000           26          -1
+bf16 tahoe WITH wrapper       60        504        1.000           42          -1
+
+alternancia = cuantas veces cambia el signo entre fichas seguidas (1 = +,-,+,- sin parar)

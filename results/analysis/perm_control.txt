@@ -1,0 +1,27 @@
+
+==============================================================================================
+CONTROL DE PERMUTACIÓN — 20261204-204648_permutation.json
+tahoe/A549, célula 0, 6 generaciones con etiquetas barajadas
+
+1) ¿MANDA EL PROMPT O LA MEMORIA?
+   genes PRESENTES en el prompt barajado (nombres al azar):  7.77%  (466/6000)
+   genes AUSENTES del prompt barajado:                       8.41%  (9444/112320)
+   genes del TOP-300 REAL de la célula, cuando el barajado los deja fuera: 26.89%
+   (sin permutar, los del top-300 real se nombraban en el ~20 % de las ocasiones)
+
+2) ¿PERSISTE EL SESGO DE CITAS CON LAS ETIQUETAS BARAJADAS?
+   Spearman detección vs citas          = +0.310
+   Spearman detección vs |mean_delta|   = +0.444
+
+    cuartil |mdg|     n  pocas citas  muchas citas  cociente
+               Q1  4930        0.61%         2.08%      3.4x
+               Q2  4930        3.26%         6.04%      1.9x
+               Q3  4930        6.80%        11.12%      1.6x
+               Q4  4930       15.25%        21.89%      1.4x
+   SIN permutar (11 corridas, los mismos cuartiles): Q3 2,3x, Q4 2,3x
+
+3) ¿SON LOS MISMOS GENES QUE SIN PERMUTAR?
+   núcleo sin permutar: 176   núcleo permutado: 121   comparten: 47
+   esperado por azar: 1.1
+   mediana de citas de los compartidos: 272
+   ejemplos: ['APLP2', 'BCAP31', 'CAMLG', 'CCDC9', 'CHMP4B', 'EEF1G', 'EIF3A', 'HADHA', 'HNRNPA1', 'HNRNPDL', 'HNRNPH3', 'HTATSF1', 'MT2A', 'MYL6', 'NACA', 'PA2G4', 'PLEC', 'PNN', 'PPP1R15A', 'PSMA7', 'RACK1', 'RPL13A', 'RPL17', 'RPL18', 'RPL21', 'RPL23', 'RPL26', 'RPL3', 'RPL36', 'RPL37']

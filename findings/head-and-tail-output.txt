@@ -1,0 +1,11 @@
+=== cell_swapped  (cell k562, 40 runs, cut at 178 genes) ===
+  whole list             A-B mean  -1.72 pt  median  -1.81  A>B in 13/40  sign p=0.0385
+  HEAD (1-178)           A-B mean  -1.27 pt  median  -1.45  A>B in 7/40  sign p=4.23e-05
+  TAIL (179-end)         A-B mean  -0.46 pt  median  -0.32  A>B in 18/40  sign p=0.636
+
+=== normal  (cell tahoe, 60 runs, cut at 178 genes) ===
+  whole list             A-B mean  -2.17 pt  median  -2.44  A>B in 12/60  sign p=3.18e-06
+  HEAD (1-178)           A-B mean  +1.29 pt  median  +1.51  A>B in 47/60  sign p=1.21e-05
+  TAIL (179-end)         A-B mean  -3.47 pt  median  -3.50  A>B in 8/60  sign p=5.21e-09
+
+Reference: in the 112 4-bit runs (median 178 genes) the whole list gives +3.20 pt.

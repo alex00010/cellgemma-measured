@@ -1,0 +1,10 @@
+13578 genes comunes. SPEARMAN de la MAGNITUD log|delta| (no del signo):
+           tahoe     k562   norman  CEREBRO
+tahoe           .    0.413    0.372    0.272
+k562        0.413        .    0.770    0.296
+norman      0.372    0.770        .    0.288
+CEREBRO     0.272    0.296    0.288        .
+
+La sonda del embedding predice CEREBRO con rho 0,386.
+Solo con la magnitud de tahoe se predice CEREBRO con rho 0.272
+Solo con la magnitud de k562  se predice CEREBRO con rho 0.296

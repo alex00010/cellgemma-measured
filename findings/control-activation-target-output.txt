@@ -1,0 +1,27 @@
+237 grupos | 33694 genes | control = fila 236 (11855.0 celulas)
+genes expresados en el control: 21007
+perturbaciones sin diana reconocible: 3 -> C19orf26, C3orf72, KIAA1804
+
+dianas medidas: 361
+  percentil de la DIANA     mediana 0.999  media 0.977
+  percentil de un gen AZAR  mediana 0.544  media 0.529
+  la diana queda mas arriba que el gen al azar en 353/361  (signo p=2.88e-93)
+  dianas que SUBEN (delta>0): 355/361 = 98.3 %
+
+PREREGISTERED CRITERION: MET
+  (percentil de la diana por encima del azar, mediana 0.999 vs 0.544, signo p=2.88e-93)
+
+just in case, the 5 worst-placed targets (lowest percentile):
+   CKS1B                  diana CKS1B      percentil 0.015
+   CELF2                  diana CELF2      percentil 0.095
+   IGDCC3_ZBTB25          diana ZBTB25     percentil 0.180
+   PLK4_STIL              diana PLK4       percentil 0.233
+   UBASH3B_ZBTB25         diana UBASH3B    percentil 0.285
+and the 5 best:
+   TGFBR2_PRTG            diana PRTG       percentil 1.000
+   TMSB4X                 diana TMSB4X     percentil 1.000
+   TP73                   diana TP73       percentil 1.000
+   ZBTB25                 diana ZBTB25     percentil 1.000
+   ZC3HAV1_CEBPE          diana ZC3HAV1    percentil 1.000
+
+-> results/control_activation_target_norman.json

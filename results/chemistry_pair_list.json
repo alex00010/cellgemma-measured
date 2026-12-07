@@ -1,0 +1,85 @@
+{
+ "ensayo": "chemistry-parejas",
+ "fecha": "2026-12-06",
+ "dosis_um": 10.0,
+ "replicas": 6,
+ "tokens": 1024,
+ "temperatura": 0.7,
+ "sha256_cids": "47598cefdfa3ef4e7be3eb80db73b9af2494c19a81af2501916b0eae4f2fabdb",
+ "tanimoto_dentro": [
+  0.9677,
+  0.8209,
+  0.82,
+  0.573,
+  0.5556,
+  0.569
+ ],
+ "tanimoto_entre": {
+  "n": 60,
+  "mediana": 0.1097,
+  "min": 0.0417,
+  "max": 0.197
+ },
+ "parejas": [
+  {
+   "pareja": "A1",
+   "a": 16192614,
+   "b": 9549110,
+   "tanimoto": 0.9677,
+   "activo_a": true,
+   "activo_b": true,
+   "smiles_a": "CCCCCCCCN1C2=C(CCCC2)C(=N)C3=C1CCC3.Br",
+   "smiles_b": "CCCCCCCCCN1C2=C(CCC2)C(=N)C3=C1CCC3.Br"
+  },
+  {
+   "pareja": "A2",
+   "a": 46902717,
+   "b": 46902726,
+   "tanimoto": 0.8209,
+   "activo_a": true,
+   "activo_b": true,
+   "smiles_a": "C1[C@@H]([C@H](CN([C@H]1C2=CC=C(C=C2)Cl)CC3=CC=CS3)N4C=C(N=N4)C5=CC=C(C=C5)F)O",
+   "smiles_b": "COC1=CC=C(C=C1)[C@H]2C[C@@H]([C@H](CN2CC3=CC=CS3)N4C=C(N=N4)C5=CC=C(C=C5)F)O"
+  },
+  {
+   "pareja": "A3",
+   "a": 5462338,
+   "b": 4917,
+   "tanimoto": 0.82,
+   "activo_a": true,
+   "activo_b": true,
+   "smiles_a": "CN1CCN(CC1)CCCN2C3=CC=CC=C3SC4=C2C=C(C=C4)Cl.C(=CC(=O)O)C(=O)O.C(=CC(=O)O)C(=O)O",
+   "smiles_b": "CN1CCN(CC1)CCCN2C3=CC=CC=C3SC4=C2C=C(C=C4)Cl"
+  },
+  {
+   "pareja": "I1",
+   "a": 46904112,
+   "b": 46903441,
+   "tanimoto": 0.573,
+   "activo_a": false,
+   "activo_b": false,
+   "smiles_a": "C[C@H]1CN(C(=O)C2=C(N=CC(=C2)Br)O[C@H]1CN(C)C(=O)NC3=CC=CC=C3OC)[C@H](C)CO",
+   "smiles_b": "C[C@H]1CN(C(=O)C2=C(N=CC(=C2)C3=CC=CC(=C3)C#N)O[C@H]1CN(C)C(=O)NC(C)C)[C@H](C)CO"
+  },
+  {
+   "pareja": "I2",
+   "a": 2825992,
+   "b": 2946011,
+   "tanimoto": 0.5556,
+   "activo_a": false,
+   "activo_b": false,
+   "smiles_a": "COC1=CC=C(C=C1)N2C(=O)CC(C2=O)C3=CC=CC=C3",
+   "smiles_b": "C1C(C(=O)N(C1=O)C2=CC(=CC=C2)O)C3=CC=CC=C3"
+  },
+  {
+   "pareja": "M1",
+   "a": 2472289,
+   "b": 2081692,
+   "tanimoto": 0.569,
+   "activo_a": true,
+   "activo_b": false,
+   "smiles_a": "CC1=CC(=CC=C1)OCCCC(=O)NC2=NC3=CC=CC=C3N2",
+   "smiles_b": "COC1=CC=CC(=C1)CC(=O)NC2=NC3=CC=CC=C3N2"
+  }
+ ]
+}

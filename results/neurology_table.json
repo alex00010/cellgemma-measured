@@ -1,0 +1,1036 @@
+{
+ "ventana": 1000,
+ "corridas": {
+  "tahoe": 33,
+  "k562": 94
+ },
+ "genes": [
+  {
+   "gen": "APP",
+   "grupo": "Demencias",
+   "tahoe": {
+    "r_prompt": 148,
+    "nombrado": 7
+   },
+   "k562": {
+    "r_prompt": null,
+    "nombrado": null
+   },
+   "veredicto": "**sí, en tahoe** (21 % de las corridas, 10 corridas para verlo una vez)"
+  },
+  {
+   "gen": "PSEN1",
+   "grupo": "Demencias",
+   "tahoe": {
+    "r_prompt": 568,
+    "nombrado": 5
+   },
+   "k562": {
+    "r_prompt": 2927,
+    "nombrado": 0
+   },
+   "veredicto": "**sí, en tahoe** (15 % de las corridas, 15 corridas para verlo una vez)"
+  },
+  {
+   "gen": "PSEN2",
+   "grupo": "Demencias",
+   "tahoe": {
+    "r_prompt": null,
+    "nombrado": null
+   },
+   "k562": {
+    "r_prompt": null,
+    "nombrado": null
+   },
+   "veredicto": "**no**: no expresado en ninguna de las dos"
+  },
+  {
+   "gen": "APOE",
+   "grupo": "Demencias",
+   "tahoe": {
+    "r_prompt": null,
+    "nombrado": null
+   },
+   "k562": {
+    "r_prompt": 118,
+    "nombrado": 22
+   },
+   "veredicto": "**sí, en k562** (23 % de las corridas, 9 corridas para verlo una vez)"
+  },
+  {
+   "gen": "MAPT",
+   "grupo": "Demencias",
+   "tahoe": {
+    "r_prompt": 3206,
+    "nombrado": 6
+   },
+   "k562": {
+    "r_prompt": null,
+    "nombrado": null
+   },
+   "veredicto": "**de memoria**: lo nombra en tahoe (18 %) pero está fuera de la ventana, así que no ha leído tu célula"
+  },
+  {
+   "gen": "GRN",
+   "grupo": "Demencias",
+   "tahoe": {
+    "r_prompt": 3206,
+    "nombrado": 4
+   },
+   "k562": {
+    "r_prompt": 2191,
+    "nombrado": 11
+   },
+   "veredicto": "**no**: casi nunca lo nombra (4/33 en tahoe)"
+  },
+  {
+   "gen": "C9orf72",
+   "grupo": "Demencias",
+   "tahoe": {
+    "r_prompt": null,
+    "nombrado": null
+   },
+   "k562": {
+    "r_prompt": null,
+    "nombrado": null
+   },
+   "veredicto": "**no**: no expresado en ninguna de las dos"
+  },
+  {
+   "gen": "TREM2",
+   "grupo": "Demencias",
+   "tahoe": {
+    "r_prompt": null,
+    "nombrado": null
+   },
+   "k562": {
+    "r_prompt": null,
+    "nombrado": null
+   },
+   "veredicto": "**no**: no expresado en ninguna de las dos"
+  },
+  {
+   "gen": "TARDBP",
+   "grupo": "Demencias",
+   "tahoe": {
+    "r_prompt": 5444,
+    "nombrado": 5
+   },
+   "k562": {
+    "r_prompt": 2191,
+    "nombrado": 9
+   },
+   "veredicto": "**de memoria**: lo nombra en tahoe (15 %) pero está fuera de la ventana, así que no ha leído tu célula"
+  },
+  {
+   "gen": "SOD1",
+   "grupo": "ELA y motoneurona",
+   "tahoe": {
+    "r_prompt": 4109,
+    "nombrado": 9
+   },
+   "k562": {
+    "r_prompt": 243,
+    "nombrado": 16
+   },
+   "veredicto": "**de memoria**: lo nombra en tahoe (27 %) pero está fuera de la ventana, así que no ha leído tu célula"
+  },
+  {
+   "gen": "FUS",
+   "grupo": "ELA y motoneurona",
+   "tahoe": {
+    "r_prompt": 1835,
+    "nombrado": 10
+   },
+   "k562": {
+    "r_prompt": 254,
+    "nombrado": 11
+   },
+   "veredicto": "**de memoria**: lo nombra en tahoe (30 %) pero está fuera de la ventana, así que no ha leído tu célula"
+  },
+  {
+   "gen": "SMN1",
+   "grupo": "ELA y motoneurona",
+   "tahoe": {
+    "r_prompt": null,
+    "nombrado": null
+   },
+   "k562": {
+    "r_prompt": null,
+    "nombrado": null
+   },
+   "veredicto": "**no**: no expresado en ninguna de las dos"
+  },
+  {
+   "gen": "VAPB",
+   "grupo": "ELA y motoneurona",
+   "tahoe": {
+    "r_prompt": 3206,
+    "nombrado": 0
+   },
+   "k562": {
+    "r_prompt": 4065,
+    "nombrado": 1
+   },
+   "veredicto": "**no**: casi nunca lo nombra (1/94 en k562)"
+  },
+  {
+   "gen": "OPTN",
+   "grupo": "ELA y motoneurona",
+   "tahoe": {
+    "r_prompt": 318,
+    "nombrado": 9
+   },
+   "k562": {
+    "r_prompt": null,
+    "nombrado": null
+   },
+   "veredicto": "**sí, en tahoe** (27 % de las corridas, 8 corridas para verlo una vez)"
+  },
+  {
+   "gen": "ATXN1",
+   "grupo": "Ataxias y poliQ",
+   "tahoe": {
+    "r_prompt": 651,
+    "nombrado": 12
+   },
+   "k562": {
+    "r_prompt": null,
+    "nombrado": null
+   },
+   "veredicto": "**sí, en tahoe** (36 % de las corridas, 6 corridas para verlo una vez)"
+  },
+  {
+   "gen": "ATXN2",
+   "grupo": "Ataxias y poliQ",
+   "tahoe": {
+    "r_prompt": 507,
+    "nombrado": 5
+   },
+   "k562": {
+    "r_prompt": 2927,
+    "nombrado": 6
+   },
+   "veredicto": "**sí, en tahoe** (15 % de las corridas, 15 corridas para verlo una vez)"
+  },
+  {
+   "gen": "ATXN3",
+   "grupo": "Ataxias y poliQ",
+   "tahoe": {
+    "r_prompt": 2632,
+    "nombrado": 0
+   },
+   "k562": {
+    "r_prompt": null,
+    "nombrado": null
+   },
+   "veredicto": "**no**: casi nunca lo nombra (0/33 en tahoe)"
+  },
+  {
+   "gen": "ATXN7",
+   "grupo": "Ataxias y poliQ",
+   "tahoe": {
+    "r_prompt": 3206,
+    "nombrado": 7
+   },
+   "k562": {
+    "r_prompt": 4065,
+    "nombrado": 5
+   },
+   "veredicto": "**de memoria**: lo nombra en tahoe (21 %) pero está fuera de la ventana, así que no ha leído tu célula"
+  },
+  {
+   "gen": "CACNA1A",
+   "grupo": "Ataxias y poliQ",
+   "tahoe": {
+    "r_prompt": null,
+    "nombrado": null
+   },
+   "k562": {
+    "r_prompt": null,
+    "nombrado": null
+   },
+   "veredicto": "**no**: no expresado en ninguna de las dos"
+  },
+  {
+   "gen": "HTT",
+   "grupo": "Ataxias y poliQ",
+   "tahoe": {
+    "r_prompt": 2207,
+    "nombrado": 0
+   },
+   "k562": {
+    "r_prompt": 1431,
+    "nombrado": 2
+   },
+   "veredicto": "**no**: casi nunca lo nombra (2/94 en k562)"
+  },
+  {
+   "gen": "FXN",
+   "grupo": "Ataxias y poliQ",
+   "tahoe": {
+    "r_prompt": 5444,
+    "nombrado": 0
+   },
+   "k562": {
+    "r_prompt": 4065,
+    "nombrado": 13
+   },
+   "veredicto": "**no**: casi nunca lo nombra (13/94 en k562)"
+  },
+  {
+   "gen": "ATM",
+   "grupo": "Ataxias y poliQ",
+   "tahoe": {
+    "r_prompt": 651,
+    "nombrado": 10
+   },
+   "k562": {
+    "r_prompt": 4065,
+    "nombrado": 1
+   },
+   "veredicto": "**sí, en tahoe** (30 % de las corridas, 7 corridas para verlo una vez)"
+  },
+  {
+   "gen": "SNCA",
+   "grupo": "Parkinson",
+   "tahoe": {
+    "r_prompt": 5444,
+    "nombrado": 1
+   },
+   "k562": {
+    "r_prompt": null,
+    "nombrado": null
+   },
+   "veredicto": "**no**: casi nunca lo nombra (1/33 en tahoe)"
+  },
+  {
+   "gen": "LRRK2",
+   "grupo": "Parkinson",
+   "tahoe": {
+    "r_prompt": null,
+    "nombrado": null
+   },
+   "k562": {
+    "r_prompt": null,
+    "nombrado": null
+   },
+   "veredicto": "**no**: no expresado en ninguna de las dos"
+  },
+  {
+   "gen": "PRKN",
+   "grupo": "Parkinson",
+   "tahoe": {
+    "r_prompt": 4109,
+    "nombrado": 8
+   },
+   "k562": {
+    "r_prompt": null,
+    "nombrado": null
+   },
+   "veredicto": "**de memoria**: lo nombra en tahoe (24 %) pero está fuera de la ventana, así que no ha leído tu célula"
+  },
+  {
+   "gen": "PINK1",
+   "grupo": "Parkinson",
+   "tahoe": {
+    "r_prompt": null,
+    "nombrado": null
+   },
+   "k562": {
+    "r_prompt": null,
+    "nombrado": null
+   },
+   "veredicto": "**no**: no expresado en ninguna de las dos"
+  },
+  {
+   "gen": "PARK7",
+   "grupo": "Parkinson",
+   "tahoe": {
+    "r_prompt": 3206,
+    "nombrado": 3
+   },
+   "k562": {
+    "r_prompt": 220,
+    "nombrado": 11
+   },
+   "veredicto": "**no**: casi nunca lo nombra (11/94 en k562)"
+  },
+  {
+   "gen": "GBA",
+   "grupo": "Parkinson",
+   "tahoe": {
+    "r_prompt": null,
+    "nombrado": null
+   },
+   "k562": {
+    "r_prompt": null,
+    "nombrado": null
+   },
+   "veredicto": "**no**: no expresado en ninguna de las dos"
+  },
+  {
+   "gen": "VPS35",
+   "grupo": "Parkinson",
+   "tahoe": {
+    "r_prompt": 651,
+    "nombrado": 0
+   },
+   "k562": {
+    "r_prompt": 651,
+    "nombrado": 2
+   },
+   "veredicto": "**no**: casi nunca lo nombra (2/94 en k562)"
+  },
+  {
+   "gen": "ATP13A2",
+   "grupo": "Parkinson",
+   "tahoe": {
+    "r_prompt": 5444,
+    "nombrado": 0
+   },
+   "k562": {
+    "r_prompt": 4065,
+    "nombrado": 2
+   },
+   "veredicto": "**no**: casi nunca lo nombra (2/94 en k562)"
+  },
+  {
+   "gen": "SCN1A",
+   "grupo": "Epilepsia y canales",
+   "tahoe": {
+    "r_prompt": null,
+    "nombrado": null
+   },
+   "k562": {
+    "r_prompt": null,
+    "nombrado": null
+   },
+   "veredicto": "**no**: no expresado en ninguna de las dos"
+  },
+  {
+   "gen": "SCN2A",
+   "grupo": "Epilepsia y canales",
+   "tahoe": {
+    "r_prompt": null,
+    "nombrado": null
+   },
+   "k562": {
+    "r_prompt": null,
+    "nombrado": null
+   },
+   "veredicto": "**no**: no expresado en ninguna de las dos"
+  },
+  {
+   "gen": "KCNQ2",
+   "grupo": "Epilepsia y canales",
+   "tahoe": {
+    "r_prompt": null,
+    "nombrado": null
+   },
+   "k562": {
+    "r_prompt": null,
+    "nombrado": null
+   },
+   "veredicto": "**no**: no expresado en ninguna de las dos"
+  },
+  {
+   "gen": "KCNT1",
+   "grupo": "Epilepsia y canales",
+   "tahoe": {
+    "r_prompt": null,
+    "nombrado": null
+   },
+   "k562": {
+    "r_prompt": null,
+    "nombrado": null
+   },
+   "veredicto": "**no**: no expresado en ninguna de las dos"
+  },
+  {
+   "gen": "GABRA1",
+   "grupo": "Epilepsia y canales",
+   "tahoe": {
+    "r_prompt": null,
+    "nombrado": null
+   },
+   "k562": {
+    "r_prompt": null,
+    "nombrado": null
+   },
+   "veredicto": "**no**: no expresado en ninguna de las dos"
+  },
+  {
+   "gen": "DEPDC5",
+   "grupo": "Epilepsia y canales",
+   "tahoe": {
+    "r_prompt": 2632,
+    "nombrado": 1
+   },
+   "k562": {
+    "r_prompt": null,
+    "nombrado": null
+   },
+   "veredicto": "**no**: casi nunca lo nombra (1/33 en tahoe)"
+  },
+  {
+   "gen": "DMD",
+   "grupo": "Neuromuscular",
+   "tahoe": {
+    "r_prompt": null,
+    "nombrado": null
+   },
+   "k562": {
+    "r_prompt": null,
+    "nombrado": null
+   },
+   "veredicto": "**no**: no expresado en ninguna de las dos"
+  },
+  {
+   "gen": "PMP22",
+   "grupo": "Neuromuscular",
+   "tahoe": {
+    "r_prompt": 1341,
+    "nombrado": 3
+   },
+   "k562": {
+    "r_prompt": null,
+    "nombrado": null
+   },
+   "veredicto": "**no**: casi nunca lo nombra (3/33 en tahoe)"
+  },
+  {
+   "gen": "MPZ",
+   "grupo": "Neuromuscular",
+   "tahoe": {
+    "r_prompt": null,
+    "nombrado": null
+   },
+   "k562": {
+    "r_prompt": null,
+    "nombrado": null
+   },
+   "veredicto": "**no**: no expresado en ninguna de las dos"
+  },
+  {
+   "gen": "MFN2",
+   "grupo": "Neuromuscular",
+   "tahoe": {
+    "r_prompt": null,
+    "nombrado": null
+   },
+   "k562": {
+    "r_prompt": 4065,
+    "nombrado": 0
+   },
+   "veredicto": "**no**: casi nunca lo nombra (0/94 en k562)"
+  },
+  {
+   "gen": "GJB1",
+   "grupo": "Neuromuscular",
+   "tahoe": {
+    "r_prompt": null,
+    "nombrado": null
+   },
+   "k562": {
+    "r_prompt": null,
+    "nombrado": null
+   },
+   "veredicto": "**no**: no expresado en ninguna de las dos"
+  },
+  {
+   "gen": "CHRNA1",
+   "grupo": "Neuromuscular",
+   "tahoe": {
+    "r_prompt": null,
+    "nombrado": null
+   },
+   "k562": {
+    "r_prompt": null,
+    "nombrado": null
+   },
+   "veredicto": "**no**: no expresado en ninguna de las dos"
+  },
+  {
+   "gen": "DYSF",
+   "grupo": "Neuromuscular",
+   "tahoe": {
+    "r_prompt": null,
+    "nombrado": null
+   },
+   "k562": {
+    "r_prompt": null,
+    "nombrado": null
+   },
+   "veredicto": "**no**: no expresado en ninguna de las dos"
+  },
+  {
+   "gen": "CAPN3",
+   "grupo": "Neuromuscular",
+   "tahoe": {
+    "r_prompt": null,
+    "nombrado": null
+   },
+   "k562": {
+    "r_prompt": null,
+    "nombrado": null
+   },
+   "veredicto": "**no**: no expresado en ninguna de las dos"
+  },
+  {
+   "gen": "MBP",
+   "grupo": "Desmielinizantes y leucodistrofias",
+   "tahoe": {
+    "r_prompt": 2632,
+    "nombrado": 11
+   },
+   "k562": {
+    "r_prompt": null,
+    "nombrado": null
+   },
+   "veredicto": "**de memoria**: lo nombra en tahoe (33 %) pero está fuera de la ventana, así que no ha leído tu célula"
+  },
+  {
+   "gen": "PLP1",
+   "grupo": "Desmielinizantes y leucodistrofias",
+   "tahoe": {
+    "r_prompt": null,
+    "nombrado": null
+   },
+   "k562": {
+    "r_prompt": null,
+    "nombrado": null
+   },
+   "veredicto": "**no**: no expresado en ninguna de las dos"
+  },
+  {
+   "gen": "ABCD1",
+   "grupo": "Desmielinizantes y leucodistrofias",
+   "tahoe": {
+    "r_prompt": null,
+    "nombrado": null
+   },
+   "k562": {
+    "r_prompt": null,
+    "nombrado": null
+   },
+   "veredicto": "**no**: no expresado en ninguna de las dos"
+  },
+  {
+   "gen": "ARSA",
+   "grupo": "Desmielinizantes y leucodistrofias",
+   "tahoe": {
+    "r_prompt": null,
+    "nombrado": null
+   },
+   "k562": {
+    "r_prompt": null,
+    "nombrado": null
+   },
+   "veredicto": "**no**: no expresado en ninguna de las dos"
+  },
+  {
+   "gen": "GALC",
+   "grupo": "Desmielinizantes y leucodistrofias",
+   "tahoe": {
+    "r_prompt": 5444,
+    "nombrado": 0
+   },
+   "k562": {
+    "r_prompt": 4065,
+    "nombrado": 1
+   },
+   "veredicto": "**no**: casi nunca lo nombra (1/94 en k562)"
+  },
+  {
+   "gen": "AQP4",
+   "grupo": "Desmielinizantes y leucodistrofias",
+   "tahoe": {
+    "r_prompt": null,
+    "nombrado": null
+   },
+   "k562": {
+    "r_prompt": null,
+    "nombrado": null
+   },
+   "veredicto": "**no**: no expresado en ninguna de las dos"
+  },
+  {
+   "gen": "MOG",
+   "grupo": "Desmielinizantes y leucodistrofias",
+   "tahoe": {
+    "r_prompt": null,
+    "nombrado": null
+   },
+   "k562": {
+    "r_prompt": null,
+    "nombrado": null
+   },
+   "veredicto": "**no**: no expresado en ninguna de las dos"
+  },
+  {
+   "gen": "NF1",
+   "grupo": "Neurocutáneas y tumores",
+   "tahoe": {
+    "r_prompt": 99,
+    "nombrado": 19
+   },
+   "k562": {
+    "r_prompt": 4065,
+    "nombrado": 0
+   },
+   "veredicto": "**sí, en tahoe** (58 % de las corridas, 3 corridas para verlo una vez)"
+  },
+  {
+   "gen": "NF2",
+   "grupo": "Neurocutáneas y tumores",
+   "tahoe": {
+    "r_prompt": 4109,
+    "nombrado": 1
+   },
+   "k562": {
+    "r_prompt": 2927,
+    "nombrado": 0
+   },
+   "veredicto": "**no**: casi nunca lo nombra (1/33 en tahoe)"
+  },
+  {
+   "gen": "TSC1",
+   "grupo": "Neurocutáneas y tumores",
+   "tahoe": {
+    "r_prompt": 1156,
+    "nombrado": 1
+   },
+   "k562": {
+    "r_prompt": 1773,
+    "nombrado": 2
+   },
+   "veredicto": "**no**: casi nunca lo nombra (1/33 en tahoe)"
+  },
+  {
+   "gen": "TSC2",
+   "grupo": "Neurocutáneas y tumores",
+   "tahoe": {
+    "r_prompt": null,
+    "nombrado": null
+   },
+   "k562": {
+    "r_prompt": 4065,
+    "nombrado": 8
+   },
+   "veredicto": "**no**: casi nunca lo nombra (8/94 en k562)"
+  },
+  {
+   "gen": "VHL",
+   "grupo": "Neurocutáneas y tumores",
+   "tahoe": {
+    "r_prompt": 5444,
+    "nombrado": 5
+   },
+   "k562": {
+    "r_prompt": 2927,
+    "nombrado": 0
+   },
+   "veredicto": "**de memoria**: lo nombra en tahoe (15 %) pero está fuera de la ventana, así que no ha leído tu célula"
+  },
+  {
+   "gen": "PTEN",
+   "grupo": "Neurocutáneas y tumores",
+   "tahoe": {
+    "r_prompt": 739,
+    "nombrado": 1
+   },
+   "k562": {
+    "r_prompt": null,
+    "nombrado": null
+   },
+   "veredicto": "**no**: casi nunca lo nombra (1/33 en tahoe)"
+  },
+  {
+   "gen": "IDH1",
+   "grupo": "Neurocutáneas y tumores",
+   "tahoe": {
+    "r_prompt": null,
+    "nombrado": null
+   },
+   "k562": {
+    "r_prompt": null,
+    "nombrado": null
+   },
+   "veredicto": "**no**: no expresado en ninguna de las dos"
+  },
+  {
+   "gen": "MGMT",
+   "grupo": "Neurocutáneas y tumores",
+   "tahoe": {
+    "r_prompt": null,
+    "nombrado": null
+   },
+   "k562": {
+    "r_prompt": null,
+    "nombrado": null
+   },
+   "veredicto": "**no**: no expresado en ninguna de las dos"
+  },
+  {
+   "gen": "EGFR",
+   "grupo": "Neurocutáneas y tumores",
+   "tahoe": {
+    "r_prompt": 1835,
+    "nombrado": 8
+   },
+   "k562": {
+    "r_prompt": null,
+    "nombrado": null
+   },
+   "veredicto": "**de memoria**: lo nombra en tahoe (24 %) pero está fuera de la ventana, así que no ha leído tu célula"
+  },
+  {
+   "gen": "NOTCH3",
+   "grupo": "Vascular y priónica",
+   "tahoe": {
+    "r_prompt": null,
+    "nombrado": null
+   },
+   "k562": {
+    "r_prompt": null,
+    "nombrado": null
+   },
+   "veredicto": "**no**: no expresado en ninguna de las dos"
+  },
+  {
+   "gen": "COL4A1",
+   "grupo": "Vascular y priónica",
+   "tahoe": {
+    "r_prompt": 4109,
+    "nombrado": 5
+   },
+   "k562": {
+    "r_prompt": null,
+    "nombrado": null
+   },
+   "veredicto": "**de memoria**: lo nombra en tahoe (15 %) pero está fuera de la ventana, así que no ha leído tu célula"
+  },
+  {
+   "gen": "PRNP",
+   "grupo": "Vascular y priónica",
+   "tahoe": {
+    "r_prompt": 4109,
+    "nombrado": 7
+   },
+   "k562": {
+    "r_prompt": null,
+    "nombrado": null
+   },
+   "veredicto": "**de memoria**: lo nombra en tahoe (21 %) pero está fuera de la ventana, así que no ha leído tu célula"
+  },
+  {
+   "gen": "TTR",
+   "grupo": "Vascular y priónica",
+   "tahoe": {
+    "r_prompt": null,
+    "nombrado": null
+   },
+   "k562": {
+    "r_prompt": null,
+    "nombrado": null
+   },
+   "veredicto": "**no**: no expresado en ninguna de las dos"
+  },
+  {
+   "gen": "HTRA1",
+   "grupo": "Vascular y priónica",
+   "tahoe": {
+    "r_prompt": null,
+    "nombrado": null
+   },
+   "k562": {
+    "r_prompt": null,
+    "nombrado": null
+   },
+   "veredicto": "**no**: no expresado en ninguna de las dos"
+  },
+  {
+   "gen": "HEXA",
+   "grupo": "Metabólicas y lisosomales",
+   "tahoe": {
+    "r_prompt": 3206,
+    "nombrado": 0
+   },
+   "k562": {
+    "r_prompt": 2191,
+    "nombrado": 5
+   },
+   "veredicto": "**no**: casi nunca lo nombra (5/94 en k562)"
+  },
+  {
+   "gen": "IDUA",
+   "grupo": "Metabólicas y lisosomales",
+   "tahoe": {
+    "r_prompt": 5444,
+    "nombrado": 1
+   },
+   "k562": {
+    "r_prompt": null,
+    "nombrado": null
+   },
+   "veredicto": "**no**: casi nunca lo nombra (1/33 en tahoe)"
+  },
+  {
+   "gen": "NPC1",
+   "grupo": "Metabólicas y lisosomales",
+   "tahoe": {
+    "r_prompt": 219,
+    "nombrado": 15
+   },
+   "k562": {
+    "r_prompt": null,
+    "nombrado": null
+   },
+   "veredicto": "**sí, en tahoe** (45 % de las corridas, 4 corridas para verlo una vez)"
+  },
+  {
+   "gen": "ATP7B",
+   "grupo": "Metabólicas y lisosomales",
+   "tahoe": {
+    "r_prompt": 4109,
+    "nombrado": 1
+   },
+   "k562": {
+    "r_prompt": 2191,
+    "nombrado": 2
+   },
+   "veredicto": "**no**: casi nunca lo nombra (1/33 en tahoe)"
+  },
+  {
+   "gen": "POLG",
+   "grupo": "Metabólicas y lisosomales",
+   "tahoe": {
+    "r_prompt": 5444,
+    "nombrado": 5
+   },
+   "k562": {
+    "r_prompt": 4065,
+    "nombrado": 2
+   },
+   "veredicto": "**de memoria**: lo nombra en tahoe (15 %) pero está fuera de la ventana, así que no ha leído tu célula"
+  },
+  {
+   "gen": "TFEB",
+   "grupo": "Metabólicas y lisosomales",
+   "tahoe": {
+    "r_prompt": null,
+    "nombrado": null
+   },
+   "k562": {
+    "r_prompt": null,
+    "nombrado": null
+   },
+   "veredicto": "**no**: no expresado en ninguna de las dos"
+  },
+  {
+   "gen": "GFAP",
+   "grupo": "Marcadores de tipo celular",
+   "tahoe": {
+    "r_prompt": null,
+    "nombrado": null
+   },
+   "k562": {
+    "r_prompt": null,
+    "nombrado": null
+   },
+   "veredicto": "**no**: no expresado en ninguna de las dos"
+  },
+  {
+   "gen": "OLIG2",
+   "grupo": "Marcadores de tipo celular",
+   "tahoe": {
+    "r_prompt": null,
+    "nombrado": null
+   },
+   "k562": {
+    "r_prompt": null,
+    "nombrado": null
+   },
+   "veredicto": "**no**: no expresado en ninguna de las dos"
+  },
+  {
+   "gen": "RBFOX3",
+   "grupo": "Marcadores de tipo celular",
+   "tahoe": {
+    "r_prompt": null,
+    "nombrado": null
+   },
+   "k562": {
+    "r_prompt": null,
+    "nombrado": null
+   },
+   "veredicto": "**no**: no expresado en ninguna de las dos"
+  },
+  {
+   "gen": "AIF1",
+   "grupo": "Marcadores de tipo celular",
+   "tahoe": {
+    "r_prompt": null,
+    "nombrado": null
+   },
+   "k562": {
+    "r_prompt": null,
+    "nombrado": null
+   },
+   "veredicto": "**no**: no expresado en ninguna de las dos"
+  },
+  {
+   "gen": "SNAP25",
+   "grupo": "Marcadores de tipo celular",
+   "tahoe": {
+    "r_prompt": null,
+    "nombrado": null
+   },
+   "k562": {
+    "r_prompt": null,
+    "nombrado": null
+   },
+   "veredicto": "**no**: no expresado en ninguna de las dos"
+  },
+  {
+   "gen": "SYP",
+   "grupo": "Marcadores de tipo celular",
+   "tahoe": {
+    "r_prompt": null,
+    "nombrado": null
+   },
+   "k562": {
+    "r_prompt": null,
+    "nombrado": null
+   },
+   "veredicto": "**no**: no expresado en ninguna de las dos"
+  },
+  {
+   "gen": "NEFL",
+   "grupo": "Marcadores de tipo celular",
+   "tahoe": {
+    "r_prompt": 4109,
+    "nombrado": 7
+   },
+   "k562": {
+    "r_prompt": null,
+    "nombrado": null
+   },
+   "veredicto": "**de memoria**: lo nombra en tahoe (21 %) pero está fuera de la ventana, así que no ha leído tu célula"
+  },
+  {
+   "gen": "TUBB3",
+   "grupo": "Marcadores de tipo celular",
+   "tahoe": {
+    "r_prompt": null,
+    "nombrado": null
+   },
+   "k562": {
+    "r_prompt": 4065,
+    "nombrado": 11
+   },
+   "veredicto": "**no**: casi nunca lo nombra (11/94 en k562)"
+  }
+ ]
+}

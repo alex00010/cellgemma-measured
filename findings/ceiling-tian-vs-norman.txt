@@ -1,0 +1,12 @@
+Tian neuronas  n celulas: min 45 · p25 139 · mediana 165 · p75 197 · max 375
+Norman K562    n celulas: min 54 · p25 252 · mediana 352 · p75 551 · max 1960
+
+Solo las perturbaciones con entre 100 y 250 celulas (el rango de Tian):
+  Tian neuronas  n=164  celulas medianas  161  r_tot mediano +0.003  r_esp mediano +0.010
+  Norman K562    n= 47  celulas medianas  191  r_tot mediano +0.813  r_esp mediano +0.654
+
+Y en Norman, por tramos de celulas:
+     0-120   n= 17  r_tot +0.746  r_esp +0.571
+   120-250   n= 42  r_tot +0.818  r_esp +0.655
+   250-500   n=112  r_tot +0.832  r_esp +0.749
+   500-5000  n= 65  r_tot +0.839  r_esp +0.842

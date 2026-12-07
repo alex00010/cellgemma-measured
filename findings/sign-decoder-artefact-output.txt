@@ -1,0 +1,35 @@
+corridas encontradas: 144  (carpetas: resultados/k562_4bit, resultados/k562_v2_partial)
+
+=== SIGNO DEL TOKEN frente a SIGNO DEL DELTA DECODIFICADO (decodificador k562) ===
+  +GEN   20,004 tokens · al reves  12,846 ( 64.2 %) · de acuerdo  35.8 %
+  -GEN   10,306 tokens · al reves   4,290 ( 41.6 %) · de acuerdo  58.4 %
+  TOTAL  30,310 tokens · al reves 17,136 (56.5 %)
+
+  lo que dice el repo ajeno: 50,8 % de los +GEN y 31,9 % de los -GEN al reves
+  ATXN2 en concreto: +GEN [2, 0] · -GEN [0, 0]  [de acuerdo, al reves]
+
+  corridas con mas inversiones: run_17-AAG_6.json 100 % | run_17-AAG_4.json 100 % | run_DMSO_2.json 98 %
+  corridas usables analizadas: 126
+           |delta|       n  % del total  signo correcto
+         < 0,00001   1,755         5.5%            5.2%
+     0,00001-0,001   4,778        15.0%            2.2%
+        0,001-0,01   4,459        14.0%           24.4%
+          0,01-0,1  12,971        40.7%           49.3%
+             > 0,1   7,918        24.8%           70.5%
+
+  Quitando los deltas numericamente nulos (<1e-5): 30,126 de 31,881 tokens,
+  signo correcto 43.7 %  (antes, contandolos todos: 41.6 %)
+decoder      len_up  len_dn  +GEN ok  -GEN ok  veredicto
+dong            947     660    60.5%    69.6%  ok
+emeraldbay     1114    1283    22.2%    79.4%  mixto
+hepg2           689     562    59.6%    62.4%  ok
+jurkat          530     443    54.1%    65.2%  ok
+k562           1022     625    56.8%    64.1%  ok
+l1000          1175     956    88.0%    94.9%  ok
+norman          454     429    57.2%    68.6%  ok
+parse          1097    1065    54.9%    67.1%  ok
+rpe1            721     661    62.4%    75.1%  ok
+sciplex        1135    1045    44.2%    54.6%  mixto
+tahoe           960     786    61.8%    73.0%  ok
+tisch          2068    5291    19.6%    84.9%  mixto
+vcc            2713    2127    55.1%    57.1%  ok

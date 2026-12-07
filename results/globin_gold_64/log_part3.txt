@@ -1,0 +1,25 @@
+2026-12-06 14:55:38  arranca la sesion
+2026-12-06 15:00:30  modelo cargado | EOT=106 | pad=0 | eos=1
+2026-12-06 15:00:31  salto 44 corridas ya hechas en otras cuentas
+2026-12-06 15:00:31  20 corridas por hacer de 64 (tope 3072 tok, temp 0.7)
+2026-12-06 15:08:24    1/20 · b_bcl11a_k562 r11 · 3072 fichas · TOPE · 473 s
+2026-12-06 15:16:15    2/20 · b2_zbtb7a_k562 r11 · 3072 fichas · TOPE · 944 s
+2026-12-06 15:24:17    3/20 · b4_klf1_k562 r11 · 3072 fichas · TOPE · 1426 s
+2026-12-06 15:32:07    4/20 · b3_gata1_k562 r11 · 3072 fichas · TOPE · 1897 s
+2026-12-06 15:40:00    5/20 · b_bcl11a_k562 r12 · 3072 fichas · TOPE · 2369 s
+2026-12-06 15:47:46    6/20 · b2_zbtb7a_k562 r12 · 3072 fichas · TOPE · 2835 s
+2026-12-06 15:55:35    7/20 · b4_klf1_k562 r12 · 3072 fichas · TOPE · 3305 s
+2026-12-06 16:03:22    8/20 · b3_gata1_k562 r12 · 3072 fichas · TOPE · 3771 s
+2026-12-06 16:06:44    9/20 · b_bcl11a_k562 r13 · 1286 fichas · cerro sola · 3974 s
+2026-12-06 16:14:27    10/20 · b2_zbtb7a_k562 r13 · 3072 fichas · TOPE · 4437 s
+2026-12-06 16:22:25    11/20 · b4_klf1_k562 r13 · 3072 fichas · TOPE · 4914 s
+2026-12-06 16:30:12    12/20 · b3_gata1_k562 r13 · 3072 fichas · TOPE · 5382 s
+2026-12-06 16:37:56    13/20 · b_bcl11a_k562 r14 · 3072 fichas · TOPE · 5846 s
+2026-12-06 16:45:40    14/20 · b2_zbtb7a_k562 r14 · 3072 fichas · TOPE · 6310 s
+2026-12-06 16:53:33    15/20 · b4_klf1_k562 r14 · 3072 fichas · TOPE · 6782 s
+2026-12-06 17:01:21    16/20 · b3_gata1_k562 r14 · 3072 fichas · TOPE · 7250 s
+2026-12-06 17:09:07    17/20 · b_bcl11a_k562 r15 · 3072 fichas · TOPE · 7717 s
+2026-12-06 17:16:50    18/20 · b2_zbtb7a_k562 r15 · 3072 fichas · TOPE · 8179 s
+2026-12-06 17:24:25    19/20 · b4_klf1_k562 r15 · 3072 fichas · TOPE · 8635 s
+2026-12-06 17:32:05    20/20 · b3_gata1_k562 r15 · 3072 fichas · TOPE · 9094 s
+2026-12-06 17:32:05  generacion terminada

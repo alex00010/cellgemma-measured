@@ -1,0 +1,25 @@
+237 grupos · 33694 genes · 111445 celulas
+CONTROL tomado: 'control' (11855 celulas)
+perturbaciones con pinta de doble (llevan '_' o '+'): 131
+nuestro vector: 15959 genes · |delta| mediano 3.42e-03 · sd 2.97e-02
+control positivo (dos mitades de las 236 perturbaciones): Spearman +0.940
+
+SPEARMAN de NUESTRO vector de Norman contra cada uno:
+   norman       +0.935   (11455 genes)   <<< el suyo del mismo conjunto
+   k562         +0.542   (11440 genes)
+   rpe1         +0.376   (11440 genes)
+   jurkat       +0.363   (11440 genes)
+   vcc          +0.324   (11809 genes)
+   hepg2        +0.286   (11440 genes)
+   tisch        +0.209   (12129 genes)
+   l1000        +0.108   (8719 genes)
+   sciplex      +0.022   (12134 genes)
+   CEREBRO*     +0.017   (12339 genes)
+   parse        +0.012   (12063 genes)
+   emeraldbay   -0.018   (12135 genes)
+   dong         -0.030   (11622 genes)
+   tahoe        -0.114   (12134 genes)
+
+VEREDICTO POR EL CRITERIO PREREGISTRADO: LA TUBERIA REPRODUCE LA SUYA
+
+-> resultados/validar_tuberia_norman.json

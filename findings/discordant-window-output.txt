@@ -1,0 +1,20 @@
+genes A 179 � genes B 177 � ventana Source 1000 � union Source+Mean 1039
+  union Source+Mean     A dentro   99 / fuera   80   B dentro    0 / fuera  177
+  Source only           A dentro   99 / fuera   80   B dentro    0 / fuera  177
+
+B has not a single gene in the window: it is the LOWER quartile of expression, and the window
+is the 1,000 highest. That is why the 'inside' comparison does not exist and the criterion's one
+is the outside one: A-outside against whole B.
+
+112 corridas � usables 112
+
+THE RUN AS THE UNIT (cutoff 0.75), with the Source+Mean union as the window:
+  whole A against B (the earlier test) n=112 � A>B en 77/108 (signo p=1.12e-05) � Wilcoxon p=1.04e-09 � media +3.10 pt (IC95 +2.24 a +3.97) � mediana +1.12
+  A ONLY OUTSIDE the window          n=112 � A>B en 60/105 (signo p=0.172) � Wilcoxon p=0.252 � media +0.56 pt (IC95 -0.21 a +1.33) � mediana +0.12
+  A ONLY INSIDE the window           n=112 � A>B en 75/104 (signo p=7.37e-06) � Wilcoxon p=4.21e-12 � media +5.15 pt (IC95 +4.03 a +6.33) � mediana +3.36
+  A outside Source (without the Mean list) n=112 � A>B en 60/105 (signo p=0.172) � Wilcoxon p=0.252 � media +0.56 pt (IC95 -0.21 a +1.33) � mediana +0.12
+
+CUANTO PESA ESTAR EN LA VENTANA (A dentro menos A fuera, misma unidad):
+  media +4.60 pt � mediana +3.06 � a favor de 'dentro' en 75/112 corridas
+
+-> results/discordant_window.json

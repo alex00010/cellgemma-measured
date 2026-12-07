@@ -1,0 +1,8 @@
+listas de k562: A=179  B=176  (restringidas a los 18127 genes comunes)
+
+lote                                n   A(k562)   B(k562)      A-B   genes
+4-bit (k562_v2_112)               81      5.53      2.33    +3.20     178
+bf16 (cell_swapped)           40      5.34      7.06    -1.72     498
+
+A = muy expresados en k562 y cambio medio pequeno; B = poco expresados y cambio medio grande.
+Las fracciones son % del conjunto que nombra una corrida.

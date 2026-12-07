@@ -1,0 +1,11 @@
+184 perturbaciones, dos mitades de 92 y 92, 19326 genes
+
+CONTROL POSITIVO del vector de cerebro: dos mitades independientes de perturbaciones
+  Pearson  +0.949 (Spearman)   Pearson +0.969
+  nulo barajando: mediana -0.0013 sd 0.0069
+
+Y la misma cuenta con menos perturbaciones, para ver si 184 bastan:
+    10 vs  10 perturbaciones -> Spearman +0.716
+    25 vs  25 perturbaciones -> Spearman +0.843
+    50 vs  50 perturbaciones -> Spearman +0.913
+    92 vs  92 perturbaciones -> Spearman +0.949

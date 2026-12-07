@@ -1,0 +1,9 @@
+tamanos: {'tahoe': (182, 161), 'k562': (179, 176)}
+100 corridas
+condicion             n   A(tahoe)   B(tahoe)    A(k562)    B(k562)
+normal               60       5.30       7.47       7.66       4.39
+cell_swapped      40       2.76       6.01       5.34       7.06
+TODAS               100       4.29       6.89       6.73       5.46
+
+todas son % del conjunto que la corrida nombra. Si un conjunto se nombra mas que otro
+en las DOS condiciones, es una propiedad del conjunto y no de la celula que se le dio.

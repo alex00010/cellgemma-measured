@@ -1,0 +1,14 @@
+112 corridas · 96 usables
+7140 genes nombrados · 508 en >= 10 corridas
+de esos, el modelo los sube en el 39.8% de media
+
+contra                              genes  coincide  esperado          p
+------------------------------------------------------------------------
+K562 REAL (Norman, nuestro)           472     70.6%     55.5%    1.5e-11
+su propio prior k562 (control +)      495     73.7%     53.3%    6.4e-21
+cerebro (control -)                   476     52.5%     51.5%       0.35
+
+Lectura del criterio preregistrado: si gana al nulo contra el K562 REAL, el signo
+emitido lleva biologia de la celula; si solo gana contra su propio prior, es su prior.
+
+-> resultados/el_signo_contra_el_real.json

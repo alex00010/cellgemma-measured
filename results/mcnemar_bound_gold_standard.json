@@ -1,0 +1,9 @@
+{
+ "pares": 20,
+ "sube": 13,
+ "baja": 6,
+ "constante": 13,
+ "model": 11,
+ "cota_p": 0.5,
+ "veredicto": "it CANNOT be said 'beats': the test does not distinguish the model from the constant"
+}

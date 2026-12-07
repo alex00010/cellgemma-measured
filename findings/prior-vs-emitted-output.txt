@@ -1,0 +1,14 @@
+umbral de corridas en que se nombra el gen -> acuerdo con la realidad (K562, Norman 2019)
+min corridas  genes            EMITE            PRIOR  diferencia
+           5   3096    63.4% (esp 50.0)    74.9% (esp 49.0)    -11.5 pt
+          10   1680    69.2% (esp 51.3)    76.0% (esp 48.8)     -6.8 pt
+          20    464    78.7% (esp 62.9)    79.3% (esp 57.9)     -0.6 pt
+          30    198    83.8% (esp 70.8)    80.3% (esp 68.7)     +3.5 pt
+          40     65    86.2% (esp 68.8)    86.2% (esp 68.8)     +0.0 pt
+          50      9  (menos de 30 genes, no se mide)
+          60      2  (menos de 30 genes, no se mide)
+
+Genes donde lo que EMITE y su PRIOR no coinciden: 531 de 1680
+  gana la realidad al EMITIDO: 208/531 = 39.2%  (si emitir aportara algo, >50)
+  gana al PRIOR: 323/531 = 60.8%
+  signo a dos colas p=6.84e-07

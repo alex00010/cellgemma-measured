@@ -1,0 +1,7 @@
+2026-12-05 18:46:26  arranca la sesion
+2026-12-05 18:46:26  muestra verificada: 800 compuestos, 400 activos, sha256 69247db87ad71614
+2026-12-05 18:53:14  prompt format verified · prompt 4138 tok · ritmo 6.78 tok/s
+2026-12-05 19:07:52  arranca la sesion
+2026-12-05 19:07:52  muestra verificada: 800 compuestos, 400 activos, sha256 69247db87ad71614
+2026-12-05 19:14:08  arranca la sesion
+2026-12-05 19:14:08  muestra verificada: 800 compuestos, 400 activos, sha256 69247db87ad71614

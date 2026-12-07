@@ -1,0 +1,34 @@
+102 perturbaciones con su gen diana anotado (134 sin: AHR_FEV, AHR_KLF1, BCL2L11_BAK1, BCL2L11_TGFBR2, BPGM_SAMD1, BPGM_ZBTB1...)
+
+=== EL GEN DIANA BAJA? ===
+  delta de la diana < 0 en 2/102  (signo p=1)
+  delta mediano de la diana  +0.3142   percentil mediano 100.0
+  CONTROL: gen al azar       +0.0000   percentil mediano 61.3   (<0 en 40/102)
+
+  solo las dianas EXPRESADAS en el control (basal > 0): 101
+    baja en 2/101 (signo p=1) · delta mediano +0.3248 · percentil mediano 100.0
+
+  dianas NO expresadas en el control: 1 (no se puede bajar lo que no esta)
+
+=== Las 12 que mas bajan, y las 6 que mas suben (entre las expresadas) ===
+  CKS1B        delta -0.136  basal 1.479  pct   1.5  n=241
+  CELF2        delta -0.015  basal 0.721  pct   9.5  n=475
+  ZBTB25       delta +0.004  basal 0.025  pct  86.1  n=740
+  ATL1         delta +0.008  basal 0.002  pct  89.3  n=379
+  PLK4         delta +0.015  basal 0.093  pct  89.3  n=113
+  ZBTB1        delta +0.017  basal 0.028  pct  93.7  n=693
+  CDKN1B       delta +0.018  basal 0.080  pct  94.3  n=550
+  RHOXF2       delta +0.037  basal 0.248  pct  94.2  n=328
+  FOSB         delta +0.041  basal 0.005  pct  97.8  n=630
+  MAP4K5       delta +0.043  basal 0.096  pct  99.5  n=366
+  MAP2K6       delta +0.048  basal 0.000  pct  97.4  n=878
+  CNNM4        delta +0.056  basal 0.013  pct  99.4  n=470
+  ...
+  CEBPE        delta +1.437  basal 0.023  pct 100.0  n=1233
+  COL1A1       delta +1.597  basal 0.004  pct 100.0  n=328
+  COL2A1       delta +1.652  basal 0.302  pct 100.0  n=598
+  LHX1         delta +1.722  basal 0.056  pct 100.0  n=375
+  HES7         delta +1.788  basal 0.001  pct 100.0  n=126
+  TMSB4X       delta +1.987  basal 3.094  pct 100.0  n=543
+
+-> resultados/control_diana_knockdown.json

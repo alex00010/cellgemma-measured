@@ -1,0 +1,9 @@
+lote                              n   fichas  % signo +  % repetidos  alternancia
+4-bit k562 NO wrapper          112      192      100.0          1.3        0.000
+bf16 k562 WITH wrapper         40      512       50.0          1.8        1.000
+bf16 tahoe WITH wrapper       60      512       50.0          1.4        1.000
+
+De las 96 4-bit runs que pasan el filtro viejo: 61 son 100 % '+' y el minimo es 0.0 % (las hay 100 % '-').
+
+CON envoltorio: lista ordenada e intercalada +gen -gen, 50 % de cada signo, sin repetir.
+SIN envoltorio: cada corrida elige un signo y suelta una lista monotona.

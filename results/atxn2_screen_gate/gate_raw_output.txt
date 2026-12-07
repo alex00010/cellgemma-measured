@@ -1,0 +1,18 @@
+ATXN2 esta en el rango-prior 1402 de 19720 · banda: 401 genes
+      OOM con lote de 8: lo parto en 4 + 4
+      OOM con lote de 4: lo parto en 2 + 2
+      OOM con lote de 2: lo parto en 1 + 1
+      OOM con lote de 2: lo parto en 1 + 1
+      OOM con lote de 4: lo parto en 2 + 2
+  CID   4878101  1313 tok stop_token      sin ATXN2
+  CID  11167602  4096 tok no_stop_token   sin ATXN2
+  CID   5462338  1233 tok stop_token      sin ATXN2
+  CID    266923  4096 tok no_stop_token   sin ATXN2
+  CID   8073189  4096 tok no_stop_token   DEGENERADA
+  CID  44602374  4096 tok no_stop_token   sin ATXN2
+  CID   1102162  1507 tok no_stop_token   sin ATXN2
+  CID   2137751  1507 tok stop_token      sin ATXN2
+lote de 8 en 51.2 min
+
+---------------------------------------------------------------------------
+AcceleratorError                          

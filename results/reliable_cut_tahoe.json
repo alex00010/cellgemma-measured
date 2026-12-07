@@ -1,0 +1,8 @@
+{
+ "decodificador": "tahoe",
+ "corridas": 60,
+ "genes": 30459,
+ "invertidos": 9744,
+ "corte": 164,
+ "limite": 0.05
+}

@@ -1,0 +1,1071 @@
+{
+ "corridas_en_carpeta": 100,
+ "usables": 100,
+ "descartes": {},
+ "perfiles": {
+  "tahoe": {
+   "A_bruto": 185,
+   "B_bruto": 168,
+   "A": 182,
+   "B": 161
+  },
+  "k562": {
+   "A_bruto": 179,
+   "B_bruto": 177,
+   "A": 179,
+   "B": 176
+  },
+  "comun": 18127,
+  "A_compartido": 3,
+  "B_compartido": 2,
+  "altos_en_las_dos": 443
+ },
+ "parada_anticipada": null,
+ "principal": {
+  "etiqueta": "delta, all usable",
+  "n": 100,
+  "a_favor": 33,
+  "con_signo": 100,
+  "p_signo": 0.0008737198369123723,
+  "p_wilcoxon": 2.0434964969945036e-05,
+  "media_pt": -2.6550094155298187,
+  "ic95_pt": [
+   -3.697857761090622,
+   -1.6315602879176927
+  ],
+  "mediana_pt": -1.957580614673158
+ },
+ "secundario": [
+  {
+   "etiqueta": "normal",
+   "n": 60,
+   "a_favor": 5,
+   "con_signo": 60,
+   "p_signo": 1.0382663478969434e-11,
+   "p_wilcoxon": 1.0424652717203366e-09,
+   "media_pt": -5.4409251585593585,
+   "ic95_pt": [
+    -6.598334020267847,
+    -4.294073856245569
+   ],
+   "mediana_pt": -5.228608985136797
+  },
+  {
+   "etiqueta": "cell_swapped",
+   "n": 40,
+   "a_favor": 28,
+   "con_signo": 40,
+   "p_signo": 0.01658900337497471,
+   "p_wilcoxon": 0.004196554282566128,
+   "media_pt": 1.5238641990144903,
+   "ic95_pt": [
+    0.6031702871378686,
+    2.4438700038727363
+   ],
+   "mediana_pt": 0.9588723154426333
+  }
+ ],
+ "veredicto": "NEGATIVE DELTA, significant: neither of the two hypotheses predicts it. It is published as an anomaly and not interpreted without a mechanistic explanation.",
+ "filas": [
+  {
+   "fichero": "r_10692407_cell_swapped_0.json",
+   "compuesto": "10692407",
+   "condicion": "cell_swapped",
+   "celula": "k562",
+   "genes": 381,
+   "d_propia": -0.05142204164550533,
+   "d_ajena": -0.01672240802675585,
+   "delta": -0.03469963361874948
+  },
+  {
+   "fichero": "r_10692407_cell_swapped_1.json",
+   "compuesto": "10692407",
+   "condicion": "cell_swapped",
+   "celula": "k562",
+   "genes": 505,
+   "d_propia": -0.007014982224479424,
+   "d_ajena": -0.05255613951266125,
+   "delta": 0.045541157288181824
+  },
+  {
+   "fichero": "r_10692407_cell_swapped_2.json",
+   "compuesto": "10692407",
+   "condicion": "cell_swapped",
+   "celula": "k562",
+   "genes": 358,
+   "d_propia": -0.02888522092432707,
+   "d_ajena": -0.03392259913999045,
+   "delta": 0.005037378215663378
+  },
+  {
+   "fichero": "r_10692407_cell_swapped_3.json",
+   "compuesto": "10692407",
+   "condicion": "cell_swapped",
+   "celula": "k562",
+   "genes": 500,
+   "d_propia": -0.012696800406297615,
+   "d_ajena": -0.041567128523650264,
+   "delta": 0.02887032811735265
+  },
+  {
+   "fichero": "r_10692407_normal_0.json",
+   "compuesto": "10692407",
+   "condicion": "normal",
+   "celula": "tahoe",
+   "genes": 474,
+   "d_propia": -0.053989488772097464,
+   "d_ajena": 0.04970797359065515,
+   "delta": -0.10369746236275262
+  },
+  {
+   "fichero": "r_10692407_normal_1.json",
+   "compuesto": "10692407",
+   "condicion": "normal",
+   "celula": "tahoe",
+   "genes": 480,
+   "d_propia": -0.04849498327759197,
+   "d_ajena": 0.07214956830878619,
+   "delta": -0.12064455158637816
+  },
+  {
+   "fichero": "r_10692407_normal_2.json",
+   "compuesto": "10692407",
+   "condicion": "normal",
+   "celula": "tahoe",
+   "genes": 476,
+   "d_propia": -0.03463927376970855,
+   "d_ajena": 0.05538979177247333,
+   "delta": -0.09002906554218187
+  },
+  {
+   "fichero": "r_10692407_normal_3.json",
+   "compuesto": "10692407",
+   "condicion": "normal",
+   "celula": "tahoe",
+   "genes": 475,
+   "d_propia": -0.04300047778308647,
+   "d_ajena": 0.06097638395124429,
+   "delta": -0.10397686173433077
+  },
+  {
+   "fichero": "r_10692407_normal_4.json",
+   "compuesto": "10692407",
+   "condicion": "normal",
+   "celula": "tahoe",
+   "genes": 481,
+   "d_propia": -0.043717152412804584,
+   "d_ajena": 0.04393092940578974,
+   "delta": -0.08764808181859432
+  },
+  {
+   "fichero": "r_10692407_normal_5.json",
+   "compuesto": "10692407",
+   "condicion": "normal",
+   "celula": "tahoe",
+   "genes": 479,
+   "d_propia": -0.06091734352603917,
+   "d_ajena": 0.060881157948197054,
+   "delta": -0.12179850147423622
+  },
+  {
+   "fichero": "r_16012574_cell_swapped_0.json",
+   "compuesto": "16012574",
+   "condicion": "cell_swapped",
+   "celula": "k562",
+   "genes": 498,
+   "d_propia": -0.023965210766886735,
+   "d_ajena": -0.029861442904921168,
+   "delta": 0.005896232138034432
+  },
+  {
+   "fichero": "r_16012574_cell_swapped_1.json",
+   "compuesto": "16012574",
+   "condicion": "cell_swapped",
+   "celula": "k562",
+   "genes": 508,
+   "d_propia": -0.018188166582021326,
+   "d_ajena": -0.013377926421404687,
+   "delta": -0.004810240160616638
+  },
+  {
+   "fichero": "r_16012574_cell_swapped_2.json",
+   "compuesto": "16012574",
+   "condicion": "cell_swapped",
+   "celula": "k562",
+   "genes": 496,
+   "d_propia": -0.012506348400203149,
+   "d_ajena": -0.029144768275203056,
+   "delta": 0.016638419874999907
+  },
+  {
+   "fichero": "r_16012574_cell_swapped_3.json",
+   "compuesto": "16012574",
+   "condicion": "cell_swapped",
+   "celula": "k562",
+   "genes": 500,
+   "d_propia": 0.01003047232097512,
+   "d_ajena": -0.041567128523650264,
+   "delta": 0.051597600844625384
+  },
+  {
+   "fichero": "r_16012574_normal_0.json",
+   "compuesto": "16012574",
+   "condicion": "normal",
+   "celula": "tahoe",
+   "genes": 479,
+   "d_propia": -0.04921165790731007,
+   "d_ajena": 0.09459116302691722,
+   "delta": -0.1438028209342273
+  },
+  {
+   "fichero": "r_16012574_normal_1.json",
+   "compuesto": "16012574",
+   "condicion": "normal",
+   "celula": "tahoe",
+   "genes": 373,
+   "d_propia": -0.02365026278069756,
+   "d_ajena": 0.08313230066023361,
+   "delta": -0.10678256344093118
+  },
+  {
+   "fichero": "r_16012574_normal_2.json",
+   "compuesto": "16012574",
+   "condicion": "normal",
+   "celula": "tahoe",
+   "genes": 467,
+   "d_propia": -0.029861442904921168,
+   "d_ajena": 0.08871889283900458,
+   "delta": -0.11858033574392575
+  },
+  {
+   "fichero": "r_16012574_normal_3.json",
+   "compuesto": "16012574",
+   "condicion": "normal",
+   "celula": "tahoe",
+   "genes": 478,
+   "d_propia": -0.009316770186335407,
+   "d_ajena": 0.06646775012696801,
+   "delta": -0.07578452031330342
+  },
+  {
+   "fichero": "r_16012574_normal_4.json",
+   "compuesto": "16012574",
+   "condicion": "normal",
+   "celula": "tahoe",
+   "genes": 481,
+   "d_propia": -0.003105590062111807,
+   "d_ajena": 0.09440071102082276,
+   "delta": -0.09750630108293457
+  },
+  {
+   "fichero": "r_16012574_normal_5.json",
+   "compuesto": "16012574",
+   "condicion": "normal",
+   "celula": "tahoe",
+   "genes": 480,
+   "d_propia": -0.031294792164357384,
+   "d_ajena": 0.07783138649060437,
+   "delta": -0.10912617865496174
+  },
+  {
+   "fichero": "r_16745861_cell_swapped_0.json",
+   "compuesto": "16745861",
+   "condicion": "cell_swapped",
+   "celula": "k562",
+   "genes": 502,
+   "d_propia": -0.04053453529710512,
+   "d_ajena": -0.05876731963688485,
+   "delta": 0.018232784339779727
+  },
+  {
+   "fichero": "r_16745861_cell_swapped_1.json",
+   "compuesto": "16745861",
+   "condicion": "cell_swapped",
+   "celula": "k562",
+   "genes": 506,
+   "d_propia": -0.057389537836465214,
+   "d_ajena": -0.01672240802675585,
+   "delta": -0.040667129809709365
+  },
+  {
+   "fichero": "r_16745861_cell_swapped_2.json",
+   "compuesto": "16745861",
+   "condicion": "cell_swapped",
+   "celula": "k562",
+   "genes": 500,
+   "d_propia": -0.04612112747587607,
+   "d_ajena": -0.039417104634495936,
+   "delta": -0.006704022841380136
+  },
+  {
+   "fichero": "r_16745861_cell_swapped_3.json",
+   "compuesto": "16745861",
+   "condicion": "cell_swapped",
+   "celula": "k562",
+   "genes": 320,
+   "d_propia": -0.03447181310309802,
+   "d_ajena": -0.032489249880554225,
+   "delta": -0.0019825632225437956
+  },
+  {
+   "fichero": "r_16745861_normal_0.json",
+   "compuesto": "16745861",
+   "condicion": "normal",
+   "celula": "tahoe",
+   "genes": 466,
+   "d_propia": 0.015527950310559,
+   "d_ajena": 0.015902742508887756,
+   "delta": -0.000374792198328755
+  },
+  {
+   "fichero": "r_16745861_normal_1.json",
+   "compuesto": "16745861",
+   "condicion": "normal",
+   "celula": "tahoe",
+   "genes": 474,
+   "d_propia": -0.016244624940277105,
+   "d_ajena": 0.038344337227018785,
+   "delta": -0.05458896216729589
+  },
+  {
+   "fichero": "r_16745861_normal_2.json",
+   "compuesto": "16745861",
+   "condicion": "normal",
+   "celula": "tahoe",
+   "genes": 470,
+   "d_propia": 0.02795031055900621,
+   "d_ajena": -0.012125444388014217,
+   "delta": 0.040075754947020426
+  },
+  {
+   "fichero": "r_16745861_normal_3.json",
+   "compuesto": "16745861",
+   "condicion": "normal",
+   "celula": "tahoe",
+   "genes": 474,
+   "d_propia": -0.0334448160535117,
+   "d_ajena": 0.05519933976637887,
+   "delta": -0.08864415581989057
+  },
+  {
+   "fichero": "r_16745861_normal_4.json",
+   "compuesto": "16745861",
+   "condicion": "normal",
+   "celula": "tahoe",
+   "genes": 473,
+   "d_propia": 0.0451505016722408,
+   "d_ajena": 0.021489334687658714,
+   "delta": 0.023661166984582087
+  },
+  {
+   "fichero": "r_16745861_normal_5.json",
+   "compuesto": "16745861",
+   "condicion": "normal",
+   "celula": "tahoe",
+   "genes": 473,
+   "d_propia": 0.0031055900621117932,
+   "d_ajena": 0.02129888268156424,
+   "delta": -0.018193292619452447
+  },
+  {
+   "fichero": "r_2231873_cell_swapped_0.json",
+   "compuesto": "2231873",
+   "condicion": "cell_swapped",
+   "celula": "k562",
+   "genes": 448,
+   "d_propia": -0.06297613001523616,
+   "d_ajena": -0.038700430004777825,
+   "delta": -0.02427570001045834
+  },
+  {
+   "fichero": "r_2231873_cell_swapped_1.json",
+   "compuesto": "2231873",
+   "condicion": "cell_swapped",
+   "celula": "k562",
+   "genes": 507,
+   "d_propia": -0.018188166582021326,
+   "d_ajena": -0.039417104634495936,
+   "delta": 0.02122893805247461
+  },
+  {
+   "fichero": "r_2231873_cell_swapped_2.json",
+   "compuesto": "2231873",
+   "condicion": "cell_swapped",
+   "celula": "k562",
+   "genes": 508,
+   "d_propia": -0.057389537836465214,
+   "d_ajena": -0.05327281414237936,
+   "delta": -0.004116723694085854
+  },
+  {
+   "fichero": "r_2231873_cell_swapped_3.json",
+   "compuesto": "2231873",
+   "condicion": "cell_swapped",
+   "celula": "k562",
+   "genes": 503,
+   "d_propia": 0.0043486541391569294,
+   "d_ajena": -0.04562828475871954,
+   "delta": 0.049976938897876466
+  },
+  {
+   "fichero": "r_2231873_normal_0.json",
+   "compuesto": "2231873",
+   "condicion": "normal",
+   "celula": "tahoe",
+   "genes": 484,
+   "d_propia": -0.0623506927854754,
+   "d_ajena": 0.03824911122397156,
+   "delta": -0.10059980400944696
+  },
+  {
+   "fichero": "r_2231873_normal_1.json",
+   "compuesto": "2231873",
+   "condicion": "normal",
+   "celula": "tahoe",
+   "genes": 483,
+   "d_propia": -0.0678451982799809,
+   "d_ajena": 0.055104113763331644,
+   "delta": -0.12294931204331254
+  },
+  {
+   "fichero": "r_2231873_normal_2.json",
+   "compuesto": "2231873",
+   "condicion": "normal",
+   "celula": "tahoe",
+   "genes": 482,
+   "d_propia": -0.04228380315336837,
+   "d_ajena": 0.04402615540883697,
+   "delta": -0.08630995856220533
+  },
+  {
+   "fichero": "r_2231873_normal_3.json",
+   "compuesto": "2231873",
+   "condicion": "normal",
+   "celula": "tahoe",
+   "genes": 476,
+   "d_propia": -0.04921165790731007,
+   "d_ajena": 0.055104113763331644,
+   "delta": -0.10431577167064171
+  },
+  {
+   "fichero": "r_2231873_normal_4.json",
+   "compuesto": "2231873",
+   "condicion": "normal",
+   "celula": "tahoe",
+   "genes": 483,
+   "d_propia": -0.020305781175346392,
+   "d_ajena": 0.06069070594210259,
+   "delta": -0.08099648711744897
+  },
+  {
+   "fichero": "r_2231873_normal_5.json",
+   "compuesto": "2231873",
+   "condicion": "normal",
+   "celula": "tahoe",
+   "genes": 482,
+   "d_propia": -0.03201146679407549,
+   "d_ajena": 0.0438357034027425,
+   "delta": -0.075847170196818
+  },
+  {
+   "fichero": "r_23723852_cell_swapped_0.json",
+   "compuesto": "23723852",
+   "condicion": "cell_swapped",
+   "celula": "k562",
+   "genes": 490,
+   "d_propia": -0.0010474860335195554,
+   "d_ajena": -0.009794553272814144,
+   "delta": 0.008747067239294588
+  },
+  {
+   "fichero": "r_23723852_cell_swapped_1.json",
+   "compuesto": "23723852",
+   "condicion": "cell_swapped",
+   "celula": "k562",
+   "genes": 496,
+   "d_propia": 0.015712290502793297,
+   "d_ajena": -0.029144768275203056,
+   "delta": 0.04485705877799635
+  },
+  {
+   "fichero": "r_23723852_cell_swapped_2.json",
+   "compuesto": "23723852",
+   "condicion": "cell_swapped",
+   "celula": "k562",
+   "genes": 495,
+   "d_propia": 0.01003047232097512,
+   "d_ajena": -0.011227902532250353,
+   "delta": 0.021258374853225473
+  },
+  {
+   "fichero": "r_23723852_cell_swapped_3.json",
+   "compuesto": "23723852",
+   "condicion": "cell_swapped",
+   "celula": "k562",
+   "genes": 487,
+   "d_propia": -0.012411122397155923,
+   "d_ajena": -0.01672240802675585,
+   "delta": 0.004311285629599926
+  },
+  {
+   "fichero": "r_23723852_normal_0.json",
+   "compuesto": "23723852",
+   "condicion": "normal",
+   "celula": "tahoe",
+   "genes": 471,
+   "d_propia": 0.002627806975633064,
+   "d_ajena": 0.027647282884713055,
+   "delta": -0.02501947590907999
+  },
+  {
+   "fichero": "r_23723852_normal_1.json",
+   "compuesto": "23723852",
+   "condicion": "normal",
+   "celula": "tahoe",
+   "genes": 458,
+   "d_propia": -0.026994744386048732,
+   "d_ajena": -0.01723590655154901,
+   "delta": -0.009758837834499722
+  },
+  {
+   "fichero": "r_23723852_normal_2.json",
+   "compuesto": "23723852",
+   "condicion": "normal",
+   "celula": "tahoe",
+   "genes": 461,
+   "d_propia": 0.006688963210702344,
+   "d_ajena": 0.027647282884713055,
+   "delta": -0.02095831967401071
+  },
+  {
+   "fichero": "r_23723852_normal_3.json",
+   "compuesto": "23723852",
+   "condicion": "normal",
+   "celula": "tahoe",
+   "genes": 478,
+   "d_propia": -0.005733397037744857,
+   "d_ajena": -0.028980446927374302,
+   "delta": 0.023247049889629445
+  },
+  {
+   "fichero": "r_23723852_normal_4.json",
+   "compuesto": "23723852",
+   "condicion": "normal",
+   "celula": "tahoe",
+   "genes": 475,
+   "d_propia": -0.0064500716674629754,
+   "d_ajena": -0.006348400203148807,
+   "delta": -0.00010167146431416807
+  },
+  {
+   "fichero": "r_23723852_normal_5.json",
+   "compuesto": "23723852",
+   "condicion": "normal",
+   "celula": "tahoe",
+   "genes": 465,
+   "d_propia": -0.016005733397037744,
+   "d_ajena": 0.01069705434230574,
+   "delta": -0.026702787739343484
+  },
+  {
+   "fichero": "r_298474_cell_swapped_0.json",
+   "compuesto": "298474",
+   "condicion": "cell_swapped",
+   "celula": "k562",
+   "genes": 502,
+   "d_propia": -0.07472067039106145,
+   "d_ajena": -0.05327281414237936,
+   "delta": -0.02144785624868209
+  },
+  {
+   "fichero": "r_298474_cell_swapped_1.json",
+   "compuesto": "298474",
+   "condicion": "cell_swapped",
+   "celula": "k562",
+   "genes": 500,
+   "d_propia": 0.010125698324022353,
+   "d_ajena": -0.05040611562350693,
+   "delta": 0.06053181394752928
+  },
+  {
+   "fichero": "r_298474_cell_swapped_2.json",
+   "compuesto": "298474",
+   "condicion": "cell_swapped",
+   "celula": "k562",
+   "genes": 384,
+   "d_propia": 0.027171152869476897,
+   "d_ajena": -0.015289058767319636,
+   "delta": 0.04246021163679653
+  },
+  {
+   "fichero": "r_298474_cell_swapped_3.json",
+   "compuesto": "298474",
+   "condicion": "cell_swapped",
+   "celula": "k562",
+   "genes": 475,
+   "d_propia": -0.04034408329101067,
+   "d_ajena": -0.04634495938843765,
+   "delta": 0.006000876097426978
+  },
+  {
+   "fichero": "r_298474_normal_0.json",
+   "compuesto": "298474",
+   "condicion": "normal",
+   "celula": "tahoe",
+   "genes": 483,
+   "d_propia": -0.018155757286192065,
+   "d_ajena": 0.02129888268156424,
+   "delta": -0.039454639967756305
+  },
+  {
+   "fichero": "r_298474_normal_1.json",
+   "compuesto": "298474",
+   "condicion": "normal",
+   "celula": "tahoe",
+   "genes": 479,
+   "d_propia": -0.02365026278069756,
+   "d_ajena": 0.049517521584560686,
+   "delta": -0.07316778436525825
+  },
+  {
+   "fichero": "r_298474_normal_2.json",
+   "compuesto": "298474",
+   "condicion": "normal",
+   "celula": "tahoe",
+   "genes": 483,
+   "d_propia": 0.004538939321548016,
+   "d_ajena": 0.05519933976637887,
+   "delta": -0.050660400444830854
+  },
+  {
+   "fichero": "r_298474_normal_3.json",
+   "compuesto": "298474",
+   "condicion": "normal",
+   "celula": "tahoe",
+   "genes": 484,
+   "d_propia": -0.014811275680840896,
+   "d_ajena": 0.05491366175723717,
+   "delta": -0.06972493743807806
+  },
+  {
+   "fichero": "r_298474_normal_4.json",
+   "compuesto": "298474",
+   "condicion": "normal",
+   "celula": "tahoe",
+   "genes": 480,
+   "d_propia": -0.0016722408026755842,
+   "d_ajena": -0.0009522600304723225,
+   "delta": -0.0007199807722032617
+  },
+  {
+   "fichero": "r_298474_normal_5.json",
+   "compuesto": "298474",
+   "condicion": "normal",
+   "celula": "tahoe",
+   "genes": 482,
+   "d_propia": -0.0016722408026755842,
+   "d_ajena": 0.010220924327069579,
+   "delta": -0.011893165129745163
+  },
+  {
+   "fichero": "r_4435623_cell_swapped_0.json",
+   "compuesto": "4435623",
+   "condicion": "cell_swapped",
+   "celula": "k562",
+   "genes": 499,
+   "d_propia": 0.015521838496698831,
+   "d_ajena": -0.022933588150979456,
+   "delta": 0.03845542664767829
+  },
+  {
+   "fichero": "r_4435623_cell_swapped_1.json",
+   "compuesto": "4435623",
+   "condicion": "cell_swapped",
+   "celula": "k562",
+   "genes": 498,
+   "d_propia": 0.009935246317927873,
+   "d_ajena": -0.01743908265647396,
+   "delta": 0.027374328974401833
+  },
+  {
+   "fichero": "r_4435623_cell_swapped_2.json",
+   "compuesto": "4435623",
+   "condicion": "cell_swapped",
+   "celula": "k562",
+   "genes": 491,
+   "d_propia": -0.017997714575926874,
+   "d_ajena": -0.02842809364548495,
+   "delta": 0.010430379069558078
+  },
+  {
+   "fichero": "r_4435623_cell_swapped_3.json",
+   "compuesto": "4435623",
+   "condicion": "cell_swapped",
+   "celula": "k562",
+   "genes": 502,
+   "d_propia": 0.03256729304215338,
+   "d_ajena": -0.05255613951266125,
+   "delta": 0.08512343255481464
+  },
+  {
+   "fichero": "r_4435623_normal_0.json",
+   "compuesto": "4435623",
+   "condicion": "normal",
+   "celula": "tahoe",
+   "genes": 484,
+   "d_propia": -0.07262302914476829,
+   "d_ajena": 0.04393092940578974,
+   "delta": -0.11655395855055803
+  },
+  {
+   "fichero": "r_4435623_normal_1.json",
+   "compuesto": "4435623",
+   "condicion": "normal",
+   "celula": "tahoe",
+   "genes": 481,
+   "d_propia": -0.09125656951743907,
+   "d_ajena": 0.055104113763331644,
+   "delta": -0.14636068328077073
+  },
+  {
+   "fichero": "r_4435623_normal_2.json",
+   "compuesto": "4435623",
+   "condicion": "normal",
+   "celula": "tahoe",
+   "genes": 480,
+   "d_propia": -0.03416149068322982,
+   "d_ajena": 0.02129888268156424,
+   "delta": -0.05546037336479406
+  },
+  {
+   "fichero": "r_4435623_normal_3.json",
+   "compuesto": "4435623",
+   "condicion": "normal",
+   "celula": "tahoe",
+   "genes": 477,
+   "d_propia": -0.010033444816053505,
+   "d_ajena": 0.038153885220924326,
+   "delta": -0.04818733003697783
+  },
+  {
+   "fichero": "r_4435623_normal_4.json",
+   "compuesto": "4435623",
+   "condicion": "normal",
+   "celula": "tahoe",
+   "genes": 469,
+   "d_propia": 0.03559483994266603,
+   "d_ajena": -0.0007618080243778566,
+   "delta": 0.03635664796704389
+  },
+  {
+   "fichero": "r_4435623_normal_5.json",
+   "compuesto": "4435623",
+   "condicion": "normal",
+   "celula": "tahoe",
+   "genes": 477,
+   "d_propia": 0.007166746297181087,
+   "d_ajena": 0.015617064499746064,
+   "delta": -0.008450318202564977
+  },
+  {
+   "fichero": "r_46903135_cell_swapped_0.json",
+   "compuesto": "46903135",
+   "condicion": "cell_swapped",
+   "celula": "k562",
+   "genes": 473,
+   "d_propia": -0.0627856780091417,
+   "d_ajena": -0.03177257525083612,
+   "delta": -0.03101310275830558
+  },
+  {
+   "fichero": "r_46903135_cell_swapped_1.json",
+   "compuesto": "46903135",
+   "condicion": "cell_swapped",
+   "celula": "k562",
+   "genes": 506,
+   "d_propia": -0.023584306754697817,
+   "d_ajena": -0.02365026278069756,
+   "delta": 6.595602599974298e-05
+  },
+  {
+   "fichero": "r_46903135_cell_swapped_2.json",
+   "compuesto": "46903135",
+   "condicion": "cell_swapped",
+   "celula": "k562",
+   "genes": 500,
+   "d_propia": -0.018188166582021326,
+   "d_ajena": -0.02365026278069756,
+   "delta": 0.005462096198676235
+  },
+  {
+   "fichero": "r_46903135_cell_swapped_3.json",
+   "compuesto": "46903135",
+   "condicion": "cell_swapped",
+   "celula": "k562",
+   "genes": 502,
+   "d_propia": -0.029266124936515994,
+   "d_ajena": -0.029144768275203056,
+   "delta": -0.00012135666131293799
+  },
+  {
+   "fichero": "r_46903135_normal_0.json",
+   "compuesto": "46903135",
+   "condicion": "normal",
+   "celula": "tahoe",
+   "genes": 477,
+   "d_propia": -0.0038222646918299047,
+   "d_ajena": 0.010316150330116805,
+   "delta": -0.01413841502194671
+  },
+  {
+   "fichero": "r_46903135_normal_1.json",
+   "compuesto": "46903135",
+   "condicion": "normal",
+   "celula": "tahoe",
+   "genes": 473,
+   "d_propia": 0.019589106545628288,
+   "d_ajena": 0.03256729304215338,
+   "delta": -0.012978186496525095
+  },
+  {
+   "fichero": "r_46903135_normal_2.json",
+   "compuesto": "46903135",
+   "condicion": "normal",
+   "celula": "tahoe",
+   "genes": 484,
+   "d_propia": 0.023650262780697567,
+   "d_ajena": 0.004634332148298628,
+   "delta": 0.01901593063239894
+  },
+  {
+   "fichero": "r_46903135_normal_3.json",
+   "compuesto": "46903135",
+   "condicion": "normal",
+   "celula": "tahoe",
+   "genes": 477,
+   "d_propia": 0.019589106545628288,
+   "d_ajena": 0.0326625190452006,
+   "delta": -0.013073412499572314
+  },
+  {
+   "fichero": "r_46903135_normal_4.json",
+   "compuesto": "46903135",
+   "condicion": "normal",
+   "celula": "tahoe",
+   "genes": 474,
+   "d_propia": -0.00047778308647873635,
+   "d_ajena": 0.027171152869476897,
+   "delta": -0.027648935955955634
+  },
+  {
+   "fichero": "r_46903135_normal_5.json",
+   "compuesto": "46903135",
+   "condicion": "normal",
+   "celula": "tahoe",
+   "genes": 475,
+   "d_propia": -0.022455805064500706,
+   "d_ajena": 0.015902742508887756,
+   "delta": -0.03835854757338846
+  },
+  {
+   "fichero": "r_904031_cell_swapped_0.json",
+   "compuesto": "904031",
+   "condicion": "cell_swapped",
+   "celula": "k562",
+   "genes": 499,
+   "d_propia": 0.021679786693753172,
+   "d_ajena": -0.029144768275203056,
+   "delta": 0.05082455496895623
+  },
+  {
+   "fichero": "r_904031_cell_swapped_1.json",
+   "compuesto": "904031",
+   "condicion": "cell_swapped",
+   "celula": "k562",
+   "genes": 498,
+   "d_propia": 0.027456830878618586,
+   "d_ajena": -0.04562828475871954,
+   "delta": 0.07308511563733812
+  },
+  {
+   "fichero": "r_904031_cell_swapped_2.json",
+   "compuesto": "904031",
+   "condicion": "cell_swapped",
+   "celula": "k562",
+   "genes": 495,
+   "d_propia": -0.011744540375825289,
+   "d_ajena": -0.035355948399426664,
+   "delta": 0.023611408023601375
+  },
+  {
+   "fichero": "r_904031_cell_swapped_3.json",
+   "compuesto": "904031",
+   "condicion": "cell_swapped",
+   "celula": "k562",
+   "genes": 491,
+   "d_propia": -0.040058405281868964,
+   "d_ajena": -0.010511227902532248,
+   "delta": -0.029547177379336716
+  },
+  {
+   "fichero": "r_904031_normal_0.json",
+   "compuesto": "904031",
+   "condicion": "normal",
+   "celula": "tahoe",
+   "genes": 485,
+   "d_propia": -0.030578117534639272,
+   "d_ajena": 0.015712290502793297,
+   "delta": -0.04629040803743257
+  },
+  {
+   "fichero": "r_904031_normal_1.json",
+   "compuesto": "904031",
+   "condicion": "normal",
+   "celula": "tahoe",
+   "genes": 456,
+   "d_propia": -0.03678929765886287,
+   "d_ajena": 0.015902742508887756,
+   "delta": -0.05269204016775063
+  },
+  {
+   "fichero": "r_904031_normal_2.json",
+   "compuesto": "904031",
+   "condicion": "normal",
+   "celula": "tahoe",
+   "genes": 460,
+   "d_propia": -0.03607262302914477,
+   "d_ajena": 0.015807516505840537,
+   "delta": -0.051880139534985305
+  },
+  {
+   "fichero": "r_904031_normal_3.json",
+   "compuesto": "904031",
+   "condicion": "normal",
+   "celula": "tahoe",
+   "genes": 459,
+   "d_propia": -0.030578117534639272,
+   "d_ajena": 0.010220924327069579,
+   "delta": -0.04079904186170885
+  },
+  {
+   "fichero": "r_904031_normal_4.json",
+   "compuesto": "904031",
+   "condicion": "normal",
+   "celula": "tahoe",
+   "genes": 459,
+   "d_propia": -0.030578117534639272,
+   "d_ajena": 0.004539106145251395,
+   "delta": -0.03511722367989067
+  },
+  {
+   "fichero": "r_904031_normal_5.json",
+   "compuesto": "904031",
+   "condicion": "normal",
+   "celula": "tahoe",
+   "genes": 474,
+   "d_propia": -0.030578117534639272,
+   "d_ajena": 0.010125698324022353,
+   "delta": -0.040703815858661625
+  },
+  {
+   "fichero": "r_940768_cell_swapped_0.json",
+   "compuesto": "940768",
+   "condicion": "cell_swapped",
+   "celula": "k562",
+   "genes": 463,
+   "d_propia": 0.005300914169629255,
+   "d_ajena": -0.029144768275203056,
+   "delta": 0.034445682444832315
+  },
+  {
+   "fichero": "r_940768_cell_swapped_1.json",
+   "compuesto": "940768",
+   "condicion": "cell_swapped",
+   "celula": "k562",
+   "genes": 495,
+   "d_propia": -0.045835449466734374,
+   "d_ajena": -0.035355948399426664,
+   "delta": -0.01047950106730771
+  },
+  {
+   "fichero": "r_940768_cell_swapped_2.json",
+   "compuesto": "940768",
+   "condicion": "cell_swapped",
+   "celula": "k562",
+   "genes": 497,
+   "d_propia": 0.021679786693753172,
+   "d_ajena": -0.016005733397037744,
+   "delta": 0.03768552009079092
+  },
+  {
+   "fichero": "r_940768_cell_swapped_3.json",
+   "compuesto": "940768",
+   "condicion": "cell_swapped",
+   "celula": "k562",
+   "genes": 495,
+   "d_propia": -0.0516124936515998,
+   "d_ajena": -0.05327281414237936,
+   "delta": 0.0016603204907795627
+  },
+  {
+   "fichero": "r_940768_normal_0.json",
+   "compuesto": "940768",
+   "condicion": "normal",
+   "celula": "tahoe",
+   "genes": 482,
+   "d_propia": -0.04228380315336837,
+   "d_ajena": 0.01618842051802946,
+   "delta": -0.05847222367139783
+  },
+  {
+   "fichero": "r_940768_normal_1.json",
+   "compuesto": "940768",
+   "condicion": "normal",
+   "celula": "tahoe",
+   "genes": 480,
+   "d_propia": -0.018155757286192065,
+   "d_ajena": -0.0005713560182833907,
+   "delta": -0.017584401267908674
+  },
+  {
+   "fichero": "r_940768_normal_2.json",
+   "compuesto": "940768",
+   "condicion": "normal",
+   "celula": "tahoe",
+   "genes": 486,
+   "d_propia": -0.05876731963688485,
+   "d_ajena": 0.021775012696800405,
+   "delta": -0.08054233233368525
+  },
+  {
+   "fichero": "r_940768_normal_3.json",
+   "compuesto": "940768",
+   "condicion": "normal",
+   "celula": "tahoe",
+   "genes": 483,
+   "d_propia": -0.04085045389393216,
+   "d_ajena": 0.027742508887760284,
+   "delta": -0.06859296278169244
+  },
+  {
+   "fichero": "r_940768_normal_4.json",
+   "compuesto": "940768",
+   "condicion": "normal",
+   "celula": "tahoe",
+   "genes": 478,
+   "d_propia": -0.025083612040133783,
+   "d_ajena": 0.005205688166582019,
+   "delta": -0.030289300206715802
+  },
+  {
+   "fichero": "r_940768_normal_5.json",
+   "compuesto": "940768",
+   "condicion": "normal",
+   "celula": "tahoe",
+   "genes": 489,
+   "d_propia": -0.029144768275203056,
+   "d_ajena": 0.033233875063484006,
+   "delta": -0.06237864333868706
+  }
+ ]
+}

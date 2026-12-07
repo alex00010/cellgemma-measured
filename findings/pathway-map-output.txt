@@ -1,0 +1,89 @@
+2069 rutas de 5 a 200 genes � universo 19720 genes
+
+Rutas por encima del percentil 99 de su nulo: 1671 de 2069 (81 %)
+Mediana de z: 7.6
+
+THE 15 MOST WRITTEN in the vocabulary (z against its null)
+ruta                                                          n   coseno       z z without prior
+----------------------------------------------------------------------------------------------
+Eukaryotic Translation Elongation                            94   0.0971   195.5        198.1
+Peptide chain elongation                                     90   0.0998   195.3        197.8
+L13a-mediated translational silencing of Ceruloplasmin exp  112   0.0796   193.4        179.4
+GTP hydrolysis and joining of the 60S ribosomal subunit     113   0.0784   192.1        177.6
+Viral mRNA Translation                                       90   0.0967   189.2        192.4
+Formation of a pool of free 40S subunits                    102   0.0854   188.1        185.0
+PELO:HBS1L and ABCE1 dissociate a ribosome on a non-stop m   91   0.0949   187.8        190.4
+Cap-dependent Translation Initiation                        120   0.0714   187.8        170.8
+Eukaryotic Translation Initiation                           120   0.0714   187.8        170.8
+Nonsense Mediated Decay (NMD) independent of the Exon Junc   96   0.0883   184.3        182.3
+Eukaryotic Translation Termination                           93   0.0921   184.1        185.9
+ZNF598 and the Ribosome-associated Quality Trigger (RQT) c   97   0.0869   183.7        179.2
+Response of EIF2AK4 (GCN2) to amino acid deficiency         102   0.0817   179.9        173.2
+Selenocysteine synthesis                                     94   0.0890   179.1        181.2
+Ribosome-associated quality control                         145   0.0549   170.1        150.8
+
+THE 10 LEAST written
+----------------------------------------------------------------------------------------------
+Inorganic anion exchange by SLC26 transporters                8  -0.0009    -0.2         -0.1
+Zinc efflux and compartmentalization by the SLC30 family      5  -0.0015    -0.2          0.2
+VLDL clearance                                                6  -0.0027    -0.3         -0.2
+Beta oxidation of butanoyl-CoA to acetyl-CoA                  5  -0.0034    -0.4         -0.3
+PTK6 Regulates Proteins Involved in RNA Processing            5  -0.0045    -0.5         -1.5
+Transport and metabolism of PAPS                              7  -0.0034    -0.5         -0.6
+CREB3 factors activate genes                                  9  -0.0029    -0.5         -0.9
+NrCAM interactions                                            7  -0.0065    -0.9         -1.9
+TNFR1-mediated ceramide production                            6  -0.0080    -1.0         -1.5
+Vitamin B1 (thiamin) metabolism                               5  -0.0150    -1.5         -1.8
+
+BY top-level DOMAIN of Reactome (hierarchy, not words of the name)
+dominio                                       rutas  z mediano   over p99
+--------------------------------------------------------------------------
+Metabolism of RNA                                48       24.6        96%
+Cell Cycle                                      112       23.9        99%
+DNA Replication                                  19       22.0       100%
+Extracellular matrix organization                18       19.7       100%
+DNA Repair                                       55       18.0        95%
+Cellular responses to stimuli                    52       14.8        98%
+Vesicle-mediated transport                       31       14.4        97%
+Chromatin organization                           19       13.4       100%
+Digestion and absorption                          5       13.1        80%
+Autophagy                                        11       10.7        82%
+Immune System                                   202       10.3        90%
+Circadian clock                                  13       10.1        85%
+Gene expression (Transcription)                 125        9.9        82%
+Metabolism of proteins                          117        9.7        84%
+Disease                                         298        8.2        87%
+Protein localization                              6        8.1       100%
+Reproduction                                      9        7.2        67%
+Developmental Biology                           101        6.7        80%
+Organelle biogenesis and maintenance             13        6.6        69%
+Programmed Cell Death                            34        6.2        74%
+Signal Transduction                             357        6.1        80%
+Cell-Cell communication                          26        6.1        92%
+Sensory Perception                               14        6.1        93%
+Hemostasis                                       37        5.8        81%
+Muscle contraction                               10        4.9        70%
+Neuronal System                                  53        4.5        66%  <-- cerebro
+Metabolism                                      247        3.3        55%
+Transport of small molecules                     60        3.3        53%
+Drug ADME                                        10        2.8        30%
+
+Las rutas de 'Neuronal System' (53), de mejor a peor:
+    Potassium Channels                                        103 z   19.7
+    Protein-protein interactions at synapses                   88 z   14.3
+    Voltage gated Potassium channels                           43 z   14.2
+    Neurexins and neuroligins                                  57 z   10.8
+    GABA receptor activation                                   60 z    8.6
+    Acetylcholine binding and downstream events                14 z    8.0
+    Postsynaptic nicotinic acetylcholine receptors             14 z    8.0
+    Activation of NMDA receptors and postsynaptic events       94 z    7.9
+    Presynaptic nicotinic acetylcholine receptors              12 z    7.7
+    Post NMDA receptor activation events                       81 z    7.1
+    ... and the worst: Transmission across Electrical Synapses        z    0.1
+
+CONTROL DE TAMANO: cada ruta del cerebro contra las de tamano parecido del resto
+  percentil mediano del cerebro: 16 (50 seria indistinguible)
+  rutas del cerebro por debajo del percentil 25 del resto: 38 de 53
+  por encima del percentil 75: 5 de 53
+
+-> results/pathway_map.json

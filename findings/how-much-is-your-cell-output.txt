@@ -1,0 +1,59 @@
+CONTROL POSITIVO del estimador (funciones de respuesta conocida)
+caso                       rango   basal  inter.   esperado
+------------------------------------------------------------------------------
+aditiva pura  3r + b      90.6%   9.4%   0.0%   interaccion 0; rango 9/10, basal 1/10
+producto puro  r*b         0.5%   1.2%  98.3%   rango ~0, basal ~0, interaccion ~1
+solo el rango            100.0%   0.0%  -0.0%   rango 1, basal 0, interaccion 0
+solo el basal              0.0% 100.0%   0.0%   rango 0, basal 1, interaccion 0
+
+decodificador tahoe · 22 corridas · rejilla de posiciones x 256 basales por corrida
+escala: |delta| mediano en la rejilla = 0.0300
+recorrido del efecto del puesto (primero->ultimo): 0.4018 · del basal (p10->p90, 0.01->0.62): 0.0229
+corte       corridas          rango          basal    interaccion
+------------------------------------------------------------------
+todo              22     91.3± 2.4      1.5± 0.6      7.2± 1.8
+subidos           22     97.7± 0.8      0.1± 0.1      2.2± 0.6
+bajados           22     67.7±14.6     11.7± 7.7     20.6± 7.0
+
+CRITERIO (residuo = interaccion < 10%): SE CUMPLE (7.2% en el corte 'todo')
+
+CONTROL, misma medida con los basales de TODA la celula (14271 genes, p10-p90 0.00-0.27):
+  rango 88.1 %  basal 2.7 %  interaccion 9.2 %  (con los genes nombrados era basal 1.5 %)
+
+CONTROL, las 8 tareas del one-hot (tahoe, primera corrida, 512 posiciones):
+   tarea    rango    basal   inter.       sd  que hace
+       0   92.1%    1.5%    6.4%    0.080  respuesta normal
+       1   90.7%    1.9%    7.5%    0.072  respuesta normal
+       2   91.8%    1.4%    6.8%    0.073  respuesta normal
+       3    0.0%  100.0%    0.0%    0.230  SATURADA en el suelo (delta = -basal: 'el gen se apaga')
+       4   16.9%   72.6%   10.5%    0.086  respuesta normal
+       5   99.7%    0.3%    0.0%    0.171  constante absurda (delta ~ 68)
+       6  100.0%    0.0%    0.0%    0.337  constante absurda (delta ~ 41)
+       7   90.5%    1.8%    7.7%    0.079  respuesta normal  <- la del README
+
+decodificador k562 · 20 corridas · rejilla de posiciones x 256 basales por corrida
+escala: |delta| mediano en la rejilla = 0.0367
+recorrido del efecto del puesto (primero->ultimo): 0.7972 · del basal (p10->p90, 0.00->2.60): 0.0361
+corte       corridas          rango          basal    interaccion
+------------------------------------------------------------------
+todo              20     85.1± 2.7      0.8± 0.4     14.1± 2.6
+subidos           20     90.4± 2.1      1.2± 0.5      8.4± 2.4
+bajados           20     81.8± 4.3      4.5± 1.0     13.7± 3.6
+
+CRITERIO (residuo = interaccion < 10%): NO SE CUMPLE (14.1% en el corte 'todo')
+
+CONTROL, misma medida con los basales de TODA la celula (14855 genes, p10-p90 0.00-0.90):
+  rango 80.0 %  basal 1.4 %  interaccion 18.6 %  (con los genes nombrados era basal 0.8 %)
+
+CONTROL, las 8 tareas del one-hot (k562, primera corrida, 384 posiciones):
+   tarea    rango    basal   inter.       sd  que hace
+       0   84.0%    0.2%   15.8%    0.108  respuesta normal
+       1   79.1%    1.0%   19.8%    0.105  respuesta normal
+       2   88.0%    0.2%   11.8%    0.127  respuesta normal
+       3    0.0%  100.0%    0.0%    1.041  SATURADA en el suelo (delta = -basal: 'el gen se apaga')
+       4   75.2%   24.8%    0.0%    0.008  respuesta normal
+       5    0.0%  100.0%    0.0%    1.041  SATURADA en el suelo (delta = -basal: 'el gen se apaga')
+       6    0.0%  100.0%    0.0%    1.041  SATURADA en el suelo (delta = -basal: 'el gen se apaga')
+       7   84.4%    0.1%   15.4%    0.095  respuesta normal  <- la del README
+
+-> resultados/reparto_varianza.json

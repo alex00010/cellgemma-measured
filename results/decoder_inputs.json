@@ -1,0 +1,180 @@
+{
+ "referencia": {
+  "sube": 1,
+  "rango": 50,
+  "n_up": 500,
+  "n_dn": 500,
+  "ctrl": 1.0
+ },
+ "longitudes": [
+  100,
+  200,
+  500,
+  1000,
+  2000
+ ],
+ "fracciones": [
+  0.05,
+  0.1,
+  0.2,
+  0.3,
+  0.4,
+  0.5,
+  0.6,
+  0.7,
+  0.8,
+  0.9
+ ],
+ "sensibilidad": [
+  {
+   "entrada": "one-hot de tarea (8 tareas)",
+   "recorrido_mediano": 68.89276880025864,
+   "min": 1.0868408381938934,
+   "max": 469.57540887594223
+  },
+  {
+   "entrada": "rank (the rank in the list)",
+   "recorrido_mediano": 0.7146394699811935,
+   "min": 0.32951029669493437,
+   "max": 3.658875659108162
+  },
+  {
+   "entrada": "up (the sign of stage 1)",
+   "recorrido_mediano": 0.7009140849113464,
+   "min": 0.28833911567926407,
+   "max": 2.9904582500457764
+  },
+  {
+   "entrada": "n_subidos (length, half +)",
+   "recorrido_mediano": 0.5782474875450134,
+   "min": 0.0752822533249855,
+   "max": 2.6618550419807434
+  },
+  {
+   "entrada": "n_bajados (length, half -)",
+   "recorrido_mediano": 0.12300437688827515,
+   "min": 0.01019604504108429,
+   "max": 0.6891269683837891
+  },
+  {
+   "entrada": "gene baseline (your cell)",
+   "recorrido_mediano": 0.09828343987464905,
+   "min": 0.021853893995285034,
+   "max": 0.8122212290763855
+  }
+ ],
+ "simetria_desajuste_relativo": {
+  "suelo_violaciones": 0,
+  "decae_con_el_puesto": "13/13",
+  "razon_subir_bajar": {
+   "mediana": 0.8540967708393017,
+   "min": 0.32298940431699574,
+   "max": 4.1952366435737645
+  },
+  "control_simetria": "badly posed by me: the symmetry does not have to hold"
+ },
+ "puesto_absoluto": {
+  "cambian_de_signo": 9,
+  "de": 13,
+  "factor_resto": [
+   13.591797037746684,
+   4.545441616119441,
+   40.58885012547932,
+   2.753236255096141
+  ]
+ },
+ "factor_posicion_relativa": {
+  "mediana": 1.5947329449343526,
+  "peor": 10.858976966614964
+ },
+ "reparto": {
+  "dong": {
+   "posicion": 97.67885941120169,
+   "longitud": 0.9620503018249413,
+   "interaccion": 1.3590902869733716,
+   "sd": 0.5711640426030721
+  },
+  "emeraldbay": {
+   "posicion": 79.34285544932933,
+   "longitud": 8.86823729222145,
+   "interaccion": 11.788907258449225,
+   "sd": 0.2891188620708087
+  },
+  "hepg2": {
+   "posicion": 87.64735494662614,
+   "longitud": 4.850651788268992,
+   "interaccion": 7.501993265104873,
+   "sd": 0.416624489039527
+  },
+  "jurkat": {
+   "posicion": 73.2635487613723,
+   "longitud": 12.514613185597556,
+   "interaccion": 14.221838053030144,
+   "sd": 0.39932665035901527
+  },
+  "k562": {
+   "posicion": 73.9995797592878,
+   "longitud": 7.058518146908844,
+   "interaccion": 18.94190209380336,
+   "sd": 0.3843699596190552
+  },
+  "l1000": {
+   "posicion": 89.91174396218528,
+   "longitud": 6.744275746232399,
+   "interaccion": 3.3439802915823273,
+   "sd": 0.8887108820734517
+  },
+  "norman": {
+   "posicion": 89.88998709704657,
+   "longitud": 3.2298614049282475,
+   "interaccion": 6.88015149802518,
+   "sd": 0.45613648367197235
+  },
+  "parse": {
+   "posicion": 96.62065140863903,
+   "longitud": 1.2975522601488818,
+   "interaccion": 2.0817963312120815,
+   "sd": 0.7376956751616539
+  },
+  "rpe1": {
+   "posicion": 75.9490149011128,
+   "longitud": 10.553326849711851,
+   "interaccion": 13.497658249175348,
+   "sd": 0.4060259440871853
+  },
+  "sciplex": {
+   "posicion": 72.02890732219812,
+   "longitud": 13.479419397141113,
+   "interaccion": 14.491673280660752,
+   "sd": 0.24655269704307356
+  },
+  "tahoe": {
+   "posicion": 73.87974066030061,
+   "longitud": 13.022230751295599,
+   "interaccion": 13.098028588403784,
+   "sd": 0.22053250203169672
+  },
+  "tisch": {
+   "posicion": 53.75209246383234,
+   "longitud": 33.33119503345809,
+   "interaccion": 12.91671250270958,
+   "sd": 0.21765993590770524
+  },
+  "vcc": {
+   "posicion": 67.52021702407389,
+   "longitud": 10.510819030356846,
+   "interaccion": 21.968963945569275,
+   "sd": 0.35827547469255144
+  }
+ },
+ "longitudes_reales": {
+  "k562": {
+   "corridas": 102,
+   "genes": 228
+  },
+  "tahoe": {
+   "corridas": 60,
+   "genes": 504
+  }
+ }
+}

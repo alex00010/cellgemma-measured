@@ -1,0 +1,60 @@
+=== k562 · 20 corridas · 9822 genes emitidos (491 de media) ===
+anotados en la celula             99.7%  (el resto no existe para esta celula)
+DENTRO de la ventana de 1.000     41.3% ± 6.9%  -> el 59% lo contesta de memoria
+Spearman emision vs ventana      +0.206 ± 0.102  (copia perfecta = +1,000)
+nulo de la media (barajando)     +0.001  IC95 -0.031 a +0.036
+                                 -> la media observada queda FUERA del nulo
+
+cobertura por tramo de la lista emitida (lo que de verdad importa: hasta donde
+los genes nombrados salen de TU celula):
+     tramo emitido   genes   en la ventana
+              1-25     500          59.0%
+             26-50     500          56.2%
+            51-100    1000          55.9%
+           101-200    2000          51.9%
+           201-400    3984          35.5%
+              401+    1838          26.5%
+CONTROL (agotamiento): al acabar la lista ha nombrado el 20.4% de los 1.000 genes de la ventana (max 25.9%); quedan 80% sin usar, asi que la
+caida de arriba no es que se le acaben los genes de tu celula.
+
+de que parte de la ventana saca los genes, por tramo de la lista emitida:
+     tramo emitido   genes   puesto medio en la ventana
+              1-50     576                          297
+            51-100     559                          259
+           101-200    1039                          304
+           201-400    1416                          392
+           401-700     487                          440
+
+=== tahoe · 26 corridas · 12959 genes emitidos (498 de media) ===
+anotados en la celula             99.9%  (el resto no existe para esta celula)
+DENTRO de la ventana de 1.000     31.3% ± 10.4%  -> el 69% lo contesta de memoria
+Spearman emision vs ventana      +0.304 ± 0.127  (copia perfecta = +1,000)
+nulo de la media (barajando)     -0.001  IC95 -0.037 a +0.035
+                                 -> la media observada queda FUERA del nulo
+
+cobertura por tramo de la lista emitida (lo que de verdad importa: hasta donde
+los genes nombrados salen de TU celula):
+     tramo emitido   genes   en la ventana
+              1-25     650          72.8%
+             26-50     650          65.5%
+            51-100    1300          55.7%
+           101-200    2600          39.2%
+           201-400    5198          20.2%
+              401+    2561          14.3%
+CONTROL (agotamiento): al acabar la lista ha nombrado el 15.6% de los 1.000 genes de la ventana (max 22.8%); quedan 84% sin usar, asi que la
+caida de arriba no es que se le acaben los genes de tu celula.
+
+de que parte de la ventana saca los genes, por tramo de la lista emitida:
+     tramo emitido   genes   puesto medio en la ventana
+              1-50     899                          299
+            51-100     724                          382
+           101-200    1020                          486
+           201-400    1051                          541
+           401-700     367                          502
+
+-> resultados/orden_del_prompt.json
+
+LO QUE NO SE MIDE AQUI, a proposito: nada que use la etiqueta del compuesto. El parecido
+entre replicas del mismo compuesto frente a las de otro es la pregunta PREREGISTRADA de
+`preregistros/identity-del-compuesto.md`, y el estudio todavia esta corriendo. Mirarla
+ahora con la mitad de las corridas seria espiar el preregistro.

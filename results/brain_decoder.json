@@ -1,0 +1,185 @@
+{
+ "fichero": "TianKampmann2021_CRISPRi.h5ad",
+ "columna": "perturbation",
+ "normalizado": true,
+ "n_perturbaciones": 184,
+ "genes_en_fichero": 33538,
+ "control": "control",
+ "celulas_control": 437,
+ "criterio": "percentil mediano de los 16 marcadores neurales > 90 = la informacion existe; <= 62 = el no queda demostrado; 62-90 = no decide",
+ "referencia_13_decodificadores": "11 (dong) a 62 (l1000); 74-92 con su propio tejido",
+ "principal__principal_19326": {
+  "filtro": "PRINCIPAL  genes en > 0,1 % de celulas",
+  "n_genes": 19326,
+  "percentil_neural": 79.47842285004657,
+  "percentil_eritroide": 38.01614405464141,
+  "percentil_visibles": 78.53151195280968,
+  "mediana_abs_delta": 0.004189482396804993,
+  "marcadores": {
+   "SNAP25": 99.49291110421194,
+   "SYP": 79.47842285004657,
+   "RBFOX3": 92.69378039946187,
+   "MAPT": 97.07647728448721,
+   "NEFL": 99.80854806995757,
+   "MBP": 46.5900858946497,
+   "PLP1": 22.881092828314188,
+   "AQP4": 21.09593294008072,
+   "OLIG2": 47.97164441684777,
+   "SYN1": 93.83731760322881,
+   "DLG4": 87.0174893925282,
+   "GRIN1": 43.01459174169512,
+   "GAD1": 21.111456069543618,
+   "SLC17A7": 41.948670185242676,
+   "TUBB3": 84.39925488978578
+  },
+  "eritroides": {
+   "HBZ": 19.698851288419743,
+   "TFRC": 56.33343682086308
+  }
+ },
+ "secundario__principal_19326": {
+  "filtro": "PRINCIPAL  genes en > 0,1 % de celulas",
+  "n_genes": 19326,
+  "percentil_neural": 73.37783297112698,
+  "percentil_eritroide": 35.594535858429055,
+  "percentil_visibles": 72.94835972265342,
+  "mediana_abs_delta": 0.0042205119020840036,
+  "marcadores": {
+   "SNAP25": 99.45669046879851,
+   "SYP": 73.37783297112698,
+   "RBFOX3": 95.80875504501708,
+   "MAPT": 97.83193625168167,
+   "NEFL": 99.88616371727207,
+   "MBP": 27.30518472524061,
+   "PLP1": 22.110110731656835,
+   "AQP4": 21.46331367070268,
+   "OLIG2": 45.80358066852944,
+   "SYN1": 94.19952395736314,
+   "DLG4": 85.3358170340474,
+   "GRIN1": 42.559246610783404,
+   "GAD1": 13.722446445203355,
+   "SLC17A7": 41.92797267929215,
+   "TUBB3": 89.07689123460622
+  },
+  "eritroides": {
+   "HBZ": 11.766532132877987,
+   "TFRC": 59.422539583980125
+  }
+ },
+ "principal__sensibilidad_27045": {
+  "filtro": "sensibilidad  todos los detectados",
+  "n_genes": 27045,
+  "percentil_neural": 74.05805139582178,
+  "percentil_eritroide": 34.97504159733777,
+  "percentil_visibles": 84.65890183028286,
+  "mediana_abs_delta": 0.001718841711634951,
+  "marcadores": {
+   "SNAP25": 99.63764096875578,
+   "SYP": 85.33555185801443,
+   "RBFOX3": 94.77907191717509,
+   "MAPT": 97.910889258643,
+   "NEFL": 99.86319097799962,
+   "MBP": 61.77481974486966,
+   "PLP1": 44.20410427066001,
+   "GFAP": 22.240709927897946,
+   "AQP4": 42.75466814568312,
+   "OLIG2": 62.78055093362913,
+   "SYN1": 95.59622850804215,
+   "DLG4": 90.72286929192087,
+   "GRIN1": 59.19393603253836,
+   "GAD1": 42.769458310223705,
+   "SLC17A7": 58.42484747642818,
+   "TUBB3": 88.85191347753744
+  },
+  "eritroides": {
+   "GATA1": 6.714734701423554,
+   "KLF1": 10.149750415973378,
+   "HBG2": 40.89850249584027,
+   "HBZ": 41.56405990016639,
+   "TFRC": 68.78166019596968,
+   "GYPA": 29.051580698835274
+  }
+ },
+ "secundario__sensibilidad_27045": {
+  "filtro": "sensibilidad  todos los detectados",
+  "n_genes": 27045,
+  "percentil_neural": 71.09632094657053,
+  "percentil_eritroide": 30.902200036975408,
+  "percentil_visibles": 80.66925494546126,
+  "mediana_abs_delta": 0.0017450064455358045,
+  "marcadores": {
+   "SNAP25": 99.61175818080976,
+   "SYP": 80.97615085967831,
+   "RBFOX3": 97.00499168053244,
+   "MAPT": 98.45073026437419,
+   "NEFL": 99.91865409502681,
+   "MBP": 47.690885561101865,
+   "PLP1": 43.579219818820484,
+   "GFAP": 21.12405250508412,
+   "AQP4": 43.05047143649473,
+   "OLIG2": 61.21649103346275,
+   "SYN1": 95.85505638750232,
+   "DLG4": 89.52116842299871,
+   "GRIN1": 58.875947494915884,
+   "GAD1": 36.48363838047698,
+   "SLC17A7": 58.41375485302274,
+   "TUBB3": 92.19449066370863
+  },
+  "eritroides": {
+   "GATA1": 7.698280643372158,
+   "KLF1": 12.209280828249213,
+   "HBG2": 41.01682381216491,
+   "HBZ": 34.71621371787761,
+   "TFRC": 71.00388241819189,
+   "GYPA": 27.088186356073212
+  }
+ },
+ "principal__sensibilidad_14401": {
+  "filtro": "sensibilidad  genes en > 1 % de celulas",
+  "n_genes": 14401,
+  "percentil_neural": 82.57759877786265,
+  "percentil_eritroide": 41.809596555794734,
+  "percentil_visibles": 71.18950072911603,
+  "mediana_abs_delta": 0.006921245519948632,
+  "marcadores": {
+   "SNAP25": 99.31949170196515,
+   "SYP": 72.46024581626276,
+   "RBFOX3": 90.19512533851815,
+   "MAPT": 96.0766613429623,
+   "NEFL": 99.74307339768072,
+   "MBP": 29.997916811332548,
+   "SYN1": 91.72974099020901,
+   "DLG4": 82.57759877786265,
+   "GRIN1": 26.025970418720924,
+   "SLC17A7": 24.956600236094715,
+   "TUBB3": 79.06395389209084
+  },
+  "eritroides": {
+   "TFRC": 41.809596555794734
+  }
+ },
+ "secundario__sensibilidad_14401": {
+  "filtro": "sensibilidad  genes en > 1 % de celulas",
+  "n_genes": 14401,
+  "percentil_neural": 85.34129574335115,
+  "percentil_eritroide": 45.78154294840636,
+  "percentil_visibles": 63.717797375182286,
+  "mediana_abs_delta": 0.007119836877281965,
+  "marcadores": {
+   "SNAP25": 99.27088396639122,
+   "SYP": 64.29414623984445,
+   "RBFOX3": 94.37539059787515,
+   "MAPT": 97.09047982778974,
+   "NEFL": 99.8472328310534,
+   "MBP": 13.158808416082216,
+   "SYN1": 92.2158183459482,
+   "DLG4": 80.32081105478787,
+   "GRIN1": 25.68571626970349,
+   "SLC17A7": 25.046871745017707,
+   "TUBB3": 85.34129574335115
+  },
+  "eritroides": {
+   "TFRC": 45.78154294840636
+  }
+ }
+}

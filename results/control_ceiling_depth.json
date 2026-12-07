@@ -1,0 +1,22 @@
+{
+ "razon": 1.0180762730545962,
+ "pasa": true,
+ "conjuntos": [
+  {
+   "fichero": "TianKampmann2021_CRISPRi.h5ad",
+   "celulas": 32300,
+   "cuentas_mediana": 13609.0,
+   "p10": 5779.0,
+   "p90": 25113.40000000001,
+   "genes_detectados_mediana": 4521.0
+  },
+  {
+   "fichero": "NormanWeissman2019_filtered.h5ad",
+   "celulas": 111445,
+   "cuentas_mediana": 13855.0,
+   "p10": 7530.4000000000015,
+   "p90": 22552.600000000006,
+   "genes_detectados_mediana": 3233.0
+  }
+ ]
+}

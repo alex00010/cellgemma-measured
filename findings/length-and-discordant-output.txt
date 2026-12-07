@@ -1,0 +1,56 @@
+96 corridas usables · genes distintos por corrida: mediana 164 · de 24 a 2591
+
+CORRELACION longitud - diferencia:  rho = +0.616  (p = 5e-05, nulo IC95 +-0.201)
+  longitud contra fraccion de A: rho = +0.815 · contra fraccion de B: rho = +0.756
+
+POR TERCIOS DE LONGITUD (el criterio esta en el tercio de las CORTAS):
+  cortas   n= 32 · genes   24-  98 (mediana   52) · A>B en 13/28 (p=0.851) · media +0.15 pt · mediana +0.00
+  medias   n= 32 · genes  107- 232 (mediana  164) · A>B en 19/32 (p=0.377) · media +1.30 pt · mediana +0.55
+  largas   n= 32 · genes  233-2591 (mediana  362) · A>B en 30/32 (p=2.46e-07) · media +6.71 pt · mediana +6.12
+
+RESOLUCION: cuantos genes de A y de B llega a nombrar cada tercio
+  tercio    A nombrados  B nombrados  sin ninguno
+  cortas           1.19         0.91         4/32
+  medias           4.44         2.09         0/32
+  largas          19.84         7.75         0/32
+
+SIN LONGITUD (exploratorio): de los genes de A o B que nombra, proporcion de A
+  (nulo 0,5: A tiene 179 genes y B 177). LA CORRIDA ES LA UNIDAD -- test de signo
+  sobre la proporcion de cada corrida contra 0,5. Las que no nombran ninguno, fuera.
+  TODAS     92 corridas · proporcion mediana 0.667 · media 0.618 · >0,5 en 62/83 (signo p=7.51e-06)
+  cortas    28 corridas · proporcion mediana 0.500 · media 0.546 · >0,5 en 13/24 (signo p=0.839)
+  medias    32 corridas · proporcion mediana 0.667 · media 0.578 · >0,5 en 19/27 (signo p=0.0522)
+  largas    32 corridas · proporcion mediana 0.762 · media 0.722 · >0,5 en 30/32 (signo p=2.46e-07)
+
+  Y el mismo numero agrupando genes, SOLO como descriptivo: agrupar genes es el error
+  de la v1 (los genes de una corrida no son independientes), asi que su p no vale.
+  TODAS    A   815 · B   344 · proporcion 0.703  (sin p)
+  cortas   A    38 · B    29 · proporcion 0.567  (sin p)
+  medias   A   142 · B    67 · proporcion 0.679  (sin p)
+  largas   A   635 · B   248 · proporcion 0.719  (sin p)
+
+VEREDICTO, en tres partes, porque el criterio que escribi no basta:
+
+1. MI CRITERIO NO SE CUMPLE. En el tercio de corridas cortas la diferencia no es
+   positiva: 13/28, p=0.851, mediana +0.00 pt. Dicho y escrito.
+
+2. PERO EL CRITERIO ESTABA MAL ELEGIDO, y por la misma razon que el de la simetria de
+   hace un rato: no comprobe que pudiera contestar. En el tercio corto una corrida
+   nombra 1,19 genes de A y 0,91 de B de media, asi que la diferencia de fracciones
+   solo puede dar 0 o un salto de 0,56 pt, y la mediana sale 0,00 por construccion.
+   Ese tercio no dice 'no hay efecto': dice 'aqui no se mide'.
+
+3. SIN LONGITUD, EL EFECTO SIGUE (exploratorio, decidido tras ver lo anterior). De los
+   genes de A o B que una corrida nombra, la proporcion de A tiene mediana 0.667
+   y esta por encima de 0,5 en 62/83 corridas (signo p=7.51e-06), con la corrida como unidad.
+   Esa proporcion no depende de la longitud, asi que la DIRECCION del positivo no es
+   la longitud.
+
+LO QUE HAY QUE CORREGIR EN EL INFORME: el TAMANO del efecto preregistrado si depende
+   de la longitud (rho=+0.616): el '+2,72 pt' no es transferible, vale para la
+   mezcla de longitudes de ESTAS corridas y seria mayor con corridas mas largas.
+LO QUE QUEDA SIN EXPLICAR: la proporcion sube con la longitud (0,500 / 0,667 / 0,762).
+   No lo explica que A salga antes, porque A son los MAS expresados y salen primero:
+   una lista mas larga deberia anadir relativamente mas B, no menos.
+
+-> resultados/longitud_y_discordantes.json

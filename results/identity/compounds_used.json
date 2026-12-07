@@ -1,0 +1,57 @@
+{
+ "semilla": 20261205,
+ "n": 10,
+ "compuestos": [
+  {
+   "cid": 16745861,
+   "smiles": "CCCNC(=O)C1=CC2=C(C=C1)C(=O)C(=C(N2)C3=CC(=CC=C3)Br)O",
+   "activo": true
+  },
+  {
+   "cid": 46903135,
+   "smiles": "CC1C(=O)N(CCS(=O)(=O)N1CC2=CC=C(C=C2)C3=CC(=C(C=C3)Cl)Cl)CC4=CN(N=N4)CCOCOC",
+   "activo": true
+  },
+  {
+   "cid": 10692407,
+   "smiles": "CCCCCCCCCOCN1C=[N+](C2=CC=CC=C21)CC3=CC=CC=C3.[Cl-]",
+   "activo": true
+  },
+  {
+   "cid": 23723852,
+   "smiles": "C1CC(CN(C1)CC2=CC=CC=C2F)NC(=O)CCC3=CC(=CC=C3)Cl",
+   "activo": false
+  },
+  {
+   "cid": 4435623,
+   "smiles": "CC1=CC2=C(C=C1C)NC(=O)C(=C2)CCNC(=O)C3=CC=C(C=C3)S(=O)(=O)N4CCCC4",
+   "activo": false
+  },
+  {
+   "cid": 940768,
+   "smiles": "CCOC1=CC=CC=C1N/C=C(\\C#N)/C2=NC3=CC=CC=C3N2C",
+   "activo": false
+  },
+  {
+   "cid": 298474,
+   "smiles": "CCOCC1=C(C(=O)NC(=C1)C)C#N",
+   "activo": false
+  },
+  {
+   "cid": 16012574,
+   "smiles": "CC1=CC(=NC2=NN3C(=C(C(=NC3=C12)C)CCC(=O)NC4=CC(=C(C=C4OC)OC)Cl)C)C",
+   "activo": false
+  },
+  {
+   "cid": 2231873,
+   "smiles": "CC1=C(SC(=C1C(=O)OC)N)C(=O)NCCC2=CC=CC=C2",
+   "activo": true
+  },
+  {
+   "cid": 904031,
+   "smiles": "CCOC1=CC=C(C=C1)NC(=O)C2=CC=CC=N2",
+   "activo": true
+  }
+ ],
+ "sha256": "1103b171349acb63ccead58c0ddcdace95b23d549c6d9e9bd483876f2e5c91b9"
+}

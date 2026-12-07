@@ -1,0 +1,40 @@
+# ───────── What is NOT published here, and why ─────────
+
+# Someone else's weights (15 GB), from Google DeepMind. Apache 2.0, so they could be
+# redistributed: they are out for size only. Download them with the command at the end of
+# HISTORY.md. Pinned revision: 6212145e.
+model/
+
+# Third-party data and repos (949 MB): Reactome (CC-BY), the literature gold standard of
+# ZhaojieC/cellgemma-bench (Apache 2.0), the scPerturb neuron h5ad, the Tahoe-100M metadata
+# (CC0). Each folder's README says where it comes from and how to download it.
+third_party_data/*
+!third_party_data/README.md
+!third_party_data/*/
+third_party_data/*/*
+!third_party_data/*/README.md
+
+# The CellGemma paper (Wang et al., 2026) and its extracted text: it belongs to its authors.
+docs/
+
+# 200 MB of embeddings extracted from the model. Regenerate them with
+#   python -I scripts/extract_embeddings.py emb_genes.npy emb_genes.json
+emb_genes.npy
+
+# The extracted embeddings, under the names the README uses.
+emb.npy
+genes.json
+
+# The Human Protein Atlas dump is CC BY-SA 3.0 (share-alike): not redistributed here, so as not
+# to mix licences. Regenerate it with the curl and the script in data_viaB/README.md.
+data_viaB/hpa_ranks.json
+hpa/
+hpa.zip
+
+# Environment and caches
+.venv/
+__pycache__/
+*.pyc
+
+# Local backup folder, never published
+colab/

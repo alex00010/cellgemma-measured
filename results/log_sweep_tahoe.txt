@@ -1,0 +1,3 @@
+Dispositivo: cpu
+Modelo cargado en 111 s
+Panel de 38 genes, rangos 25–12607

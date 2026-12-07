@@ -1,0 +1,20 @@
+13578 genes comunes.
+
+ENTRE LOS GENES QUE MAS SE MUEVEN EN LAS DOS, COINCIDE EL SIGNO?
+(nulo = 50 %; se toman los K con mayor |delta| medio normalizado de la pareja)
+pareja                     100     500    2000   13578
+k562 vs norman           98.0%   97.8%   88.3%   68.3%   (K=500: 489/500, p=6.8e-129)
+tahoe vs k562            44.0%   41.4%   45.5%   49.3%   (K=500: 207/500, p=0.00014)
+CEREBRO vs k562          64.0%   52.6%   50.0%   49.6%   (K=500: 263/500, p=0.26)
+CEREBRO vs tahoe         45.0%   46.2%   50.0%   49.9%   (K=500: 231/500, p=0.098)
+CEREBRO vs norman        54.0%   54.4%   52.0%   48.4%   (K=500: 272/500, p=0.054)
+COINCIDENCIA DE SIGNO entre los 500 genes que mas se mueven en la pareja
+El nulo NO es 50 %: se calcula con las proporciones de cada vector EN ESA seleccion.
+
+pareja                    observado  esperado          p
+k562 vs norman                97.8%     59.1%    9.2e-95
+tahoe vs k562                 41.4%     48.8%    0.00055
+tahoe vs norman               36.6%     47.2%    1.1e-06
+CEREBRO vs k562               52.6%     50.4%       0.17
+CEREBRO vs tahoe              46.2%     48.0%       0.23
+CEREBRO vs norman             54.4%     52.5%       0.21
