@@ -263,7 +263,8 @@ With the criterion written down, in `RESEARCH-LINE.md`. As of 8 Dec 2026:
 
 - **The reproducibility clash with Hauser.** Two runs of the same prompt share a Jaccard of
   **0.124** in `cellgemma-microglia-eval` (FM5) and **0.467** here; with their metric our runs give
-  0.511 (`hauser_jaccard_same_runs.py`), so the likely cause is what was prompted. Open.
+  0.511 (`hauser_jaccard_same_runs.py`), so it is not the metric; what was
+  prompted and his longer lists (~700–1,000 genes against our ≤512) are not separated. Open.
 - Separating sampling from model in the coverage drop.
 - Fetal globin is **closed**: `globin_futility.py` gives 0 of 8 pairs within reach, so more
   replicates would change nothing.

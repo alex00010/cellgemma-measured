@@ -36,8 +36,9 @@ to be said next to each row.
 
 **Hauser measures that two runs of the same prompt share a Jaccard of 0.124; we measure 0.467.**
 Both use the turn wrapper and temperature 0.7, and his `signed_deg_jaccard` over our same runs gives
-0.511 ([output](hauser-jaccard-same-runs.txt)), so it is not the metric. The likely cause is what was
-prompted (tahoe compounds against primary microglia), which cannot be measured from here. It stays
+0.511 ([output](hauser-jaccard-same-runs.txt)), so it is not the metric. Two causes are left and not
+separated: what was prompted (tahoe compounds against primary microglia) and list length (his runs
+emit ~700–1,000 genes, ours at most 512). It stays
 **open**, and our figure is what supports a per-compound screen fitting.
 
 ## What, as far as can be seen, nobody else has measured

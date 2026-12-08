@@ -160,8 +160,8 @@ with no test at all. When judging other people's work the bar is your own, or hi
   Zenodo archive (10.5281/zenodo.24933555) dates the files from 7 Dec 2026 only; the earlier dates
   are still our word.
 - **The clash with Hauser on reproducibility**, 0.467 here against 0.124 in
-  `cellgemma-microglia-eval`; with their metric our runs give 0.511, so the likely cause is what was
-  prompted (issue #1).
+  `cellgemma-microglia-eval`; with their metric our runs give 0.511, so it is not the metric; what was
+  prompted and his longer lists (~700–1,000 genes against our ≤512) are not separated (issue #1).
 - **Whether the coverage drop with depth is the model or the sampling.** It needs 4 or 5 runs at
   temperature 0, with the criterion already written down (issue #2).
 - **Whether the format or the quantisation caused the 4-bit batch's behaviour.** Separating them
