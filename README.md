@@ -261,16 +261,9 @@ with the link; `docs/` is the CellGemma paper; `emb_genes.npy` is 200 MB that
 
 With the criterion written down, in `RESEARCH-LINE.md`. As of 8 Dec 2026:
 
-- **The reproducibility clash with Hauser.** He measures two runs of the same prompt as sharing a
-  Jaccard of **0.124** (`cellgemma-microglia-eval`, FM5); we measure **0.467**, and **ours is the
-  figure holding up the claim that screening by compound fits**. Narrowed on 8 Dec: reading their
-  code, they also use the turn wrapper and temperature 0.7, and their metric is a signed Jaccard of
-  the gene lists **in the text** (not, as written here before, of reconstructed DEGs). With their
-  function over **our same** 210 pairs the median is **0.511** (mean 0.496), so it is **not the
-  metric, the wrapper or the temperature** (`hauser_jaccard_same_runs.py`), nor the length of the
-  list (first 100 genes: 0.440, `format_or_compounds.py`). What is left is what was prompted:
-  tahoe compounds in a cell line the model was fine-tuned on, against primary microglia. Not
-  measured from here.
+- **The reproducibility clash with Hauser.** Two runs of the same prompt share a Jaccard of
+  **0.124** in `cellgemma-microglia-eval` (FM5) and **0.467** here; with their metric our runs give
+  0.511 (`hauser_jaccard_same_runs.py`), so the likely cause is what was prompted. Open.
 - Separating sampling from model in the coverage drop.
 - Fetal globin is **closed**: `globin_futility.py` gives 0 of 8 pairs within reach, so more
   replicates would change nothing.

@@ -35,25 +35,10 @@ to be said next to each row.
 ## An unresolved clash, and it is ours
 
 **Hauser measures that two runs of the same prompt share a Jaccard of 0.124; we measure 0.467.**
-Almost four times, and our figure is what supports a per-compound screen fitting.
-
-**Corrected and narrowed on 8 Dec 2026.** This section said they use a signed Jaccard over the DEGs
-of a continuous reconstruction. Their code says otherwise: `signed_deg_jaccard` takes the up and
-down lists **parsed from the text**, as one signed set; their prompts carry the same turn wrapper
-(`wrap_gemma4_turn`), and FM5 runs at temperature 0.7, like ours. So the three candidates listed
-here before (wrapper, temperature, what counts as a DEG) are out:
-
-| over our 210 same-compound pairs (`results/identity`) | median | mean |
-|---|---|---|
-| ours, Jaccard of the up-regulated genes | 0.467 | 0.473 |
-| theirs, `signed_deg_jaccard` copied as written | **0.511** | 0.496 |
-| Hauser FM5, on their own runs | 0.112 | 0.124 |
-
-With their metric our runs agree slightly **more**, not less. What is left is what was prompted:
-tahoe compounds in a cell line the model was fine-tuned on, against primary human microglia with
-knockdowns, cytokines and drugs. That cannot be measured from here, so it stays **open** in
-`README.md`. Script: `scripts/hauser_jaccard_same_runs.py`; output:
-[`hauser-jaccard-same-runs.txt`](hauser-jaccard-same-runs.txt).
+Both use the turn wrapper and temperature 0.7, and his `signed_deg_jaccard` over our same runs gives
+0.511 ([output](hauser-jaccard-same-runs.txt)), so it is not the metric. The likely cause is what was
+prompted (tahoe compounds against primary microglia), which cannot be measured from here. It stays
+**open**, and our figure is what supports a per-compound screen fitting.
 
 ## What, as far as can be seen, nobody else has measured
 
