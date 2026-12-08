@@ -1,0 +1,4 @@
+same-compound pairs: 210 in 20 compound x condition groups
+ours   (up-regulated only)      median 0.467  mean 0.473
+theirs (signed_deg_jaccard)     median 0.511  mean 0.496
+Hauser FM5, their runs:          median 0.112  mean 0.124
