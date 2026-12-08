@@ -308,16 +308,6 @@ premature when written — what is firm is that **the model is not invariant to 
 Δ ≤ 0.012 Pearson, and a drug-blind MLP ties (0.637 vs 0.633). They may not be reading the molecule
 at all.
 
-## 8 Dec 2026: the reproducibility clash with Hauser, narrowed
-
-Reading `cellgemma-microglia-eval`'s code showed that this repo described FM5's metric wrongly: it is
-a signed Jaccard of the gene lists in the **text**, not of reconstructed DEGs, and FM5 also uses the
-turn wrapper and temperature 0.7. With their function copied over our same 210 pairs the median is
-0.511 (ours 0.467; theirs on their runs 0.112), so the metric, the wrapper and the temperature are
-ruled out. Fixed in `README.md`, `CONCLUSIONS.md` and `findings/compared-with-the-others.md`;
-`scripts/hauser_jaccard_same_runs.py`. No new release: v1.2.0 and the preprint do not describe that
-metric.
-
 ## 7 Dec 2026, afternoon: the audit of the preprint's limitations (v1.2.0)
 
 Every limitation of the manuscript was listed -- the ones written down and the ones a hostile
