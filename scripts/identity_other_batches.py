@@ -90,6 +90,19 @@ def con_nulo(labels, firmas, n_perm=N_PERM, semilla=ai.SEMILLA):
             "ic95": (nulos[int(.025 * n_perm)], nulos[int(.975 * n_perm)])}
 
 
+def primero(J, labels):
+    """Top-1: share of runs whose own compound ranks first (ties split credit). Added 9 Dec 2026."""
+    labels = np.asarray(labels)
+    comps = np.unique(labels)
+    out = []
+    for i in range(len(labels)):
+        otros = np.arange(len(labels)) != i
+        sim = np.array([J[i, (labels == c) & otros].mean() for c in comps])
+        mio = sim[np.searchsorted(comps, labels[i])]
+        out.append(0.0 if (sim > mio).any() else 1 / int((sim == mio).sum()))
+    return float(np.mean(out))
+
+
 def de_carpeta(carpeta):
     etq, fir, desc = ai.cargar(carpeta)
     return etq, fir, desc
@@ -124,6 +137,7 @@ def informe(nombre, etq, fir, desc, nota=''):
     print(f'{nombre}  ({r["n"]} runs, {r["k"]} compounds, discarded {desc or "none"})')
     print(f'   Success {r["success"]:.3f}  (null {r["nulo"]:.3f}, CI95 {r["ic95"][0]:.3f}-{r["ic95"][1]:.3f})'
           f'  p={r["p_success"]:.4f}   MRR {r["mrr"]:.3f}  p={r["p_mrr"]:.4f}')
+    print(f'   top-1 {primero(jaccard_matrix(fir), etq):.3f}  (own compound ranked first; chance {1 / r["k"]:.3f})')
     if nota:
         print(f'   {nota}')
     print()
