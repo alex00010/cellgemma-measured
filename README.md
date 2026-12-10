@@ -4,6 +4,8 @@
 
 Preprint describing this work: *Measuring the setup, not the score: prompt format, rank-dominated magnitudes and evaluation-data ceilings in google/cellgemma-e4b*, [doi:10.5281/zenodo.24943842](https://doi.org/10.5281/zenodo.24943842).
 
+Three of the checks run in the browser, with nothing to install: [CellGemma checks](https://huggingface.co/spaces/alex000100/cellgemma-checks).
+
 What `google/cellgemma-e4b` actually does, with one measurement per claim and **not a single one
 that needs a GPU to check**. A local copy of the model (revision `6212145e`), the scripts, the
 findings, and the data each number is verified against.
