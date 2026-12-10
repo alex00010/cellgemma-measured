@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320" width="720" height="320" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif">
+<rect width="720" height="320" rx="8" fill="#ffffff"/>
+<text x="24" y="34" font-size="17" font-weight="600" fill="#191919">How far CellGemma's output delta moves for one gene</text>
+<text x="24" y="56" font-size="13" fill="#666666">Same run, everything else fixed: move the gene's rank in the list, or its baseline in your cell.</text>
+<rect x="24" y="72" width="12" height="12" rx="2" fill="#257de0"/><text x="42" y="82" font-size="13" fill="#191919">Rank in the list, first → last</text>
+<rect x="250" y="72" width="12" height="12" rx="2" fill="#f47230"/><text x="268" y="82" font-size="13" fill="#191919">Baseline in your cell, p10 → p90</text>
+<line x1="120" y1="104" x2="120" y2="250" stroke="#e6e6e6" stroke-width="1"/><text x="120" y="266" font-size="11" fill="#666666" text-anchor="middle">0.0</text>
+<line x1="260" y1="104" x2="260" y2="250" stroke="#e6e6e6" stroke-width="1"/><text x="260" y="266" font-size="11" fill="#666666" text-anchor="middle">0.2</text>
+<line x1="400" y1="104" x2="400" y2="250" stroke="#e6e6e6" stroke-width="1"/><text x="400" y="266" font-size="11" fill="#666666" text-anchor="middle">0.4</text>
+<line x1="540" y1="104" x2="540" y2="250" stroke="#e6e6e6" stroke-width="1"/><text x="540" y="266" font-size="11" fill="#666666" text-anchor="middle">0.6</text>
+<line x1="680" y1="104" x2="680" y2="250" stroke="#e6e6e6" stroke-width="1"/><text x="680" y="266" font-size="11" fill="#666666" text-anchor="middle">0.8</text>
+<text x="108" y="141" font-size="14" font-weight="600" fill="#191919" text-anchor="end">tahoe</text>
+<path d="M120,112h278.356668524244a4,4 0 0 1 4,4v16a4,4 0 0 1 -4,4h-278.356668524244z" fill="#257de0"/><text x="410.356668524244" y="129" font-size="13" fill="#191919">0.403</text>
+<path d="M120,138h11.99796745856965a4,4 0 0 1 4,4v16a4,4 0 0 1 -4,4h-11.99796745856965z" fill="#f47230"/><text x="143.99796745856966" y="155" font-size="13" fill="#191919">0.023  ·  rank moves it 17.6× more</text>
+<text x="108" y="213" font-size="14" font-weight="600" fill="#191919" text-anchor="end">k562</text>
+<path d="M120,184h550.0822451911902a4,4 0 0 1 4,4v16a4,4 0 0 1 -4,4h-550.0822451911902z" fill="#257de0"/><text x="682.0822451911902" y="201" font-size="13" fill="#191919">0.792</text>
+<path d="M120,210h20.4135981027329a4,4 0 0 1 4,4v16a4,4 0 0 1 -4,4h-20.4135981027329z" fill="#f47230"/><text x="152.4135981027329" y="227" font-size="13" fill="#191919">0.035  ·  rank moves it 22.7× more</text>
+<line x1="120" y1="104" x2="120" y2="250" stroke="#666666" stroke-width="1"/>
+<text x="400" y="282" font-size="11" fill="#666666" text-anchor="middle">change in the predicted delta</text>
+<text x="24" y="308" font-size="10.5" fill="#666666">Stored runs, decoder only, no GPU · results/variance_split.json · findings/how-much-is-your-cell.md</text>
+</svg>
