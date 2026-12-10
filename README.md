@@ -2,6 +2,8 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24933554.svg)](https://doi.org/10.5281/zenodo.24933554)
 
+[![For one gene in one run, moving its rank in the list changes the predicted delta 17.6x (tahoe) and 22.7x (k562) more than moving its baseline in your cell from p10 to p90](assets/rank-vs-cell.svg)](findings/how-much-is-your-cell.md)
+
 Preprint describing this work: *Measuring the setup, not the score: prompt format, rank-dominated magnitudes and evaluation-data ceilings in google/cellgemma-e4b*, [doi:10.5281/zenodo.24943842](https://doi.org/10.5281/zenodo.24943842).
 
 Three of the checks run in the browser, with nothing to install: [CellGemma checks](https://huggingface.co/spaces/alex000100/cellgemma-checks).
