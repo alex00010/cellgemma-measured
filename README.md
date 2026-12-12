@@ -6,12 +6,13 @@ re-runs on a CPU; no GPU needed.
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24933554.svg)](https://doi.org/10.5281/zenodo.24933554)
 
-[![Animated explainer. CellGemma writes a list of genes that go up or down and gives each one a number. Test 1: same gene, same cell, only its place in the list moves: the number goes from up a lot to down, and turns negative from place 40. Test 2: same place, only the gene's level in the cell moves from low to high: a much smaller change. Takeaway: read the gene list, not the sizes.](assets/cellgemma-explainer.gif)](findings/how-much-is-your-cell.md)
+[![Animation with real CellGemma outputs (tahoe decoder): drug A enters a cell and the first five genes predicted to go up are AHNAK +0.26, PLEC +0.25, TRIO +0.27, ACTB +0.24, AHNAK2 +0.23; drug B gives five different genes, PPM1D +0.25, RPL21 +0.24, TNFRSF10D +0.25, RPS27L +0.24, PFKFB3 +0.23. Different drug, different genes, almost the same numbers.](assets/cellgemma-cell.gif)](findings/how-much-is-your-cell.md)
 
 **In plain words.** CellGemma writes a list of genes that go up or down after a drug or a gene edit,
 then gives each gene a number for how much it changes. That number depends mostly on where the gene
-sits in the list, and very little on your cell (about 14× less in the animation, 17–23× over our
-stored runs). So read the list, not the sizes, and run the checks below before trusting a result.
+sits in the list: the step that turns the list into numbers never sees which gene it is, and your
+cell moves the number 17–23× less than the place does (over our stored runs). So read the list, not
+the sizes, and run the checks below before trusting a result.
 
 <sub>Still version with the numbers from the 42 stored runs: [assets/rank-vs-cell.svg](assets/rank-vs-cell.svg).</sub>
 
