@@ -5,7 +5,7 @@ runs from scratch is part of the work. This automates it: it pulls from the READ
 with `python -I`, joins the line continuations, and runs them one by one with the interpreter of the
 environment, noting OK / FAIL / TIMEOUT and the first line of error.
 
-  .venv/Scripts/python.exe -I scripts/verify_the_readme.py [--seconds 900]
+  python -I scripts/verify_the_readme.py [--seconds 900]
 
 It itself writes nothing: it only runs and counts. The commands it runs do write their own
 JSON into `results/`, which is what they do when run by hand.
@@ -13,7 +13,11 @@ JSON into `results/`, which is what they do when run by hand.
 import io, os, re, subprocess, sys, time
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-PY = os.path.join(RAIZ, ".venv", "Scripts", "python.exe")
+# The environment's interpreter: Scripts/python.exe on Windows, bin/python elsewhere. With no
+# .venv in the repo, fall back to the interpreter running this script.
+_VENV_PY = os.path.join(RAIZ, ".venv", "Scripts" if os.name == "nt" else "bin",
+                        "python.exe" if os.name == "nt" else "python")
+PY = _VENV_PY if os.path.exists(_VENV_PY) else sys.executable
 TOPE = 900
 for i, a in enumerate(sys.argv):
     if a == "--seconds" and i + 1 < len(sys.argv):
